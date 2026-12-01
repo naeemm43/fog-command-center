@@ -1,55 +1,168 @@
 {
-  "timestamp": "2026-11-27T20:58:22Z",
-  "added_news_count": 1,
+  "timestamp": "2026-12-01T01:35:24Z",
+  "added_news_count": 4,
   "added_deals_count": 0,
-  "archived_count": 0,
-  "new_today_news": [],
-  "recent_news": [],
-  "backfill_news": [
+  "archived_count": 18,
+  "new_today_news": [
     {
-      "date": "2026-11-18",
-      "headline": "2026 Holiday Grease Roundup: Free recycling program collects 8,591 gallons",
-      "source": "Audacy / DFW Clean Cities",
-      "source_url": "https://www.audacy.com/krld/news/local/dont-let-holiday-cooking-clog-your-pipes-the-2026-holiday-grease-roundup-is-here",
-      "category": "ESG",
+      "date": "2026-12-01",
+      "headline": "5 Fast-Food Chains That Revamped Their Value Menus in 2026",
+      "source": "Yahoo Lifestyle",
+      "source_url": "https://yahoo.com/lifestyle/food-drink/articles/5-fast-food-chains-revamped-203000259.html",
+      "category": "Restaurant",
       "categories": [
-        "ESG",
-        "Renewable Fuels",
-        "Technology"
+        "Restaurant"
       ],
-      "summary": "North Texas launched a free FOG collection program running November 1\u2013January 31, 2027, with 51 drop-off stations diverting 100% of collected grease into biodiesel and biogas production through partnerships with American BioSource.",
-      "relevance_score": 5,
+      "summary": "Several of America's biggest fast-food chains have changed their value menus in 2026, with some introducing entirely new offerings, while others have removed popular deals or adjusted prices. This reflects industry trends in menu pricing and value positioning amid ongoing cost pressures.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-11-27"
+      "first_seen_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Chile produces its first 300 thsd liters of SAF from used cooking oil",
+      "source": "Ukrainian Agro Consult",
+      "source_url": "https://ukragroconsult.com/en/news/chile-produces-its-first-300-thsd-liters-of-saf-from-used-cooking-oil",
+      "category": "ESG",
+      "categories": [
+        "ESG",
+        "Renewable Fuels"
+      ],
+      "summary": "Chile's state-owned oil company Enap produced its first batch of sustainable aviation fuel from used cooking oil, meeting international standards with an estimated 80% reduction in lifecycle greenhouse gas emissions versus conventional aviation fuel.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
     }
   ],
+  "recent_news": [
+    {
+      "date": "2026-11-25",
+      "headline": "Mechline Developments challenges the industry to benchmark passive grease trap retention performance against BioCeptor",
+      "source": "BFM Magazine",
+      "source_url": "https://bfmmagazine.co.uk/mechline-developments-challenges-the-industry-to-benchmark-passive-grease-trap-retention-performance-against-bioceptor",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "UK catering equipment manufacturer Mechline Developments invites industry to benchmark passive grease trap retention rates against its BioCeptor tank system, which combines ASME/CSA certified tanks with biological dosing to trap and break down FOG.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "Anaerobic Digestion Market Size, Forecast, Demand, 2034",
+      "source": "MENAFN",
+      "source_url": "https://menafn.com/1112030211/Anaerobic-Digestion-Market-Size-Forecast-Demand-2034",
+      "category": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "summary": "Market analysis reporting food waste digestion projected CAGR of 11.5% during 2026-2034. Includes August 2026 Sindal Biogas expansion to increase biomethane capacity, and regulatory developments in Brazil supporting anaerobic digestion infrastructure investment.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
+    }
+  ],
+  "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-11-18",
-      "headline": "2026 Holiday Grease Roundup: Free recycling program collects 8,591 gallons",
-      "source": "Audacy / DFW Clean Cities",
-      "source_url": "https://www.audacy.com/krld/news/local/dont-let-holiday-cooking-clog-your-pipes-the-2026-holiday-grease-roundup-is-here",
-      "category": "ESG",
+      "date": "2026-12-01",
+      "headline": "5 Fast-Food Chains That Revamped Their Value Menus in 2026",
+      "source": "Yahoo Lifestyle",
+      "source_url": "https://yahoo.com/lifestyle/food-drink/articles/5-fast-food-chains-revamped-203000259.html",
+      "category": "Restaurant",
       "categories": [
-        "ESG",
-        "Renewable Fuels",
-        "Technology"
+        "Restaurant"
       ],
-      "summary": "North Texas launched a free FOG collection program running November 1\u2013January 31, 2027, with 51 drop-off stations diverting 100% of collected grease into biodiesel and biogas production through partnerships with American BioSource.",
-      "relevance_score": 5,
+      "summary": "Several of America's biggest fast-food chains have changed their value menus in 2026, with some introducing entirely new offerings, while others have removed popular deals or adjusted prices. This reflects industry trends in menu pricing and value positioning amid ongoing cost pressures.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-11-27"
+      "first_seen_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Chile produces its first 300 thsd liters of SAF from used cooking oil",
+      "source": "Ukrainian Agro Consult",
+      "source_url": "https://ukragroconsult.com/en/news/chile-produces-its-first-300-thsd-liters-of-saf-from-used-cooking-oil",
+      "category": "ESG",
+      "categories": [
+        "ESG",
+        "Renewable Fuels"
+      ],
+      "summary": "Chile's state-owned oil company Enap produced its first batch of sustainable aviation fuel from used cooking oil, meeting international standards with an estimated 80% reduction in lifecycle greenhouse gas emissions versus conventional aviation fuel.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Mechline Developments challenges the industry to benchmark passive grease trap retention performance against BioCeptor",
+      "source": "BFM Magazine",
+      "source_url": "https://bfmmagazine.co.uk/mechline-developments-challenges-the-industry-to-benchmark-passive-grease-trap-retention-performance-against-bioceptor",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "UK catering equipment manufacturer Mechline Developments invites industry to benchmark passive grease trap retention rates against its BioCeptor tank system, which combines ASME/CSA certified tanks with biological dosing to trap and break down FOG.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "Anaerobic Digestion Market Size, Forecast, Demand, 2034",
+      "source": "MENAFN",
+      "source_url": "https://menafn.com/1112030211/Anaerobic-Digestion-Market-Size-Forecast-Demand-2034",
+      "category": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "summary": "Market analysis reporting food waste digestion projected CAGR of 11.5% during 2026-2034. Includes August 2026 Sindal Biogas expansion to increase biomethane capacity, and regulatory developments in Brazil supporting anaerobic digestion infrastructure investment.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-01"
     }
   ]
 }
