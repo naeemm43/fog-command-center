@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-02",
+    "headline": "More restaurants close in 2026 following a difficult year for business",
+    "source": "KHON2 (Hawaii)",
+    "source_url": "https://www.khon2.com/local-news/hawaii-restaurants-closing-rising-costs/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "The Hawaii Restaurant Association reported at least 69 food establishments permanently closed in 2026 due to rising utility and food costs, though 92 new locations also opened across the state.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Krispy Kreme and 17 More Restaurant News Headliners of the Past Week",
+    "source": "Restaurant News",
+    "source_url": "https://www.restaurantnews.com/krispy-kreme-and-17-more-restaurant-news-headliners-of-the-past-week-113026/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Recent restaurant news includes holiday promotions and seasonal offerings across major chains, franchise expansion momentum with new openings and multi-unit deals, and strong traffic performance from Detroit's Original Chicken Shack.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
     "date": "2026-12-01",
     "headline": "5 Fast-Food Chains That Revamped Their Value Menus in 2026",
     "source": "Yahoo Lifestyle",
@@ -37,6 +75,102 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-01"
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "How are restaurants doing these days?",
+    "source": "WAMC (Northeast Notebook)",
+    "source_url": "https://www.wamc.org/podcast/northeastnotebook/2026-12-01/how-are-restaurants-doing-these-days",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "New York State restaurants are experiencing declining numbers with net losses between Q1 2025 and Q1 2026, with operators navigating high employee turnover and constant closures amid stretched consumer budgets.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Why restaurant M&A feels so busy \u2014 and so weird",
+    "source": "American Recruiters (Global Foodservice News)",
+    "source_url": "https://americanrecruiters.com/blog/global-foodservice-news-dec-1-2026/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Q4 2026 has seen strong restaurant deal-making activity including billion-dollar deals, activist takeover attempts, and brand rollups, while bankruptcy filings surge with many franchisees filing Chapter 11.",
+    "relevance_score": 3,
+    "is_deal": true,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Keep Fats, Oils and Grease Out of Drains This Holiday Season",
+    "source": "City of Rockville, Maryland",
+    "source_url": "https://rockvillemd.gov/news/2026/12/01/keep-fats-oils-and-grease-out-of-drains-this-holiday-season",
+    "category": "Industry Events",
+    "categories": [
+      "Industry Events"
+    ],
+    "summary": "Rockville municipality announcement reminding residents to avoid pouring FOG down drains during holiday cooking season to prevent blockages and backups in pipes and sewers.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
+    "date": "2026-11-30",
+    "headline": "Grease Trap Cleaning Business Startup Cost: Full Guide",
+    "source": "Bussinology",
+    "source_url": "https://bussinology.com/startups/grease-trap-cleaning-business-startup-cost/",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops"
+    ],
+    "summary": "Recent industry pricing update shows used vacuum truck costs at $25,000\u2013$80,000 and new purpose-built units starting around $100,000 and exceeding $250,000. Capital equipment constraints continue to impact grease trap service operators.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
+  },
+  {
+    "date": "2026-11-30",
+    "headline": "Lexington launches 'Gobble Grease Toss' to convert used cooking oil to biofuel",
+    "source": "Fox 56 News",
+    "source_url": "https://fox56news.com/news/local/lexington/lexington-launches-gobble-grease-toss-to-convert-used-cooking-oil-to-biofuel",
+    "category": "Industry Events",
+    "categories": [
+      "Industry Events",
+      "Renewable Fuels"
+    ],
+    "summary": "City of Lexington, Kentucky launched a holiday used cooking oil collection program ('Gobble Grease Toss') that runs through early December, converting collected grease to renewable biofuel in partnership with UK and Kelley Green Biofuel.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
   },
   {
     "date": "2026-11-26",
@@ -94,6 +228,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-01"
+  },
+  {
+    "date": "2026-11-25",
+    "headline": "How much is dump truck insurance? 2026 cost per month",
+    "source": "Florin.Inc",
+    "source_url": "https://florin.inc/blog/dump-truck-insurance-cost",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops"
+    ],
+    "summary": "Recent 2026 analysis confirms waste hauler insurance costs with Insureon median at $987/month ($11,847/year) for commercial auto. Addresses operational cost pressures across the waste hauling sector.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
   },
   {
     "date": "2026-11-24",
@@ -209,6 +362,26 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-01"
+  },
+  {
+    "date": "2026-11-24",
+    "headline": "City Reports 1,328-Gallon Grease Sewer Overflow",
+    "source": "WiseVoter",
+    "source_url": "https://wisevoter.com/world/us/sc/columbia/2026/11/26/columbia-sewer-overflow-garners-ferry-grease",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory",
+      "Infrastructure"
+    ],
+    "summary": "The City of Columbia reported a 1,328-gallon grease-related sewer overflow at Garners Ferry Road to South Carolina environmental regulators after it ran for approximately one day. The overflow resulted from grease blockage in a city sewer line and was reported to the state's Department of Environmental Services on November 24, 2026.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-02"
   },
   {
     "date": "2026-11-23",
@@ -10466,84 +10639,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-06-11"
-  },
-  {
-    "date": "2026-06-05",
-    "headline": "From Fry to Fly: How Japan is turning used cooking oil into sustainable aviation fuel",
-    "source": "The Statesman",
-    "source_url": "https://www.thestatesman.com/world/how-japan-is-turning-used-cooking-oil-into-sustainable-aviation-fuel-1503602181.html",
-    "category": "Renewable Fuels",
-    "categories": [
-      "Renewable Fuels"
-    ],
-    "summary": "Japan is building a nationwide UCO collection network from households, supermarkets, and businesses to produce SAF, with a target of 10% airline fuel from sustainable alternatives by 2030. The effort demonstrates scaling challenges in feedstock collection.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-10"
-  },
-  {
-    "date": "2026-06-05",
-    "headline": "Restaurant Technologies Recycled Almost 400 Million Lbs of UCO in 2025",
-    "source": "Globe Newswire",
-    "source_url": "https://www.globenewswire.com/news-release/2026/04/22/3279284/0/en/Restaurant-Technologies-Recycled-Almost-400-Million-Lbs-of-UCO-in-2025.html",
-    "category": "ESG",
-    "categories": [
-      "ESG",
-      "Renewable Fuels"
-    ],
-    "summary": "Restaurant Technologies recycled over 393 million pounds of used cooking oil in 2025, converting nearly 100% into renewable diesel, biodiesel, or sustainable aviation fuel with renewable energy partners like Phillips 66. Resulting renewable diesel can cut tailpipe emissions by up to 75%.",
-    "relevance_score": 5,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-10"
-  },
-  {
-    "date": "2026-06-05",
-    "headline": "Restaurant Industry Employment Data - April 2026 Labor Statistics",
-    "source": "National Restaurant Association",
-    "source_url": "https://restaurant.org/research-and-media/research/restaurant-economic-insights/economic-indicators/total-restaurant-industry-jobs/",
-    "category": "Restaurant",
-    "categories": [
-      "Restaurant"
-    ],
-    "summary": "As of April 2026, eating and drinking places added net 17,200 jobs seasonally adjusted. Full-service restaurants remain 193,000 jobs below pre-pandemic levels despite healthy recent hiring. Limited-service segments continue to outperform pre-pandemic employment levels.",
-    "relevance_score": 2,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-12"
-  },
-  {
-    "date": "2026-06-05",
-    "headline": "This Week in Waste: Top Stories June 1 \u2013 June 4",
-    "source": "Waste360",
-    "source_url": "https://www.waste360.com/industry-insights/this-week-in-waste-top-stories-june-1-june-4",
-    "category": "Industry Events",
-    "categories": [
-      "Industry Events",
-      "M&A"
-    ],
-    "summary": "Waste360's weekly industry roundup featuring two major acquisitions: TerraCycle's acquisition of Connecticut-based NLR Inc. and Hiab's $1.035 billion acquisition of Canadian refuse collection vehicle manufacturer Labrie Environmental Group.",
-    "relevance_score": 2,
-    "is_deal": true,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-16"
   },
   {
     "date": null,
