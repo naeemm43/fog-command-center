@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-06-06",
+    "headline": "Earnings Inflection Talk And Margin Focus Might Change The Case For Investing In Darling Ingredients (DAR)",
+    "source": "Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/earnings-inflection-talk-margin-focus-191017788.html",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "Darling Ingredients reported Q1 2026 revenues matching analyst expectations but missed adjusted operating income estimates. Management described the quarter as an inflection point for earnings power in its core business and Diamond Green Diesel joint venture. A new U.S. patent for Nextida GC collagen peptide has heightened focus on margin improvement and debt reduction.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-08"
+  },
+  {
+    "date": "2026-06-06",
+    "headline": "U.S. Restaurant Chains Plan Widespread Location Closures in 2026",
+    "source": "Traders Union",
+    "source_url": "https://tradersunion.com/news/financial-news/show/2273065-us-restaurant-chains-closures-2026/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Major restaurant chains including Jack in the Box, Pizza Hut, Papa John's, and Noodles & Company plan significant closures in 2026. Jack in the Box expects 50-100 closures by end of June, Pizza Hut plans 250 closures by July 1, and Papa John's targets 200 North American closures.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-10"
+  },
+  {
+    "date": "2026-06-06",
+    "headline": "CDL Driver Shortage Continues to Impact Waste Haulers Despite FMCSA Non-Citizen Rule Implementation",
+    "source": "Waste Dive",
+    "source_url": "https://www.wastedive.com/news/fmcsa-cdl-rule-affects-non-citizen-drivers-waste-pro-teamsters-afscme/814806/",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops"
+    ],
+    "summary": "An FMCSA rule affecting non-citizen CDL drivers went into effect, with waste haulers like Waste Pro warning of significant business impacts due to the already-critical CDL shortage in the sanitation industry.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-11"
+  },
+  {
     "date": "2026-06-05",
     "headline": "From Fry to Fly: How Japan is turning used cooking oil into sustainable aviation fuel",
     "source": "The Statesman",

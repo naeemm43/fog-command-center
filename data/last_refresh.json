@@ -1,95 +1,38 @@
 {
-  "timestamp": "2026-12-02T10:32:51Z",
-  "added_news_count": 9,
+  "timestamp": "2026-12-03T14:51:48Z",
+  "added_news_count": 8,
   "added_deals_count": 0,
-  "archived_count": 4,
+  "archived_count": 3,
   "new_today_news": [
     {
-      "date": "2026-12-02",
-      "headline": "More restaurants close in 2026 following a difficult year for business",
-      "source": "KHON2 (Hawaii)",
-      "source_url": "https://www.khon2.com/local-news/hawaii-restaurants-closing-rising-costs/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "The Hawaii Restaurant Association reported at least 69 food establishments permanently closed in 2026 due to rising utility and food costs, though 92 new locations also opened across the state.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Krispy Kreme and 17 More Restaurant News Headliners of the Past Week",
-      "source": "Restaurant News",
-      "source_url": "https://www.restaurantnews.com/krispy-kreme-and-17-more-restaurant-news-headliners-of-the-past-week-113026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Recent restaurant news includes holiday promotions and seasonal offerings across major chains, franchise expansion momentum with new openings and multi-unit deals, and strong traffic performance from Detroit's Original Chicken Shack.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "How are restaurants doing these days?",
-      "source": "WAMC (Northeast Notebook)",
-      "source_url": "https://www.wamc.org/podcast/northeastnotebook/2026-12-01/how-are-restaurants-doing-these-days",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "New York State restaurants are experiencing declining numbers with net losses between Q1 2025 and Q1 2026, with operators navigating high employee turnover and constant closures amid stretched consumer budgets.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Why restaurant M&A feels so busy \u2014 and so weird",
-      "source": "American Recruiters (Global Foodservice News)",
-      "source_url": "https://americanrecruiters.com/blog/global-foodservice-news-dec-1-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Q4 2026 has seen strong restaurant deal-making activity including billion-dollar deals, activist takeover attempts, and brand rollups, while bankruptcy filings surge with many franchisees filing Chapter 11.",
-      "relevance_score": 3,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Keep Fats, Oils and Grease Out of Drains This Holiday Season",
-      "source": "City of Rockville, Maryland",
-      "source_url": "https://rockvillemd.gov/news/2026/12/01/keep-fats-oils-and-grease-out-of-drains-this-holiday-season",
+      "date": "2026-12-03",
+      "headline": "Metro Waste Authority explains where central Iowa's waste goes",
+      "source": "Waste360",
+      "source_url": "https://www.waste360.com/waste-recycling/metro-waste-authority-explains-where-central-iowa-s-waste-goes",
       "category": "Industry Events",
       "categories": [
         "Industry Events"
       ],
-      "summary": "Rockville municipality announcement reminding residents to avoid pouring FOG down drains during holiday cooking season to prevent blockages and backups in pipes and sewers.",
+      "summary": "Video report from Metro Waste Authority detailing how the central Iowa facility handles different waste streams including recycling and hazardous waste materials.",
+      "relevance_score": 1,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Toast's 2026 Restaurant Reservation Trends: Solo Dining up 25%",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/small-business/articles/toast-2026-restaurant-reservation-trends-130000176.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Toast released its Q3 2026 Restaurant Trends report examining reservation patterns. Solo diner reservations increased 25%, while two-top reservations accounted for nearly 40% of all bookings. Saturday reservations grew 6% year-over-year.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -97,59 +40,96 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Hawaii Restaurant Closures Rise as Holiday Season Nears",
+      "source": "KHON2 News / Hawaii Restaurant Association",
+      "source_url": "https://wisevoter.com/world/us/hi/2026/12/02/hawaii-restaurant-closures-rise-holiday-season",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "At least 69 food establishments permanently closed statewide in Hawaii in 2026, up from 2025, while at least 92 openings were documented. Rising costs for utilities, food supplies, and payroll forced many restaurants to close.",
+      "relevance_score": 3,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "$28 Million Set to Upgrade West Virginia Wastewater Systems",
+      "source": "WOWK-TV",
+      "source_url": "https://www.wowktv.com/news/more-than-28-million-set-to-upgrade-west-virginia-wastewater-systems/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "More than $26 million in state and federal funding will go to the Parkersburg Utility Board to reduce wet-weather overflows, targeting elimination of two major lift stations and replacement of over 12,000 feet of aging sewer lines along the Little Kanawha and Neal Run interceptors.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Casper Hires Contractor for Wastewater Plant Upgrade",
+      "source": "WiseVoter",
+      "source_url": "https://wisevoter.com/world/us/wy/casper/2026/12/02/casper-wastewater-plant-ulliman-schutte-contract",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Casper City Council approved a $299,753 agreement with Ulliman Schutte Construction for the Sam H. Hobbs Wastewater Treatment Plant project, funded in part by a $15 million Clean Water State Revolving Fund loan. The phased project includes new screw pump equipment, ultraviolet disinfection system, and secondary clarifiers to expand treatment capacity.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
     }
   ],
   "recent_news": [
     {
-      "date": "2026-11-30",
-      "headline": "Grease Trap Cleaning Business Startup Cost: Full Guide",
-      "source": "Bussinology",
-      "source_url": "https://bussinology.com/startups/grease-trap-cleaning-business-startup-cost/",
-      "category": "Labor/Ops",
+      "date": "2026-12-01",
+      "headline": "Chile's Enap completes first sustainable aviation fuel trial using used cooking oil",
+      "source": "BioEnergy Times",
+      "source_url": "https://bioenergytimes.com/chiles-enap-completes-first-sustainable-aviation-fuel-trial-using-used-cooking-oil/",
+      "category": "Renewable Fuels",
       "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "Recent industry pricing update shows used vacuum truck costs at $25,000\u2013$80,000 and new purpose-built units starting around $100,000 and exceeding $250,000. Capital equipment constraints continue to impact grease trap service operators.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Lexington launches 'Gobble Grease Toss' to convert used cooking oil to biofuel",
-      "source": "Fox 56 News",
-      "source_url": "https://fox56news.com/news/local/lexington/lexington-launches-gobble-grease-toss-to-convert-used-cooking-oil-to-biofuel",
-      "category": "Industry Events",
-      "categories": [
-        "Industry Events",
         "Renewable Fuels"
       ],
-      "summary": "City of Lexington, Kentucky launched a holiday used cooking oil collection program ('Gobble Grease Toss') that runs through early December, converting collected grease to renewable biofuel in partnership with UK and Kelley Green Biofuel.",
-      "relevance_score": 4,
+      "summary": "Chile's state-owned Enap has completed its first trial production of sustainable aviation fuel using used cooking oil as a renewable feedstock at its Aconcagua refinery. The company estimates SAF produced from UCO could reduce lifecycle carbon dioxide equivalent emissions by approximately 80% compared with conventional aviation fuel. The trial demonstrates the potential of co-processing technology to produce SAF using waste-based feedstocks such as used cooking oil without requiring entirely new refinery infrastructure.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     },
     {
-      "date": "2026-11-25",
-      "headline": "How much is dump truck insurance? 2026 cost per month",
-      "source": "Florin.Inc",
-      "source_url": "https://florin.inc/blog/dump-truck-insurance-cost",
-      "category": "Labor/Ops",
+      "date": "2026-12-01",
+      "headline": "7shifts Celebrates Hospitality's Standout Leaders with the Restaurant Innovators of 2026 Awards",
+      "source": "PRNewswire",
+      "source_url": "https://www.prnewswire.com/news-releases/7shifts-celebrates-hospitalitys-standout-leaders-with-the-restaurant-innovators-of-2026-awards-302953114.html",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Recent 2026 analysis confirms waste hauler insurance costs with Insureon median at $987/month ($11,847/year) for commercial auto. Addresses operational cost pressures across the waste hauling sector.",
+      "summary": "The restaurant HR platform 7shifts announced the 32 recipients of its second annual Restaurant Innovators Awards, recognizing industry leaders shaping the future of restaurant operations and hospitality.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -157,21 +137,20 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     }
   ],
   "backfill_news": [
     {
-      "date": "2026-11-24",
-      "headline": "City Reports 1,328-Gallon Grease Sewer Overflow",
-      "source": "WiseVoter",
-      "source_url": "https://wisevoter.com/world/us/sc/columbia/2026/11/26/columbia-sewer-overflow-garners-ferry-grease",
-      "category": "Regulatory",
+      "date": "2026-11-25",
+      "headline": "Grease Trap Maintenance Guide: Schedules and Colorado Rules",
+      "source": "McDonald Farms Inc.",
+      "source_url": "https://mcdonaldfarmsinc.com/grease-trap-cleaning-complete-guide-for-restaurants-commercial-kitchens/",
+      "category": "Labor/Ops",
       "categories": [
-        "Regulatory",
-        "Infrastructure"
+        "Labor/Ops"
       ],
-      "summary": "The City of Columbia reported a 1,328-gallon grease-related sewer overflow at Garners Ferry Road to South Carolina environmental regulators after it ran for approximately one day. The overflow resulted from grease blockage in a city sewer line and was reported to the state's Department of Environmental Services on November 24, 2026.",
+      "summary": "Updated guidance on grease trap cleaning schedules and FOG compliance requirements in Colorado jurisdictions, including Boulder's December 31, 2026 deadline for businesses to install grease removal devices.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -179,97 +158,40 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-02",
-      "headline": "More restaurants close in 2026 following a difficult year for business",
-      "source": "KHON2 (Hawaii)",
-      "source_url": "https://www.khon2.com/local-news/hawaii-restaurants-closing-rising-costs/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "The Hawaii Restaurant Association reported at least 69 food establishments permanently closed in 2026 due to rising utility and food costs, though 92 new locations also opened across the state.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Krispy Kreme and 17 More Restaurant News Headliners of the Past Week",
-      "source": "Restaurant News",
-      "source_url": "https://www.restaurantnews.com/krispy-kreme-and-17-more-restaurant-news-headliners-of-the-past-week-113026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Recent restaurant news includes holiday promotions and seasonal offerings across major chains, franchise expansion momentum with new openings and multi-unit deals, and strong traffic performance from Detroit's Original Chicken Shack.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "How are restaurants doing these days?",
-      "source": "WAMC (Northeast Notebook)",
-      "source_url": "https://www.wamc.org/podcast/northeastnotebook/2026-12-01/how-are-restaurants-doing-these-days",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "New York State restaurants are experiencing declining numbers with net losses between Q1 2025 and Q1 2026, with operators navigating high employee turnover and constant closures amid stretched consumer budgets.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Why restaurant M&A feels so busy \u2014 and so weird",
-      "source": "American Recruiters (Global Foodservice News)",
-      "source_url": "https://americanrecruiters.com/blog/global-foodservice-news-dec-1-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Q4 2026 has seen strong restaurant deal-making activity including billion-dollar deals, activist takeover attempts, and brand rollups, while bankruptcy filings surge with many franchisees filing Chapter 11.",
-      "relevance_score": 3,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Keep Fats, Oils and Grease Out of Drains This Holiday Season",
-      "source": "City of Rockville, Maryland",
-      "source_url": "https://rockvillemd.gov/news/2026/12/01/keep-fats-oils-and-grease-out-of-drains-this-holiday-season",
+      "date": "2026-12-03",
+      "headline": "Metro Waste Authority explains where central Iowa's waste goes",
+      "source": "Waste360",
+      "source_url": "https://www.waste360.com/waste-recycling/metro-waste-authority-explains-where-central-iowa-s-waste-goes",
       "category": "Industry Events",
       "categories": [
         "Industry Events"
       ],
-      "summary": "Rockville municipality announcement reminding residents to avoid pouring FOG down drains during holiday cooking season to prevent blockages and backups in pipes and sewers.",
+      "summary": "Video report from Metro Waste Authority detailing how the central Iowa facility handles different waste streams including recycling and hazardous waste materials.",
+      "relevance_score": 1,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Toast's 2026 Restaurant Reservation Trends: Solo Dining up 25%",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/small-business/articles/toast-2026-restaurant-reservation-trends-130000176.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Toast released its Q3 2026 Restaurant Trends report examining reservation patterns. Solo diner reservations increased 25%, while two-top reservations accounted for nearly 40% of all bookings. Saturday reservations grew 6% year-over-year.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -277,18 +199,37 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     },
     {
-      "date": "2026-11-30",
-      "headline": "Grease Trap Cleaning Business Startup Cost: Full Guide",
-      "source": "Bussinology",
-      "source_url": "https://bussinology.com/startups/grease-trap-cleaning-business-startup-cost/",
-      "category": "Labor/Ops",
+      "date": "2026-12-02",
+      "headline": "Hawaii Restaurant Closures Rise as Holiday Season Nears",
+      "source": "KHON2 News / Hawaii Restaurant Association",
+      "source_url": "https://wisevoter.com/world/us/hi/2026/12/02/hawaii-restaurant-closures-rise-holiday-season",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Recent industry pricing update shows used vacuum truck costs at $25,000\u2013$80,000 and new purpose-built units starting around $100,000 and exceeding $250,000. Capital equipment constraints continue to impact grease trap service operators.",
+      "summary": "At least 69 food establishments permanently closed statewide in Hawaii in 2026, up from 2025, while at least 92 openings were documented. Rising costs for utilities, food supplies, and payroll forced many restaurants to close.",
+      "relevance_score": 3,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "$28 Million Set to Upgrade West Virginia Wastewater Systems",
+      "source": "WOWK-TV",
+      "source_url": "https://www.wowktv.com/news/more-than-28-million-set-to-upgrade-west-virginia-wastewater-systems/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "More than $26 million in state and federal funding will go to the Parkersburg Utility Board to reduce wet-weather overflows, targeting elimination of two major lift stations and replacement of over 12,000 feet of aging sewer lines along the Little Kanawha and Neal Run interceptors.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -296,58 +237,75 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     },
     {
-      "date": "2026-11-30",
-      "headline": "Lexington launches 'Gobble Grease Toss' to convert used cooking oil to biofuel",
-      "source": "Fox 56 News",
-      "source_url": "https://fox56news.com/news/local/lexington/lexington-launches-gobble-grease-toss-to-convert-used-cooking-oil-to-biofuel",
-      "category": "Industry Events",
+      "date": "2026-12-02",
+      "headline": "Casper Hires Contractor for Wastewater Plant Upgrade",
+      "source": "WiseVoter",
+      "source_url": "https://wisevoter.com/world/us/wy/casper/2026/12/02/casper-wastewater-plant-ulliman-schutte-contract",
+      "category": "Infrastructure",
       "categories": [
-        "Industry Events",
+        "Infrastructure"
+      ],
+      "summary": "Casper City Council approved a $299,753 agreement with Ulliman Schutte Construction for the Sam H. Hobbs Wastewater Treatment Plant project, funded in part by a $15 million Clean Water State Revolving Fund loan. The phased project includes new screw pump equipment, ultraviolet disinfection system, and secondary clarifiers to expand treatment capacity.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Chile's Enap completes first sustainable aviation fuel trial using used cooking oil",
+      "source": "BioEnergy Times",
+      "source_url": "https://bioenergytimes.com/chiles-enap-completes-first-sustainable-aviation-fuel-trial-using-used-cooking-oil/",
+      "category": "Renewable Fuels",
+      "categories": [
         "Renewable Fuels"
       ],
-      "summary": "City of Lexington, Kentucky launched a holiday used cooking oil collection program ('Gobble Grease Toss') that runs through early December, converting collected grease to renewable biofuel in partnership with UK and Kelley Green Biofuel.",
-      "relevance_score": 4,
+      "summary": "Chile's state-owned Enap has completed its first trial production of sustainable aviation fuel using used cooking oil as a renewable feedstock at its Aconcagua refinery. The company estimates SAF produced from UCO could reduce lifecycle carbon dioxide equivalent emissions by approximately 80% compared with conventional aviation fuel. The trial demonstrates the potential of co-processing technology to produce SAF using waste-based feedstocks such as used cooking oil without requiring entirely new refinery infrastructure.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "7shifts Celebrates Hospitality's Standout Leaders with the Restaurant Innovators of 2026 Awards",
+      "source": "PRNewswire",
+      "source_url": "https://www.prnewswire.com/news-releases/7shifts-celebrates-hospitalitys-standout-leaders-with-the-restaurant-innovators-of-2026-awards-302953114.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "The restaurant HR platform 7shifts announced the 32 recipients of its second annual Restaurant Innovators Awards, recognizing industry leaders shaping the future of restaurant operations and hospitality.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-03"
     },
     {
       "date": "2026-11-25",
-      "headline": "How much is dump truck insurance? 2026 cost per month",
-      "source": "Florin.Inc",
-      "source_url": "https://florin.inc/blog/dump-truck-insurance-cost",
+      "headline": "Grease Trap Maintenance Guide: Schedules and Colorado Rules",
+      "source": "McDonald Farms Inc.",
+      "source_url": "https://mcdonaldfarmsinc.com/grease-trap-cleaning-complete-guide-for-restaurants-commercial-kitchens/",
       "category": "Labor/Ops",
       "categories": [
         "Labor/Ops"
       ],
-      "summary": "Recent 2026 analysis confirms waste hauler insurance costs with Insureon median at $987/month ($11,847/year) for commercial auto. Addresses operational cost pressures across the waste hauling sector.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "City Reports 1,328-Gallon Grease Sewer Overflow",
-      "source": "WiseVoter",
-      "source_url": "https://wisevoter.com/world/us/sc/columbia/2026/11/26/columbia-sewer-overflow-garners-ferry-grease",
-      "category": "Regulatory",
-      "categories": [
-        "Regulatory",
-        "Infrastructure"
-      ],
-      "summary": "The City of Columbia reported a 1,328-gallon grease-related sewer overflow at Garners Ferry Road to South Carolina environmental regulators after it ran for approximately one day. The overflow resulted from grease blockage in a city sewer line and was reported to the state's Department of Environmental Services on November 24, 2026.",
+      "summary": "Updated guidance on grease trap cleaning schedules and FOG compliance requirements in Colorado jurisdictions, including Boulder's December 31, 2026 deadline for businesses to install grease removal devices.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -355,7 +313,7 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-02"
+      "first_seen_date": "2026-12-03"
     }
   ]
 }
