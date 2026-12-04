@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-04",
+    "headline": "2 Raleigh overflows release 40,000 gallons of raw sewage Thursday",
+    "source": "CBS 17",
+    "source_url": "https://www.cbs17.com/news/local-news/wake-county-news/2-raleigh-overflows-release-40000-gallons-of-raw-sewage-thursday/",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Raleigh experienced two sewer overflows releasing 40,000 gallons of raw sewage. Officials cited grease, debris, wipes, and other improper items entering the sewer system as causes of blockages and overflows.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Black, slimy residue in ice maker: Lancaster County restaurant inspections, Dec. 4, 2026",
+    "source": "LancasterOnline",
+    "source_url": "https://lancasteronline.com/business/restaurant_inspections/black-slimy-residue-in-ice-maker-lancaster-county-restaurant-inspections-dec-4-2026/article_89fee2f9-d965-41cb-aeb5-6cf537812f34.html",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Restaurant health inspections in Lancaster County, Pennsylvania documented grease bucket maintenance issues at multiple establishments. Jack's Family Tavern and House Of Pizza both had violations related to grease bucket buildup requiring more frequent cleaning or replacement.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "These 8 Phoenix restaurants are now closed",
+    "source": "Phoenix New Times",
+    "source_url": "https://www.phoenixnewtimes.com/food-drink/phoenix-restaurants-closed-in-november-40720689/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Phoenix New Times reported on eight recent restaurant closures in the area, including Hana Japanese Eatery which closed after nearly 20 years, Wiki-licious Malasadas Bakery's Mesa location, and Barstool Scottsdale.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Palm Coast Approves $185M Wastewater Plant Expansion",
+    "source": "Wisevoter",
+    "source_url": "https://wisevoter.com/world/us/fl/palm-coast/2026/12/04/palm-coast-wastewater-plant-expansion-185-million",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "Palm Coast City Council approved utility rate increases and borrowing to fund a $185 million expansion of Wastewater Treatment Plant 1, adding 4 million gallons of daily capacity. The expansion follows a state consent order process requiring utilities to add wastewater capacity after Hurricane Milton storm-driven flows exceeded design limits.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
     "date": "2026-12-03",
     "headline": "Metro Waste Authority explains where central Iowa's waste goes",
     "source": "Waste360",
@@ -17,6 +93,82 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-03"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Clean Harbors at Goldman Sachs Conference: Growth but Some Cyclicality",
+    "source": "Investing.com",
+    "source_url": "https://ca.investing.com/news/stock-market-news/clean-harbors-at-goldman-sachs-conference-growth-but-some-cyclicality-93CH-4993877",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "Clean Harbors used the Goldman Sachs Industrials and Materials Conference 2026 to outline strong growth and record operating results, noting the company is on track for about 25% EBITDA growth in 2026, with some strength coming from cyclical factors that may ease in 2027.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "16 exciting new restaurants opening in South Florida this December",
+    "source": "Miami New Times",
+    "source_url": "https://www.miaminewtimes.com/restaurants-in-richmond/food-news/dec-3-9-2026/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Miami New Times reported on 16 anticipated restaurant openings in December 2026 across Miami and Broward, including Genghis Cohen, Call Your Mother, Lori's Parm, Julene, and Caruso, with several established restaurants expanding to new locations.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Rants and Raves: The Dallas Food News We're Most (and Least) Excited About in December 2026",
+    "source": "D Magazine",
+    "source_url": "https://www.dmagazine.com/food-drink/2026/12/rants-and-raves-the-dallas-food-news-were-most-and-least-excited-about-in-december-2026/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "D Magazine highlighted December 2026 restaurant developments in Dallas, including new openings like River Sing and Corsaire, and noting delays for Midcult Society. The piece also covered Yearby's Barbecue reopening in a new location.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "New Restaurants Coming to Chicago This Winter",
+    "source": "WTTW",
+    "source_url": "https://wttw.com/playlist/2026/12/03/upcoming-winter-restaurants-we-enter-2027",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "WTTW reported on new restaurant openings expected in Chicago during winter 2026-2027, including The Last Table (late-night dining), Shemroon Kabab House (Persian cuisine opening December 15), and new plant-based restaurant options.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
   },
   {
     "date": "2026-12-02",
@@ -306,6 +458,26 @@
     "first_seen_date": "2026-12-02"
   },
   {
+    "date": "2026-11-28",
+    "headline": "Battling FOG Waste with Technology \u2013 Greasezilla Invades WEFTEC",
+    "source": "GreaseZilla/Industry Blog",
+    "source_url": "https://greasezilla.com/battling-fog-waste-with-technology-greasezilla-invades-weftec/",
+    "category": "Industry Events",
+    "categories": [
+      "Industry Events",
+      "Renewable Fuels"
+    ],
+    "summary": "Greasezilla showcased its FOG separation technology at the WEF-sponsored WEFTEC Conference in Chicago, where municipal wastewater treatment leaders and equipment manufacturers gathered. The company highlighted its patented solution that separates FOG into basic elements, recovering brown grease as an advanced biofuel while returning water to treatment center headworks.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
     "date": "2026-11-26",
     "headline": "Greasezilla Wins PVSC Grease Processing Contract for Newark Bay Facility",
     "source": "iGrow News / ROI-NJ",
@@ -399,6 +571,45 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-03"
+  },
+  {
+    "date": "2026-11-25",
+    "headline": "Holiday FOG: A Recipe for Sewer Problems",
+    "source": "City of Hickory, North Carolina",
+    "source_url": "https://www.hickorync.gov/holiday-fog-recipe-sewer-problems",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Hickory's Public Services department alerts residents to seasonal spike in sewer blockages from FOG and provides disposal best practices to prevent clogs and sewer overflows.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-11-25",
+    "headline": "Top 10 Best Liquid Waste Management Software of 2026",
+    "source": "gitnux.org",
+    "source_url": "https://gitnux.org/best/liquid-waste-management-software/",
+    "category": "Technology",
+    "categories": [
+      "Technology",
+      "Public Co."
+    ],
+    "summary": "Review of liquid waste management software platforms including AMCS with advanced route optimization that recalculates routes around vehicle capacity, service windows, and driver schedules. Covers serviceability features for dispatch control and integration capabilities.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-04"
   },
   {
     "date": "2026-11-24",
