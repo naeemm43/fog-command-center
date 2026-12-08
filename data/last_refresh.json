@@ -1,57 +1,19 @@
 {
-  "timestamp": "2026-12-04T20:36:02Z",
-  "added_news_count": 11,
+  "timestamp": "2026-12-08T01:42:08Z",
+  "added_news_count": 7,
   "added_deals_count": 0,
-  "archived_count": 0,
+  "archived_count": 16,
   "new_today_news": [
     {
-      "date": "2026-12-04",
-      "headline": "2 Raleigh overflows release 40,000 gallons of raw sewage Thursday",
-      "source": "CBS 17",
-      "source_url": "https://www.cbs17.com/news/local-news/wake-county-news/2-raleigh-overflows-release-40000-gallons-of-raw-sewage-thursday/",
-      "category": "Regulatory",
+      "date": "2026-12-08",
+      "headline": "DOT Hazmat Training 2026: Who Needs It and What It Covers",
+      "source": "DOT Motus Compliance",
+      "source_url": "https://dotmotuscompliance.com/dot-hazmat-training/",
+      "category": "Labor/Ops",
       "categories": [
-        "Regulatory"
+        "Labor/Ops"
       ],
-      "summary": "Raleigh experienced two sewer overflows releasing 40,000 gallons of raw sewage. Officials cited grease, debris, wipes, and other improper items entering the sewer system as causes of blockages and overflows.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Black, slimy residue in ice maker: Lancaster County restaurant inspections, Dec. 4, 2026",
-      "source": "LancasterOnline",
-      "source_url": "https://lancasteronline.com/business/restaurant_inspections/black-slimy-residue-in-ice-maker-lancaster-county-restaurant-inspections-dec-4-2026/article_89fee2f9-d965-41cb-aeb5-6cf537812f34.html",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Restaurant health inspections in Lancaster County, Pennsylvania documented grease bucket maintenance issues at multiple establishments. Jack's Family Tavern and House Of Pizza both had violations related to grease bucket buildup requiring more frequent cleaning or replacement.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "These 8 Phoenix restaurants are now closed",
-      "source": "Phoenix New Times",
-      "source_url": "https://www.phoenixnewtimes.com/food-drink/phoenix-restaurants-closed-in-november-40720689/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Phoenix New Times reported on eight recent restaurant closures in the area, including Hana Japanese Eatery which closed after nearly 20 years, Wiki-licious Malasadas Bakery's Mesa location, and Barstool Scottsdale.",
+      "summary": "Updated guidance on DOT hazmat training requirements for drivers and handlers in 2026, covering general awareness, function-specific training, and driver-specific requirements.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -59,56 +21,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
     },
     {
-      "date": "2026-12-04",
-      "headline": "Palm Coast Approves $185M Wastewater Plant Expansion",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com/world/us/fl/palm-coast/2026/12/04/palm-coast-wastewater-plant-expansion-185-million",
-      "category": "Infrastructure",
+      "date": "2026-12-07",
+      "headline": "Hazardous Waste Pros Brace for Greater Volumes and Complexities",
+      "source": "Waste360",
+      "source_url": "https://www.waste360.com/hazardous-waste/hazardous-waste-pros-brace-for-greater-volumes-and-complexities",
+      "category": "Industry Events",
       "categories": [
-        "Infrastructure"
+        "Industry Events"
       ],
-      "summary": "Palm Coast City Council approved utility rate increases and borrowing to fund a $185 million expansion of Wastewater Treatment Plant 1, adding 4 million gallons of daily capacity. The expansion follows a state consent order process requiring utilities to add wastewater capacity after Hurricane Milton storm-driven flows exceeded design limits.",
-      "relevance_score": 3,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Clean Harbors at Goldman Sachs Conference: Growth but Some Cyclicality",
-      "source": "Investing.com",
-      "source_url": "https://ca.investing.com/news/stock-market-news/clean-harbors-at-goldman-sachs-conference-growth-but-some-cyclicality-93CH-4993877",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Clean Harbors used the Goldman Sachs Industrials and Materials Conference 2026 to outline strong growth and record operating results, noting the company is on track for about 25% EBITDA growth in 2026, with some strength coming from cyclical factors that may ease in 2027.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "16 exciting new restaurants opening in South Florida this December",
-      "source": "Miami New Times",
-      "source_url": "https://www.miaminewtimes.com/restaurants-in-richmond/food-news/dec-3-9-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Miami New Times reported on 16 anticipated restaurant openings in December 2026 across Miami and Broward, including Genghis Cohen, Call Your Mother, Lori's Parm, Julene, and Caruso, with several established restaurants expanding to new locations.",
+      "summary": "A new report indicates annual hazardous waste volumes could climb by 5 million tons by 2033, compounding the 30-plus million tons already produced nationwide. The increase is driven by reshoring and new complex waste streams from biotech, semiconductor, and microelectronics industries.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -116,80 +40,20 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Rants and Raves: The Dallas Food News We're Most (and Least) Excited About in December 2026",
-      "source": "D Magazine",
-      "source_url": "https://www.dmagazine.com/food-drink/2026/12/rants-and-raves-the-dallas-food-news-were-most-and-least-excited-about-in-december-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "D Magazine highlighted December 2026 restaurant developments in Dallas, including new openings like River Sing and Corsaire, and noting delays for Midcult Society. The piece also covered Yearby's Barbecue reopening in a new location.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "New Restaurants Coming to Chicago This Winter",
-      "source": "WTTW",
-      "source_url": "https://wttw.com/playlist/2026/12/03/upcoming-winter-restaurants-we-enter-2027",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "WTTW reported on new restaurant openings expected in Chicago during winter 2026-2027, including The Last Table (late-night dining), Shemroon Kabab House (Persian cuisine opening December 15), and new plant-based restaurant options.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
     }
   ],
   "recent_news": [
     {
-      "date": "2026-11-28",
-      "headline": "Battling FOG Waste with Technology \u2013 Greasezilla Invades WEFTEC",
-      "source": "GreaseZilla/Industry Blog",
-      "source_url": "https://greasezilla.com/battling-fog-waste-with-technology-greasezilla-invades-weftec/",
-      "category": "Industry Events",
+      "date": "2026-12-02",
+      "headline": "U.S. Food Waste Pact 2026 Data Report",
+      "source": "ReFED / U.S. Food Waste Pact",
+      "source_url": "https://foodwastepact.refed.org/resources/u-s-food-waste-pact-2026-data-report/",
+      "category": "ESG",
       "categories": [
-        "Industry Events",
-        "Renewable Fuels"
+        "ESG"
       ],
-      "summary": "Greasezilla showcased its FOG separation technology at the WEF-sponsored WEFTEC Conference in Chicago, where municipal wastewater treatment leaders and equipment manufacturers gathered. The company highlighted its patented solution that separates FOG into basic elements, recovering brown grease as an advanced biofuel while returning water to treatment center headworks.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    }
-  ],
-  "backfill_news": [
-    {
-      "date": "2026-11-25",
-      "headline": "Holiday FOG: A Recipe for Sewer Problems",
-      "source": "City of Hickory, North Carolina",
-      "source_url": "https://www.hickorync.gov/holiday-fog-recipe-sewer-problems",
-      "category": "Regulatory",
-      "categories": [
-        "Regulatory"
-      ],
-      "summary": "Hickory's Public Services department alerts residents to seasonal spike in sewer blockages from FOG and provides disposal best practices to prevent clogs and sewer overflows.",
+      "summary": "Retail and foodservice signatories report progress on food waste reduction for the third consecutive year, with foodservice landfill rates declining 40.7% since 2023 and composting rates increasing 36%. The report details how ESG-driven data collection is enabling scale-wide waste diversion.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -197,19 +61,20 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
+      "first_seen_date": "2026-12-08"
+    }
+  ],
+  "backfill_news": [
     {
-      "date": "2026-11-25",
-      "headline": "Top 10 Best Liquid Waste Management Software of 2026",
-      "source": "gitnux.org",
-      "source_url": "https://gitnux.org/best/liquid-waste-management-software/",
-      "category": "Technology",
+      "date": "2026-11-28",
+      "headline": "This Country Just Turned Used Cooking Oil Into 300,000 Litres of Sustainable Jet Fuel for Airlines",
+      "source": "Aviation A2Z",
+      "source_url": "https://aviationa2z.com/index.php/2026/11/28/chile-turns-used-cooking-oil-into-300000-litres-of-sustainable-jet-fuel-for-airlines/",
+      "category": "Renewable Fuels",
       "categories": [
-        "Technology",
-        "Public Co."
+        "Renewable Fuels"
       ],
-      "summary": "Review of liquid waste management software platforms including AMCS with advanced route optimization that recalculates routes around vehicle capacity, service windows, and driver schedules. Covers serviceability features for dispatch control and integration capabilities.",
+      "summary": "Chile's Enap produces 300,000 litres of SAF from used cooking oil, with SGS confirming international standards and an estimated 80% lifecycle emissions reduction. The fuel was manufactured through a co-processing method that incorporates used cooking oil into existing refinery operations.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -217,59 +82,81 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "Grease Trap & Used Cooking Oil PE Roll-Up Tracker 2026: UCO Consolidators",
+      "source": "CTA Acquisitions",
+      "source_url": "https://ctacquisitions.com/guides/grease-trap-cooking-oil-pe-rollup-tracker-2026/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "M&A",
+        "Public Co.",
+        "Renewable Fuels"
+      ],
+      "summary": "Industry consolidation tracker highlighting key players in grease trap and UCO collection. Liquid Environmental Solutions (LES) transitioned from Audax Private Equity to Goldman Sachs Alternatives in 2025; Darling Ingredients (NYSE: DAR) through DAR PRO Solutions dominates public UCO aggregation; Denali Water Solutions backed by TPG operates grease and FOG routes.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Economic Watch: Waste cooking oil finds new life for jet fuel in China",
+      "source": "Xinhua (via English News)",
+      "source_url": "https://english.news.cn/20261125/e1cdc368b74b4cf0971df58db9ef2104/c.html",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Used cooking oil has become a valuable material in north China's Hebei Province, as local factories are turning tonnes of left-over grease into feedstock for aviation fuel, driven by global climate rules and limited supply of green energy sources. The European Union's new rules require fuel suppliers to use more SAF over time, which makes buyers compete harder for reliable, properly tracked waste oil.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Zacks Research Raises Clean Harbors FY2026 EPS Estimate to $10.33 from $9.51",
+      "source": "MarketBeat",
+      "source_url": "https://www.marketbeat.com/instant-alerts/estimates-zacks-research-comments-on-clean-harbors-fy2026-earnings-2026-11-20/",
+      "category": "Public Co.",
+      "categories": [
+        "Public Co."
+      ],
+      "summary": "Zacks Research lifted FY2026 earnings estimates for Clean Harbors, projecting $10.33 EPS for the year, up from prior forecast of $9.51. Q3 revenue of $1.87 billion exceeded analyst expectations of $1.73 billion.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-04",
-      "headline": "2 Raleigh overflows release 40,000 gallons of raw sewage Thursday",
-      "source": "CBS 17",
-      "source_url": "https://www.cbs17.com/news/local-news/wake-county-news/2-raleigh-overflows-release-40000-gallons-of-raw-sewage-thursday/",
-      "category": "Regulatory",
+      "date": "2026-12-08",
+      "headline": "DOT Hazmat Training 2026: Who Needs It and What It Covers",
+      "source": "DOT Motus Compliance",
+      "source_url": "https://dotmotuscompliance.com/dot-hazmat-training/",
+      "category": "Labor/Ops",
       "categories": [
-        "Regulatory"
+        "Labor/Ops"
       ],
-      "summary": "Raleigh experienced two sewer overflows releasing 40,000 gallons of raw sewage. Officials cited grease, debris, wipes, and other improper items entering the sewer system as causes of blockages and overflows.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Black, slimy residue in ice maker: Lancaster County restaurant inspections, Dec. 4, 2026",
-      "source": "LancasterOnline",
-      "source_url": "https://lancasteronline.com/business/restaurant_inspections/black-slimy-residue-in-ice-maker-lancaster-county-restaurant-inspections-dec-4-2026/article_89fee2f9-d965-41cb-aeb5-6cf537812f34.html",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Restaurant health inspections in Lancaster County, Pennsylvania documented grease bucket maintenance issues at multiple establishments. Jack's Family Tavern and House Of Pizza both had violations related to grease bucket buildup requiring more frequent cleaning or replacement.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "These 8 Phoenix restaurants are now closed",
-      "source": "Phoenix New Times",
-      "source_url": "https://www.phoenixnewtimes.com/food-drink/phoenix-restaurants-closed-in-november-40720689/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Phoenix New Times reported on eight recent restaurant closures in the area, including Hana Japanese Eatery which closed after nearly 20 years, Wiki-licious Malasadas Bakery's Mesa location, and Barstool Scottsdale.",
+      "summary": "Updated guidance on DOT hazmat training requirements for drivers and handlers in 2026, covering general awareness, function-specific training, and driver-specific requirements.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -277,37 +164,116 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
     },
     {
-      "date": "2026-12-04",
-      "headline": "Palm Coast Approves $185M Wastewater Plant Expansion",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com/world/us/fl/palm-coast/2026/12/04/palm-coast-wastewater-plant-expansion-185-million",
-      "category": "Infrastructure",
+      "date": "2026-12-07",
+      "headline": "Hazardous Waste Pros Brace for Greater Volumes and Complexities",
+      "source": "Waste360",
+      "source_url": "https://www.waste360.com/hazardous-waste/hazardous-waste-pros-brace-for-greater-volumes-and-complexities",
+      "category": "Industry Events",
       "categories": [
-        "Infrastructure"
+        "Industry Events"
       ],
-      "summary": "Palm Coast City Council approved utility rate increases and borrowing to fund a $185 million expansion of Wastewater Treatment Plant 1, adding 4 million gallons of daily capacity. The expansion follows a state consent order process requiring utilities to add wastewater capacity after Hurricane Milton storm-driven flows exceeded design limits.",
-      "relevance_score": 3,
+      "summary": "A new report indicates annual hazardous waste volumes could climb by 5 million tons by 2033, compounding the 30-plus million tons already produced nationwide. The increase is driven by reshoring and new complex waste streams from biotech, semiconductor, and microelectronics industries.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
     },
     {
-      "date": "2026-12-03",
-      "headline": "Clean Harbors at Goldman Sachs Conference: Growth but Some Cyclicality",
-      "source": "Investing.com",
-      "source_url": "https://ca.investing.com/news/stock-market-news/clean-harbors-at-goldman-sachs-conference-growth-but-some-cyclicality-93CH-4993877",
+      "date": "2026-12-02",
+      "headline": "U.S. Food Waste Pact 2026 Data Report",
+      "source": "ReFED / U.S. Food Waste Pact",
+      "source_url": "https://foodwastepact.refed.org/resources/u-s-food-waste-pact-2026-data-report/",
+      "category": "ESG",
+      "categories": [
+        "ESG"
+      ],
+      "summary": "Retail and foodservice signatories report progress on food waste reduction for the third consecutive year, with foodservice landfill rates declining 40.7% since 2023 and composting rates increasing 36%. The report details how ESG-driven data collection is enabling scale-wide waste diversion.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-28",
+      "headline": "This Country Just Turned Used Cooking Oil Into 300,000 Litres of Sustainable Jet Fuel for Airlines",
+      "source": "Aviation A2Z",
+      "source_url": "https://aviationa2z.com/index.php/2026/11/28/chile-turns-used-cooking-oil-into-300000-litres-of-sustainable-jet-fuel-for-airlines/",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Chile's Enap produces 300,000 litres of SAF from used cooking oil, with SGS confirming international standards and an estimated 80% lifecycle emissions reduction. The fuel was manufactured through a co-processing method that incorporates used cooking oil into existing refinery operations.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "Grease Trap & Used Cooking Oil PE Roll-Up Tracker 2026: UCO Consolidators",
+      "source": "CTA Acquisitions",
+      "source_url": "https://ctacquisitions.com/guides/grease-trap-cooking-oil-pe-rollup-tracker-2026/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "M&A",
+        "Public Co.",
+        "Renewable Fuels"
+      ],
+      "summary": "Industry consolidation tracker highlighting key players in grease trap and UCO collection. Liquid Environmental Solutions (LES) transitioned from Audax Private Equity to Goldman Sachs Alternatives in 2025; Darling Ingredients (NYSE: DAR) through DAR PRO Solutions dominates public UCO aggregation; Denali Water Solutions backed by TPG operates grease and FOG routes.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Economic Watch: Waste cooking oil finds new life for jet fuel in China",
+      "source": "Xinhua (via English News)",
+      "source_url": "https://english.news.cn/20261125/e1cdc368b74b4cf0971df58db9ef2104/c.html",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Used cooking oil has become a valuable material in north China's Hebei Province, as local factories are turning tonnes of left-over grease into feedstock for aviation fuel, driven by global climate rules and limited supply of green energy sources. The European Union's new rules require fuel suppliers to use more SAF over time, which makes buyers compete harder for reliable, properly tracked waste oil.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Zacks Research Raises Clean Harbors FY2026 EPS Estimate to $10.33 from $9.51",
+      "source": "MarketBeat",
+      "source_url": "https://www.marketbeat.com/instant-alerts/estimates-zacks-research-comments-on-clean-harbors-fy2026-earnings-2026-11-20/",
       "category": "Public Co.",
       "categories": [
         "Public Co."
       ],
-      "summary": "Clean Harbors used the Goldman Sachs Industrials and Materials Conference 2026 to outline strong growth and record operating results, noting the company is on track for about 25% EBITDA growth in 2026, with some strength coming from cyclical factors that may ease in 2027.",
+      "summary": "Zacks Research lifted FY2026 earnings estimates for Clean Harbors, projecting $10.33 EPS for the year, up from prior forecast of $9.51. Q3 revenue of $1.87 billion exceeded analyst expectations of $1.73 billion.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -315,123 +281,7 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "16 exciting new restaurants opening in South Florida this December",
-      "source": "Miami New Times",
-      "source_url": "https://www.miaminewtimes.com/restaurants-in-richmond/food-news/dec-3-9-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Miami New Times reported on 16 anticipated restaurant openings in December 2026 across Miami and Broward, including Genghis Cohen, Call Your Mother, Lori's Parm, Julene, and Caruso, with several established restaurants expanding to new locations.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Rants and Raves: The Dallas Food News We're Most (and Least) Excited About in December 2026",
-      "source": "D Magazine",
-      "source_url": "https://www.dmagazine.com/food-drink/2026/12/rants-and-raves-the-dallas-food-news-were-most-and-least-excited-about-in-december-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "D Magazine highlighted December 2026 restaurant developments in Dallas, including new openings like River Sing and Corsaire, and noting delays for Midcult Society. The piece also covered Yearby's Barbecue reopening in a new location.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "New Restaurants Coming to Chicago This Winter",
-      "source": "WTTW",
-      "source_url": "https://wttw.com/playlist/2026/12/03/upcoming-winter-restaurants-we-enter-2027",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "WTTW reported on new restaurant openings expected in Chicago during winter 2026-2027, including The Last Table (late-night dining), Shemroon Kabab House (Persian cuisine opening December 15), and new plant-based restaurant options.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Battling FOG Waste with Technology \u2013 Greasezilla Invades WEFTEC",
-      "source": "GreaseZilla/Industry Blog",
-      "source_url": "https://greasezilla.com/battling-fog-waste-with-technology-greasezilla-invades-weftec/",
-      "category": "Industry Events",
-      "categories": [
-        "Industry Events",
-        "Renewable Fuels"
-      ],
-      "summary": "Greasezilla showcased its FOG separation technology at the WEF-sponsored WEFTEC Conference in Chicago, where municipal wastewater treatment leaders and equipment manufacturers gathered. The company highlighted its patented solution that separates FOG into basic elements, recovering brown grease as an advanced biofuel while returning water to treatment center headworks.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Holiday FOG: A Recipe for Sewer Problems",
-      "source": "City of Hickory, North Carolina",
-      "source_url": "https://www.hickorync.gov/holiday-fog-recipe-sewer-problems",
-      "category": "Regulatory",
-      "categories": [
-        "Regulatory"
-      ],
-      "summary": "Hickory's Public Services department alerts residents to seasonal spike in sewer blockages from FOG and provides disposal best practices to prevent clogs and sewer overflows.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Top 10 Best Liquid Waste Management Software of 2026",
-      "source": "gitnux.org",
-      "source_url": "https://gitnux.org/best/liquid-waste-management-software/",
-      "category": "Technology",
-      "categories": [
-        "Technology",
-        "Public Co."
-      ],
-      "summary": "Review of liquid waste management software platforms including AMCS with advanced route optimization that recalculates routes around vehicle capacity, service windows, and driver schedules. Covers serviceability features for dispatch control and integration capabilities.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-04"
+      "first_seen_date": "2026-12-08"
     }
   ]
 }
