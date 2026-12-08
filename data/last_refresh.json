@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-08T01:42:08Z",
-  "added_news_count": 7,
+  "timestamp": "2026-12-08T23:24:22Z",
+  "added_news_count": 5,
   "added_deals_count": 0,
-  "archived_count": 16,
+  "archived_count": 0,
   "new_today_news": [
     {
-      "date": "2026-12-08",
-      "headline": "DOT Hazmat Training 2026: Who Needs It and What It Covers",
-      "source": "DOT Motus Compliance",
-      "source_url": "https://dotmotuscompliance.com/dot-hazmat-training/",
-      "category": "Labor/Ops",
+      "date": "2026-12-07",
+      "headline": "U.S. Restaurant Industry Loses 21,600 Jobs in November 2026",
+      "source": "Restaurant Times",
+      "source_url": "https://www.restauranttimes.com/news/politics/us-restaurant-industry-lost-jobs-in-november/",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Updated guidance on DOT hazmat training requirements for drivers and handlers in 2026, covering general awareness, function-specific training, and driver-specific requirements.",
+      "summary": "U.S. restaurant and bar industry cut 21,600 jobs in November 2026, bringing year-to-date losses to 8,000 jobs. The industry faces weakening employment trends despite earlier 2026 projections of growth.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -25,14 +25,14 @@
     },
     {
       "date": "2026-12-07",
-      "headline": "Hazardous Waste Pros Brace for Greater Volumes and Complexities",
-      "source": "Waste360",
-      "source_url": "https://www.waste360.com/hazardous-waste/hazardous-waste-pros-brace-for-greater-volumes-and-complexities",
-      "category": "Industry Events",
+      "headline": "Dozens of local restaurants in Nashville have closed in 2026",
+      "source": "WKRN News",
+      "source_url": "https://wkrn.com/news/local-news/nashville/dozens-of-nashville-restaurant-closures-in-2026",
+      "category": "Restaurant",
       "categories": [
-        "Industry Events"
+        "Restaurant"
       ],
-      "summary": "A new report indicates annual hazardous waste volumes could climb by 5 million tons by 2033, compounding the 30-plus million tons already produced nationwide. The increase is driven by reshoring and new complex waste streams from biotech, semiconductor, and microelectronics industries.",
+      "summary": "Nashville's culinary scene experienced roughly 40 restaurant closures in 2026, including Party Fowl's East Nashville location. Closures signal broader industry challenges affecting food service operations.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -45,15 +45,15 @@
   ],
   "recent_news": [
     {
-      "date": "2026-12-02",
-      "headline": "U.S. Food Waste Pact 2026 Data Report",
-      "source": "ReFED / U.S. Food Waste Pact",
-      "source_url": "https://foodwastepact.refed.org/resources/u-s-food-waste-pact-2026-data-report/",
-      "category": "ESG",
+      "date": "2026-12-06",
+      "headline": "Delaware Seeks Public Comment on Permit to Spread Restaurant Grease Waste on Farm Near Delmar",
+      "source": "ByteWire News",
+      "source_url": "https://bytewire.news/delaware-seeks-public-comment-on-permit-to-spread-restaurant-grease-waste-on-farm-near-delmar/",
+      "category": "Public Co.",
       "categories": [
-        "ESG"
+        "Public Co."
       ],
-      "summary": "Retail and foodservice signatories report progress on food waste reduction for the third consecutive year, with foodservice landfill rates declining 40.7% since 2023 and composting rates increasing 36%. The report details how ESG-driven data collection is enabling scale-wide waste diversion.",
+      "summary": "McMullen Septic Service applied to Delaware environmental regulators for a permit to spread restaurant grease-trap waste on a four-acre section of the Smith Farm near Delmar. This reflects ongoing regulatory activity in the non-hazardous liquid waste management sector.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -62,41 +62,18 @@
       "longitude": null,
       "zoom_hint": null,
       "first_seen_date": "2026-12-08"
-    }
-  ],
-  "backfill_news": [
-    {
-      "date": "2026-11-28",
-      "headline": "This Country Just Turned Used Cooking Oil Into 300,000 Litres of Sustainable Jet Fuel for Airlines",
-      "source": "Aviation A2Z",
-      "source_url": "https://aviationa2z.com/index.php/2026/11/28/chile-turns-used-cooking-oil-into-300000-litres-of-sustainable-jet-fuel-for-airlines/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Chile's Enap produces 300,000 litres of SAF from used cooking oil, with SGS confirming international standards and an estimated 80% lifecycle emissions reduction. The fuel was manufactured through a co-processing method that incorporates used cooking oil into existing refinery operations.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
     },
     {
-      "date": "2026-11-26",
-      "headline": "Grease Trap & Used Cooking Oil PE Roll-Up Tracker 2026: UCO Consolidators",
-      "source": "CTA Acquisitions",
-      "source_url": "https://ctacquisitions.com/guides/grease-trap-cooking-oil-pe-rollup-tracker-2026/",
-      "category": "Restaurant",
+      "date": "2026-12-04",
+      "headline": "Darling Ingredients Wins Rabobank's 2026 North America Leadership Award",
+      "source": "Yahoo Finance / Rabobank",
+      "source_url": "https://finance.yahoo.com/energy/articles/darling-ingredients-wins-rabobanks-2026-121500248.html",
+      "category": "Renewable Fuels",
       "categories": [
-        "Restaurant",
-        "M&A",
-        "Public Co.",
-        "Renewable Fuels"
+        "Renewable Fuels",
+        "Public Co."
       ],
-      "summary": "Industry consolidation tracker highlighting key players in grease trap and UCO collection. Liquid Environmental Solutions (LES) transitioned from Audax Private Equity to Goldman Sachs Alternatives in 2025; Darling Ingredients (NYSE: DAR) through DAR PRO Solutions dominates public UCO aggregation; Denali Water Solutions backed by TPG operates grease and FOG routes.",
+      "summary": "Darling Ingredients received Rabobank's 2026 North America Leadership Award for turning food and animal-agriculture materials into renewable energy and ingredients at commercial scale. The company processes about 15% of the world's agricultural by-products and is one of the largest renewable energy producers.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -107,35 +84,16 @@
       "first_seen_date": "2026-12-08"
     },
     {
-      "date": "2026-11-25",
-      "headline": "Economic Watch: Waste cooking oil finds new life for jet fuel in China",
-      "source": "Xinhua (via English News)",
-      "source_url": "https://english.news.cn/20261125/e1cdc368b74b4cf0971df58db9ef2104/c.html",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Used cooking oil has become a valuable material in north China's Hebei Province, as local factories are turning tonnes of left-over grease into feedstock for aviation fuel, driven by global climate rules and limited supply of green energy sources. The European Union's new rules require fuel suppliers to use more SAF over time, which makes buyers compete harder for reliable, properly tracked waste oil.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Zacks Research Raises Clean Harbors FY2026 EPS Estimate to $10.33 from $9.51",
-      "source": "MarketBeat",
-      "source_url": "https://www.marketbeat.com/instant-alerts/estimates-zacks-research-comments-on-clean-harbors-fy2026-earnings-2026-11-20/",
+      "date": "2026-12-02",
+      "headline": "Brooks Grease Service Expands Operations for Commercial Grease Traps in Oklahoma City",
+      "source": "PressAdvantage",
+      "source_url": "https://signalnewsbinghamton.com/press-releases/152587/brooks-grease-service-expands-operations-for-commercial-grease-traps-in-oklahoma-city/",
       "category": "Public Co.",
       "categories": [
         "Public Co."
       ],
-      "summary": "Zacks Research lifted FY2026 earnings estimates for Clean Harbors, projecting $10.33 EPS for the year, up from prior forecast of $9.51. Q3 revenue of $1.87 billion exceeded analyst expectations of $1.73 billion.",
-      "relevance_score": 5,
+      "summary": "Brooks Grease Service announced expansion of environmental service offerings with specialized maintenance and management solutions for commercial grease traps in Oklahoma City. The program assists restaurants, hospitality venues, and food operations in managing fats, oils, and grease waste while adhering to municipal wastewater regulations.",
+      "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
@@ -145,18 +103,19 @@
       "first_seen_date": "2026-12-08"
     }
   ],
+  "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-08",
-      "headline": "DOT Hazmat Training 2026: Who Needs It and What It Covers",
-      "source": "DOT Motus Compliance",
-      "source_url": "https://dotmotuscompliance.com/dot-hazmat-training/",
-      "category": "Labor/Ops",
+      "date": "2026-12-07",
+      "headline": "U.S. Restaurant Industry Loses 21,600 Jobs in November 2026",
+      "source": "Restaurant Times",
+      "source_url": "https://www.restauranttimes.com/news/politics/us-restaurant-industry-lost-jobs-in-november/",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Updated guidance on DOT hazmat training requirements for drivers and handlers in 2026, covering general awareness, function-specific training, and driver-specific requirements.",
+      "summary": "U.S. restaurant and bar industry cut 21,600 jobs in November 2026, bringing year-to-date losses to 8,000 jobs. The industry faces weakening employment trends despite earlier 2026 projections of growth.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -168,15 +127,54 @@
     },
     {
       "date": "2026-12-07",
-      "headline": "Hazardous Waste Pros Brace for Greater Volumes and Complexities",
-      "source": "Waste360",
-      "source_url": "https://www.waste360.com/hazardous-waste/hazardous-waste-pros-brace-for-greater-volumes-and-complexities",
-      "category": "Industry Events",
+      "headline": "Dozens of local restaurants in Nashville have closed in 2026",
+      "source": "WKRN News",
+      "source_url": "https://wkrn.com/news/local-news/nashville/dozens-of-nashville-restaurant-closures-in-2026",
+      "category": "Restaurant",
       "categories": [
-        "Industry Events"
+        "Restaurant"
       ],
-      "summary": "A new report indicates annual hazardous waste volumes could climb by 5 million tons by 2033, compounding the 30-plus million tons already produced nationwide. The increase is driven by reshoring and new complex waste streams from biotech, semiconductor, and microelectronics industries.",
+      "summary": "Nashville's culinary scene experienced roughly 40 restaurant closures in 2026, including Party Fowl's East Nashville location. Closures signal broader industry challenges affecting food service operations.",
       "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-12-06",
+      "headline": "Delaware Seeks Public Comment on Permit to Spread Restaurant Grease Waste on Farm Near Delmar",
+      "source": "ByteWire News",
+      "source_url": "https://bytewire.news/delaware-seeks-public-comment-on-permit-to-spread-restaurant-grease-waste-on-farm-near-delmar/",
+      "category": "Public Co.",
+      "categories": [
+        "Public Co."
+      ],
+      "summary": "McMullen Septic Service applied to Delaware environmental regulators for a permit to spread restaurant grease-trap waste on a four-acre section of the Smith Farm near Delmar. This reflects ongoing regulatory activity in the non-hazardous liquid waste management sector.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-08"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Darling Ingredients Wins Rabobank's 2026 North America Leadership Award",
+      "source": "Yahoo Finance / Rabobank",
+      "source_url": "https://finance.yahoo.com/energy/articles/darling-ingredients-wins-rabobanks-2026-121500248.html",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels",
+        "Public Co."
+      ],
+      "summary": "Darling Ingredients received Rabobank's 2026 North America Leadership Award for turning food and animal-agriculture materials into renewable energy and ingredients at commercial scale. The company processes about 15% of the world's agricultural by-products and is one of the largest renewable energy producers.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
@@ -187,94 +185,15 @@
     },
     {
       "date": "2026-12-02",
-      "headline": "U.S. Food Waste Pact 2026 Data Report",
-      "source": "ReFED / U.S. Food Waste Pact",
-      "source_url": "https://foodwastepact.refed.org/resources/u-s-food-waste-pact-2026-data-report/",
-      "category": "ESG",
-      "categories": [
-        "ESG"
-      ],
-      "summary": "Retail and foodservice signatories report progress on food waste reduction for the third consecutive year, with foodservice landfill rates declining 40.7% since 2023 and composting rates increasing 36%. The report details how ESG-driven data collection is enabling scale-wide waste diversion.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "This Country Just Turned Used Cooking Oil Into 300,000 Litres of Sustainable Jet Fuel for Airlines",
-      "source": "Aviation A2Z",
-      "source_url": "https://aviationa2z.com/index.php/2026/11/28/chile-turns-used-cooking-oil-into-300000-litres-of-sustainable-jet-fuel-for-airlines/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Chile's Enap produces 300,000 litres of SAF from used cooking oil, with SGS confirming international standards and an estimated 80% lifecycle emissions reduction. The fuel was manufactured through a co-processing method that incorporates used cooking oil into existing refinery operations.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Grease Trap & Used Cooking Oil PE Roll-Up Tracker 2026: UCO Consolidators",
-      "source": "CTA Acquisitions",
-      "source_url": "https://ctacquisitions.com/guides/grease-trap-cooking-oil-pe-rollup-tracker-2026/",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant",
-        "M&A",
-        "Public Co.",
-        "Renewable Fuels"
-      ],
-      "summary": "Industry consolidation tracker highlighting key players in grease trap and UCO collection. Liquid Environmental Solutions (LES) transitioned from Audax Private Equity to Goldman Sachs Alternatives in 2025; Darling Ingredients (NYSE: DAR) through DAR PRO Solutions dominates public UCO aggregation; Denali Water Solutions backed by TPG operates grease and FOG routes.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Economic Watch: Waste cooking oil finds new life for jet fuel in China",
-      "source": "Xinhua (via English News)",
-      "source_url": "https://english.news.cn/20261125/e1cdc368b74b4cf0971df58db9ef2104/c.html",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Used cooking oil has become a valuable material in north China's Hebei Province, as local factories are turning tonnes of left-over grease into feedstock for aviation fuel, driven by global climate rules and limited supply of green energy sources. The European Union's new rules require fuel suppliers to use more SAF over time, which makes buyers compete harder for reliable, properly tracked waste oil.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-08"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Zacks Research Raises Clean Harbors FY2026 EPS Estimate to $10.33 from $9.51",
-      "source": "MarketBeat",
-      "source_url": "https://www.marketbeat.com/instant-alerts/estimates-zacks-research-comments-on-clean-harbors-fy2026-earnings-2026-11-20/",
+      "headline": "Brooks Grease Service Expands Operations for Commercial Grease Traps in Oklahoma City",
+      "source": "PressAdvantage",
+      "source_url": "https://signalnewsbinghamton.com/press-releases/152587/brooks-grease-service-expands-operations-for-commercial-grease-traps-in-oklahoma-city/",
       "category": "Public Co.",
       "categories": [
         "Public Co."
       ],
-      "summary": "Zacks Research lifted FY2026 earnings estimates for Clean Harbors, projecting $10.33 EPS for the year, up from prior forecast of $9.51. Q3 revenue of $1.87 billion exceeded analyst expectations of $1.73 billion.",
-      "relevance_score": 5,
+      "summary": "Brooks Grease Service announced expansion of environmental service offerings with specialized maintenance and management solutions for commercial grease traps in Oklahoma City. The program assists restaurants, hospitality venues, and food operations in managing fats, oils, and grease waste while adhering to municipal wastewater regulations.",
+      "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,

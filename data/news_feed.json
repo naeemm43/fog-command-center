@@ -38,6 +38,63 @@
     "first_seen_date": "2026-12-08"
   },
   {
+    "date": "2026-12-07",
+    "headline": "U.S. Restaurant Industry Loses 21,600 Jobs in November 2026",
+    "source": "Restaurant Times",
+    "source_url": "https://www.restauranttimes.com/news/politics/us-restaurant-industry-lost-jobs-in-november/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "U.S. restaurant and bar industry cut 21,600 jobs in November 2026, bringing year-to-date losses to 8,000 jobs. The industry faces weakening employment trends despite earlier 2026 projections of growth.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Dozens of local restaurants in Nashville have closed in 2026",
+    "source": "WKRN News",
+    "source_url": "https://wkrn.com/news/local-news/nashville/dozens-of-nashville-restaurant-closures-in-2026",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Nashville's culinary scene experienced roughly 40 restaurant closures in 2026, including Party Fowl's East Nashville location. Closures signal broader industry challenges affecting food service operations.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Delaware Seeks Public Comment on Permit to Spread Restaurant Grease Waste on Farm Near Delmar",
+    "source": "ByteWire News",
+    "source_url": "https://bytewire.news/delaware-seeks-public-comment-on-permit-to-spread-restaurant-grease-waste-on-farm-near-delmar/",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "McMullen Septic Service applied to Delaware environmental regulators for a permit to spread restaurant grease-trap waste on a four-acre section of the Smith Farm near Delmar. This reflects ongoing regulatory activity in the non-hazardous liquid waste management sector.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-08"
+  },
+  {
     "date": "2026-12-04",
     "headline": "2 Raleigh overflows release 40,000 gallons of raw sewage Thursday",
     "source": "CBS 17",
@@ -112,6 +169,26 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Darling Ingredients Wins Rabobank's 2026 North America Leadership Award",
+    "source": "Yahoo Finance / Rabobank",
+    "source_url": "https://finance.yahoo.com/energy/articles/darling-ingredients-wins-rabobanks-2026-121500248.html",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels",
+      "Public Co."
+    ],
+    "summary": "Darling Ingredients received Rabobank's 2026 North America Leadership Award for turning food and animal-agriculture materials into renewable energy and ingredients at commercial scale. The company processes about 15% of the world's agricultural by-products and is one of the largest renewable energy producers.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-08"
   },
   {
     "date": "2026-12-03",
@@ -333,6 +410,25 @@
     ],
     "summary": "Retail and foodservice signatories report progress on food waste reduction for the third consecutive year, with foodservice landfill rates declining 40.7% since 2023 and composting rates increasing 36%. The report details how ESG-driven data collection is enabling scale-wide waste diversion.",
     "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Brooks Grease Service Expands Operations for Commercial Grease Traps in Oklahoma City",
+    "source": "PressAdvantage",
+    "source_url": "https://signalnewsbinghamton.com/press-releases/152587/brooks-grease-service-expands-operations-for-commercial-grease-traps-in-oklahoma-city/",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "Brooks Grease Service announced expansion of environmental service offerings with specialized maintenance and management solutions for commercial grease traps in Oklahoma City. The program assists restaurants, hospitality venues, and food operations in managing fats, oils, and grease waste while adhering to municipal wastewater regulations.",
+    "relevance_score": 4,
     "is_deal": false,
     "is_target_market": false,
     "target_market_name": null,
