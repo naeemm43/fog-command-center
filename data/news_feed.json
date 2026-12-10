@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-09",
+    "headline": "A $100 million used cooking oil heist, a man called 'Peter the Greek' and a Newark garage near the airport",
+    "source": "Yahoo News",
+    "source_url": "https://yahoo.com/news/us/articles/100-million-used-cooking-oil-161358586.html",
+    "category": "ESG",
+    "categories": [
+      "ESG",
+      "Renewable Fuels"
+    ],
+    "summary": "Federal lawsuit alleges $100 million in used cooking oil was stolen over four years from Buffalo Biodiesel, a company that contracts with restaurants for exclusive UCO collection and converts it into sustainable aviation fuel.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-10"
+  },
+  {
     "date": "2026-12-08",
     "headline": "DOT Hazmat Training 2026: Who Needs It and What It Covers",
     "source": "DOT Motus Compliance",
@@ -93,6 +113,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "What Is a FOG Program? FOG Programs in Washington, DC, Maryland",
+    "source": "GreaseGiant",
+    "source_url": "https://greasegiant.com/blog/posts/fog-program-dc-restaurants",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Overview of FOG compliance programs in Washington DC and Maryland, including Baltimore's risk scoring system for inspection frequency and enforcement actions. Covers the 25% capacity rule and potential fines for noncompliance.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-10"
   },
   {
     "date": "2026-12-04",
@@ -189,6 +228,26 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "RFA Urges EPA to Fully Reallocate Newly Waived RFS Volumes",
+    "source": "Renewable Fuels Association",
+    "source_url": "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-urges-epa-to-fully-reallocate-newly-waived-rfs-volumes",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels",
+      "Regulatory"
+    ],
+    "summary": "The Renewable Fuels Association submitted comments urging the EPA to reallocate all 770 million RINs (biofuel compliance credits) waived by recently granted small refinery exemptions, arguing this reallocation should be placed entirely in compliance year 2027.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-10"
   },
   {
     "date": "2026-12-03",
@@ -570,6 +629,44 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-03"
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Smart Routes, Clean Cities: FAMU-FSU Researchers Deliver Solutions for Electric Waste Trucks",
+    "source": "Florida A&M University",
+    "source_url": "https://news.famu.edu/2026/smart-routes-clean-cities-famu-fsu-researchers-deliver-solutions-for-electric-waste-trucks.php",
+    "category": "Technology",
+    "categories": [
+      "Technology"
+    ],
+    "summary": "FAMU and FSU researchers presented innovative route optimization tools for electric waste collection vehicles. Research addresses operational challenges of limited battery range requiring efficient scheduling methods different from traditional diesel fleet operations.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-10"
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Product Focus: Grease and Waste Handling Solutions",
+    "source": "Pumper",
+    "source_url": "https://www.pumper.com/g/product-focus/2017/11/bacteria_chemicals_grease_walex_products_company_bio_active_grease_trap_tre",
+    "category": "Industry Events",
+    "categories": [
+      "Industry Events"
+    ],
+    "summary": "Feature on grease and waste handling product solutions. Highlights bacterial treatments and equipment for grease trap management and FOG reduction in commercial and residential applications.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-10"
   },
   {
     "date": "2026-11-30",
@@ -10811,64 +10908,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-06-24"
-  },
-  {
-    "date": "2026-06-13",
-    "headline": "Why Seattle Restaurant Owners Neglect Critical Grease Trap Maintenance",
-    "source": "QBClean",
-    "source_url": "https://www.qbclean.com/why-seattle-restaurant-owners-neglect-critical-grease-trap-maintenance",
-    "category": "Regulatory",
-    "categories": [
-      "Regulatory"
-    ],
-    "summary": "Seattle health inspectors enforce grease trap violations strictly, with fines ranging from $500 to $5,000 depending on severity. Repeated violations escalate penalties dramatically and can result in temporary closure orders.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-16"
-  },
-  {
-    "date": "2026-06-12",
-    "headline": "Pembroke Select Board Hikes Trash Fees by $40 to Offset Rising Tipping Costs",
-    "source": "South Shore News",
-    "source_url": "https://www.southshore.news/p/pembroke-select-board-hikes-trash",
-    "category": "Infrastructure",
-    "categories": [
-      "Infrastructure"
-    ],
-    "summary": "The Pembroke Select Board voted unanimously to increase the annual municipal trash and recycling user fee from $440 to $480 for Fiscal Year 2027, with the $40 increase designed to counteract sharp escalations in contractual hauling and tipping fees, as well as a 23% recycling contamination rate.",
-    "relevance_score": 2,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-12"
-  },
-  {
-    "date": "2026-06-12",
-    "headline": "Orlando Turns Used Cooking Oil into Clean Burning Biodiesel",
-    "source": "Grease Connections",
-    "source_url": "https://greaseconnections.com/orlandos-waste-cooking-oil-to-biodiesel-program/",
-    "category": "ESG",
-    "categories": [
-      "ESG",
-      "Renewable Fuels"
-    ],
-    "summary": "Orlando's circular-economy fuel program collects household and restaurant oil to produce biodiesel for municipal vehicles, achieving 30% reduction in sewer overflows since 2015 and reducing lifecycle greenhouse gas emissions by up to 86%.",
-    "relevance_score": 5,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-12"
   },
   {
     "date": null,

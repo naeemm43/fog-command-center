@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-06-13",
+    "headline": "Why Seattle Restaurant Owners Neglect Critical Grease Trap Maintenance",
+    "source": "QBClean",
+    "source_url": "https://www.qbclean.com/why-seattle-restaurant-owners-neglect-critical-grease-trap-maintenance",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Seattle health inspectors enforce grease trap violations strictly, with fines ranging from $500 to $5,000 depending on severity. Repeated violations escalate penalties dramatically and can result in temporary closure orders.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-16"
+  },
+  {
+    "date": "2026-06-12",
+    "headline": "Pembroke Select Board Hikes Trash Fees by $40 to Offset Rising Tipping Costs",
+    "source": "South Shore News",
+    "source_url": "https://www.southshore.news/p/pembroke-select-board-hikes-trash",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "The Pembroke Select Board voted unanimously to increase the annual municipal trash and recycling user fee from $440 to $480 for Fiscal Year 2027, with the $40 increase designed to counteract sharp escalations in contractual hauling and tipping fees, as well as a 23% recycling contamination rate.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-12"
+  },
+  {
+    "date": "2026-06-12",
+    "headline": "Orlando Turns Used Cooking Oil into Clean Burning Biodiesel",
+    "source": "Grease Connections",
+    "source_url": "https://greaseconnections.com/orlandos-waste-cooking-oil-to-biodiesel-program/",
+    "category": "ESG",
+    "categories": [
+      "ESG",
+      "Renewable Fuels"
+    ],
+    "summary": "Orlando's circular-economy fuel program collects household and restaurant oil to produce biodiesel for municipal vehicles, achieving 30% reduction in sewer overflows since 2015 and reducing lifecycle greenhouse gas emissions by up to 86%.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-06-12"
+  },
+  {
     "date": "2026-06-11",
     "headline": "Foodservice Industry Trends 2026: Market Recalibration in Progress",
     "source": "WebstaurantStore Blog",
