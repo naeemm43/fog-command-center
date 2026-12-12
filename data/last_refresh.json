@@ -1,179 +1,139 @@
 {
-  "timestamp": "2026-12-11T05:38:30Z",
+  "timestamp": "2026-12-12T05:36:25Z",
   "added_news_count": 6,
   "added_deals_count": 0,
-  "archived_count": 3,
-  "new_today_news": [],
+  "archived_count": 1,
+  "new_today_news": [
+    {
+      "date": "2026-12-11",
+      "headline": "Atlanta restaurant owner gives back to struggling colleagues",
+      "source": "WSB-TV / Yahoo News",
+      "source_url": "https://wsbtv.com/news/local/atlanta/atlanta-restaurant-owner-gives-back-struggling-colleagues/ULBJ5LCMQNEYTBCUVRT5TSLQDI",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "A new national restaurant report shows 42% of operators did not turn a profit over the last year, highlighting financial pressure across the industry. Metro Atlanta restaurants face similar challenges, with declining customer frequency and struggling establishments receiving support from local operators.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "National Restaurant Association shares menu trend predictions",
+      "source": "Food Business News",
+      "source_url": "https://www.foodbusinessnews.net/articles/31481-national-restaurant-association-shares-menu-trend-predictions",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "The National Restaurant Association released its 2027 What's Hot Culinary Forecast, predicting trends including reimagined comfort foods, 'swicy' flavors, and personalized beverages. The forecast reflects evolving consumer preferences and operator adaptations to market demands.",
+      "relevance_score": 1,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "2 cafes closing in Berkeley, plus a favorite for Korean fare departs Oakland for SF",
+      "source": "Berkeleyside",
+      "source_url": "https://berkeleyside.org/2026/12/11/moo-bong-ri-arthur-macs-amazonas-melt-new-deli-coffee-lab-close",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Multiple restaurant closures announced in the Bay Area including Arthur Mac's in Oakland (December 20), Blue Bottle Berkeley location (end of month), and The New Deli Cafe (December 18). These closures reflect ongoing challenges for independent and established dining concepts.",
+      "relevance_score": 1,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
+    }
+  ],
   "recent_news": [
     {
       "date": "2026-12-09",
-      "headline": "Used Cooking Oil (UCO) Market 2026: Price, Collection & Trade Flow Intelligence",
-      "source": "Energy Solutions Co",
-      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
-      "category": "Renewable Fuels",
+      "headline": "Restaurant and Kitchen Job Postings Fell 2.0% in IHL's Weekly Survey",
+      "source": "IHL Group / Vinetur",
+      "source_url": "https://www.vinetur.com/en/20261209112803/restaurant-and-kitchen-job-postings-fell-20-in-ihls-weekly-survey.html",
+      "category": "Restaurant",
       "categories": [
-        "Renewable Fuels",
-        "Public Co."
+        "Restaurant"
       ],
-      "summary": "Comprehensive market analysis of UCO as feedstock for SAF and renewable diesel, covering collection economics, trading companies including Neste, World Energy, and TotalEnergies, and global sourcing patterns with significant exposure to Chinese UCO supply.",
-      "relevance_score": 5,
+      "summary": "Restaurant and kitchen job postings declined 2.0% in the week ending December 6, indicating softening demand for restaurant and food-service roles at the start of December. The pullback suggests operators were more cautious about adding staff.",
+      "relevance_score": 1,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
     },
     {
       "date": "2026-12-09",
-      "headline": "Clean Harbors reports record Q3 2026 revenue of $1.87 billion, up 21% YoY; raises full-year EBITDA guidance",
-      "source": "Kalkine, SEC Filing",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000045/clh-q32026pressrelease.htm",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Record third-quarter revenue rose 21% to $1.87 billion, with net income surging 75% to $208.1 million. Adjusted EBITDA grew 42% year-over-year, resulting in a record adjusted EBITDA margin of 24.4%. Company raised full-year adjusted EBITDA guidance to a range of $1.44 billion to $1.48 billion, with a midpoint of $1.46 billion.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Dump Truck Insurance Costs & Coverage Guide (2026)",
-      "source": "Get Business Coverage",
-      "source_url": "https://www.getbusinesscoverage.com/learn/dump-truck-insurance",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "Updated 2026 insurance benchmarks for dump truck operations, including cost ranges and coverage requirements. Industry pricing data shows hauler insurance costs affected by vessel type, experience, and loss history.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Greasezilla Expands Reach with New Projects in Hawaii and the United Arab Emirates",
-      "source": "PRNewswire",
-      "source_url": "https://prnewswire.com/news-releases/greasezilla-expands-reach-with-new-projects-in-hawaii-and-the-united-emirates-302960164.html",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "Greasezilla announced September 2026 opening of Ashland, Virginia regional processing hub and November 2026 contract with PVSC Newark Bay facility. Both facilities designed to process 15 million gallons of grease trap waste annually, marking infrastructure expansion.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Competition Bureau obtains court order in investigation of GFL's acquisition of SECURE",
-      "source": "Canada.ca - Competition Bureau",
-      "source_url": "https://canada.ca/en/competition-bureau/news/2026/12/competition-bureau-obtains-court-order-in-investigation-of-gfls-acquisition-of-secure.html",
-      "category": "M&A",
-      "categories": [
-        "M&A",
-        "Public Co."
-      ],
-      "summary": "Canadian Competition Bureau obtained a court order to advance its investigation into GFL Environmental's acquisition of SECURE Waste Infrastructure Corp, examining whether the deal harms competition for industrial waste management services in Western Canada.",
-      "relevance_score": 2,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "City takes more steps toward wastewater treatment plant expansion",
-      "source": "Yahoo News / Greenville City",
-      "source_url": "https://www.yahoo.com/news/articles/city-takes-more-steps-toward-045900741.html",
+      "headline": "South Bay wastewater plant increases treatment capacity to 35 MGD",
+      "source": "Water & Wastewater Digest",
+      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55424089/south-bay-wastewater-plant-increases-treatment-capacity-to-35-mgd",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "Greenville City Council amended its agreement with engineering firm Hanson Professional Services to include hazardous materials survey for the city's wastewater treatment plant expansion project. Once completed, the expanded plant is planned to triple its capacity from 6 to 18 MGD as part of Phase 2 of water infrastructure upgrades projected at $245.74-$265.74 million.",
-      "relevance_score": 2,
+      "summary": "USIBWC increased South Bay International Wastewater Treatment Plant capacity from 25 to 35 MGD in 100 days, with construction underway to expand capacity further to 50 MGD by the early 2030s.",
+      "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Sustainable Aviation Fuel Accounts for Less Than 1% of Jet Fuel Despite Technical Viability",
+      "source": "Eco-Business",
+      "source_url": "https://www.eco-business.com/news/sustainable-aviation-fuel-works-today-so-why-does-it-account-for-less-than-1-of-jet-fuel/",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Despite proven technical feasibility, sustainable aviation fuel remains under 1% of total jet fuel consumption. The industry faces challenges in scaling production and achieving economies of scale, with global SAF production expected to reach 2.4 million tonnes in 2026.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
     }
   ],
   "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-09",
-      "headline": "Used Cooking Oil (UCO) Market 2026: Price, Collection & Trade Flow Intelligence",
-      "source": "Energy Solutions Co",
-      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
-      "category": "Renewable Fuels",
+      "date": "2026-12-11",
+      "headline": "Atlanta restaurant owner gives back to struggling colleagues",
+      "source": "WSB-TV / Yahoo News",
+      "source_url": "https://wsbtv.com/news/local/atlanta/atlanta-restaurant-owner-gives-back-struggling-colleagues/ULBJ5LCMQNEYTBCUVRT5TSLQDI",
+      "category": "Restaurant",
       "categories": [
-        "Renewable Fuels",
-        "Public Co."
+        "Restaurant"
       ],
-      "summary": "Comprehensive market analysis of UCO as feedstock for SAF and renewable diesel, covering collection economics, trading companies including Neste, World Energy, and TotalEnergies, and global sourcing patterns with significant exposure to Chinese UCO supply.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Clean Harbors reports record Q3 2026 revenue of $1.87 billion, up 21% YoY; raises full-year EBITDA guidance",
-      "source": "Kalkine, SEC Filing",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000045/clh-q32026pressrelease.htm",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Record third-quarter revenue rose 21% to $1.87 billion, with net income surging 75% to $208.1 million. Adjusted EBITDA grew 42% year-over-year, resulting in a record adjusted EBITDA margin of 24.4%. Company raised full-year adjusted EBITDA guidance to a range of $1.44 billion to $1.48 billion, with a midpoint of $1.46 billion.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Dump Truck Insurance Costs & Coverage Guide (2026)",
-      "source": "Get Business Coverage",
-      "source_url": "https://www.getbusinesscoverage.com/learn/dump-truck-insurance",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "Updated 2026 insurance benchmarks for dump truck operations, including cost ranges and coverage requirements. Industry pricing data shows hauler insurance costs affected by vessel type, experience, and loss history.",
+      "summary": "A new national restaurant report shows 42% of operators did not turn a profit over the last year, highlighting financial pressure across the industry. Metro Atlanta restaurants face similar challenges, with declining customer frequency and struggling establishments receiving support from local operators.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -181,65 +141,102 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
     },
     {
-      "date": "2026-12-09",
-      "headline": "Greasezilla Expands Reach with New Projects in Hawaii and the United Arab Emirates",
-      "source": "PRNewswire",
-      "source_url": "https://prnewswire.com/news-releases/greasezilla-expands-reach-with-new-projects-in-hawaii-and-the-united-emirates-302960164.html",
-      "category": "Labor/Ops",
+      "date": "2026-12-11",
+      "headline": "National Restaurant Association shares menu trend predictions",
+      "source": "Food Business News",
+      "source_url": "https://www.foodbusinessnews.net/articles/31481-national-restaurant-association-shares-menu-trend-predictions",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Greasezilla announced September 2026 opening of Ashland, Virginia regional processing hub and November 2026 contract with PVSC Newark Bay facility. Both facilities designed to process 15 million gallons of grease trap waste annually, marking infrastructure expansion.",
-      "relevance_score": 5,
+      "summary": "The National Restaurant Association released its 2027 What's Hot Culinary Forecast, predicting trends including reimagined comfort foods, 'swicy' flavors, and personalized beverages. The forecast reflects evolving consumer preferences and operator adaptations to market demands.",
+      "relevance_score": 1,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
     },
     {
-      "date": "2026-12-08",
-      "headline": "Competition Bureau obtains court order in investigation of GFL's acquisition of SECURE",
-      "source": "Canada.ca - Competition Bureau",
-      "source_url": "https://canada.ca/en/competition-bureau/news/2026/12/competition-bureau-obtains-court-order-in-investigation-of-gfls-acquisition-of-secure.html",
-      "category": "M&A",
+      "date": "2026-12-11",
+      "headline": "2 cafes closing in Berkeley, plus a favorite for Korean fare departs Oakland for SF",
+      "source": "Berkeleyside",
+      "source_url": "https://berkeleyside.org/2026/12/11/moo-bong-ri-arthur-macs-amazonas-melt-new-deli-coffee-lab-close",
+      "category": "Restaurant",
       "categories": [
-        "M&A",
-        "Public Co."
+        "Restaurant"
       ],
-      "summary": "Canadian Competition Bureau obtained a court order to advance its investigation into GFL Environmental's acquisition of SECURE Waste Infrastructure Corp, examining whether the deal harms competition for industrial waste management services in Western Canada.",
-      "relevance_score": 2,
-      "is_deal": true,
+      "summary": "Multiple restaurant closures announced in the Bay Area including Arthur Mac's in Oakland (December 20), Blue Bottle Berkeley location (end of month), and The New Deli Cafe (December 18). These closures reflect ongoing challenges for independent and established dining concepts.",
+      "relevance_score": 1,
+      "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
     },
     {
-      "date": "2026-12-08",
-      "headline": "City takes more steps toward wastewater treatment plant expansion",
-      "source": "Yahoo News / Greenville City",
-      "source_url": "https://www.yahoo.com/news/articles/city-takes-more-steps-toward-045900741.html",
+      "date": "2026-12-09",
+      "headline": "Restaurant and Kitchen Job Postings Fell 2.0% in IHL's Weekly Survey",
+      "source": "IHL Group / Vinetur",
+      "source_url": "https://www.vinetur.com/en/20261209112803/restaurant-and-kitchen-job-postings-fell-20-in-ihls-weekly-survey.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Restaurant and kitchen job postings declined 2.0% in the week ending December 6, indicating softening demand for restaurant and food-service roles at the start of December. The pullback suggests operators were more cautious about adding staff.",
+      "relevance_score": 1,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "South Bay wastewater plant increases treatment capacity to 35 MGD",
+      "source": "Water & Wastewater Digest",
+      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55424089/south-bay-wastewater-plant-increases-treatment-capacity-to-35-mgd",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "Greenville City Council amended its agreement with engineering firm Hanson Professional Services to include hazardous materials survey for the city's wastewater treatment plant expansion project. Once completed, the expanded plant is planned to triple its capacity from 6 to 18 MGD as part of Phase 2 of water infrastructure upgrades projected at $245.74-$265.74 million.",
-      "relevance_score": 2,
+      "summary": "USIBWC increased South Bay International Wastewater Treatment Plant capacity from 25 to 35 MGD in 100 days, with construction underway to expand capacity further to 50 MGD by the early 2030s.",
+      "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-11"
+      "first_seen_date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Sustainable Aviation Fuel Accounts for Less Than 1% of Jet Fuel Despite Technical Viability",
+      "source": "Eco-Business",
+      "source_url": "https://www.eco-business.com/news/sustainable-aviation-fuel-works-today-so-why-does-it-account-for-less-than-1-of-jet-fuel/",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Despite proven technical feasibility, sustainable aviation fuel remains under 1% of total jet fuel consumption. The industry faces challenges in scaling production and achieving economies of scale, with global SAF production expected to reach 2.4 million tonnes in 2026.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-12"
     }
   ]
 }
