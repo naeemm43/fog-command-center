@@ -1,19 +1,79 @@
 {
-  "timestamp": "2026-12-12T05:36:25Z",
+  "timestamp": "2026-12-15T09:53:43Z",
   "added_news_count": 6,
   "added_deals_count": 0,
-  "archived_count": 1,
-  "new_today_news": [
+  "archived_count": 8,
+  "new_today_news": [],
+  "recent_news": [
     {
-      "date": "2026-12-11",
-      "headline": "Atlanta restaurant owner gives back to struggling colleagues",
-      "source": "WSB-TV / Yahoo News",
-      "source_url": "https://wsbtv.com/news/local/atlanta/atlanta-restaurant-owner-gives-back-struggling-colleagues/ULBJ5LCMQNEYTBCUVRT5TSLQDI",
-      "category": "Restaurant",
+      "date": "2026-12-10",
+      "headline": "Oregon Oils, Inc Expands Grease Trap Services",
+      "source": "SignalNews Binghamton",
+      "source_url": "https://signalnewsbinghamton.com/press-releases/163767/oregon-oils-inc-expands-grease-trap-services",
+      "category": "Public Co.",
       "categories": [
-        "Restaurant"
+        "Public Co."
       ],
-      "summary": "A new national restaurant report shows 42% of operators did not turn a profit over the last year, highlighting financial pressure across the industry. Metro Atlanta restaurants face similar challenges, with declining customer frequency and struggling establishments receiving support from local operators.",
+      "summary": "Oregon Oils, Inc expanded its grease trap service offerings in Portland, OR for restaurants and food service businesses, integrating waste oil recycling with grease trap maintenance and environmental services.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Eazy Grease Expands Into Texas, Launches Used Cooking Oil Collection Service in Dallas-Fort Worth",
+      "source": "Business Wire",
+      "source_url": "https://finance.yahoo.com/small-business/articles/eazy-grease-expands-texas-launches-173100124.html",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Renewable Fuels"
+      ],
+      "summary": "Eazy Grease, an independent used cooking oil collection company, began operations in Dallas-Fort Worth on December 10, 2026, serving restaurants across North Texas. The company is building a processing plant with rail spur in the DFW area, scheduled for Q3 2027 completion.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Greasezilla Announces Maui and Sharjah Projects as Its Grease Recovery Technology Expands",
+      "source": "WiseVoter",
+      "source_url": "https://wisevoter.com/world/2026/12/11/greasezilla-maui-sharjah-grease-recovery-projects",
+      "category": "Public Co.",
+      "categories": [
+        "Public Co.",
+        "Renewable Fuels"
+      ],
+      "summary": "Greasezilla announced two new FOG waste processing projects in Maui, Hawaii, and Sharjah, UAE. The company's patented separation technology processes grease trap waste into water, pasteurized solids, and brown grease without chemical polymers.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "IHMM Global DG Transport Regulatory Update: December 1-8, 2026",
+      "source": "International Hazardous Materials Movement (IHMM)",
+      "source_url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "PHMSA issued amendments to hazardous materials regulations effective December 2, 2026, changing how hazardous substances and reportable quantities are identified, with potential impact on waste haulers transporting regulated materials.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -21,119 +81,120 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "National Restaurant Association shares menu trend predictions",
-      "source": "Food Business News",
-      "source_url": "https://www.foodbusinessnews.net/articles/31481-national-restaurant-association-shares-menu-trend-predictions",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "The National Restaurant Association released its 2027 What's Hot Culinary Forecast, predicting trends including reimagined comfort foods, 'swicy' flavors, and personalized beverages. The forecast reflects evolving consumer preferences and operator adaptations to market demands.",
-      "relevance_score": 1,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "2 cafes closing in Berkeley, plus a favorite for Korean fare departs Oakland for SF",
-      "source": "Berkeleyside",
-      "source_url": "https://berkeleyside.org/2026/12/11/moo-bong-ri-arthur-macs-amazonas-melt-new-deli-coffee-lab-close",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Multiple restaurant closures announced in the Bay Area including Arthur Mac's in Oakland (December 20), Blue Bottle Berkeley location (end of month), and The New Deli Cafe (December 18). These closures reflect ongoing challenges for independent and established dining concepts.",
-      "relevance_score": 1,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     }
   ],
-  "recent_news": [
+  "backfill_news": [
     {
-      "date": "2026-12-09",
-      "headline": "Restaurant and Kitchen Job Postings Fell 2.0% in IHL's Weekly Survey",
-      "source": "IHL Group / Vinetur",
-      "source_url": "https://www.vinetur.com/en/20261209112803/restaurant-and-kitchen-job-postings-fell-20-in-ihls-weekly-survey.html",
+      "date": "2026-12-03",
+      "headline": "Atlanta Restaurant Closings and Openings in December 2026",
+      "source": "Buckhead Networking Group",
+      "source_url": "https://www.buckheadnetworkinggroup.com/blogs/atlanta-openings-2026",
       "category": "Restaurant",
       "categories": [
         "Restaurant"
       ],
-      "summary": "Restaurant and kitchen job postings declined 2.0% in the week ending December 6, indicating softening demand for restaurant and food-service roles at the start of December. The pullback suggests operators were more cautious about adding staff.",
-      "relevance_score": 1,
+      "summary": "Atlanta saw multiple restaurant closures in December 2026 including Caf\u00e9 Lily (27 years) and Two Urban Licks (22 years), while new openings included ENZO Steakhouse & Bar and Smileys Burger Club. Regional trends reflect cost pressures on established operators.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     },
     {
-      "date": "2026-12-09",
-      "headline": "South Bay wastewater plant increases treatment capacity to 35 MGD",
-      "source": "Water & Wastewater Digest",
-      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55424089/south-bay-wastewater-plant-increases-treatment-capacity-to-35-mgd",
-      "category": "Infrastructure",
+      "date": "2026-12-01",
+      "headline": "New York Restaurant Closures in Early December 2026",
+      "source": "Chili Chili / Eater NY",
+      "source_url": "https://www.chilichili.net/524599/new-york-restaurants-that-have-closed-in-december-2026/",
+      "category": "Restaurant",
       "categories": [
-        "Infrastructure"
+        "Restaurant"
       ],
-      "summary": "USIBWC increased South Bay International Wastewater Treatment Plant capacity from 25 to 35 MGD in 100 days, with construction underway to expand capacity further to 50 MGD by the early 2030s.",
-      "relevance_score": 3,
+      "summary": "New York City saw multiple restaurant closures in December 2026, including Empire Szechuan Kyoto (50 years), Leslie, and Dilly Dally. Closures reflect ongoing financial pressures on the restaurant sector.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Sustainable Aviation Fuel Accounts for Less Than 1% of Jet Fuel Despite Technical Viability",
-      "source": "Eco-Business",
-      "source_url": "https://www.eco-business.com/news/sustainable-aviation-fuel-works-today-so-why-does-it-account-for-less-than-1-of-jet-fuel/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Despite proven technical feasibility, sustainable aviation fuel remains under 1% of total jet fuel consumption. The industry faces challenges in scaling production and achieving economies of scale, with global SAF production expected to reach 2.4 million tonnes in 2026.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     }
   ],
-  "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-11",
-      "headline": "Atlanta restaurant owner gives back to struggling colleagues",
-      "source": "WSB-TV / Yahoo News",
-      "source_url": "https://wsbtv.com/news/local/atlanta/atlanta-restaurant-owner-gives-back-struggling-colleagues/ULBJ5LCMQNEYTBCUVRT5TSLQDI",
-      "category": "Restaurant",
+      "date": "2026-12-10",
+      "headline": "Oregon Oils, Inc Expands Grease Trap Services",
+      "source": "SignalNews Binghamton",
+      "source_url": "https://signalnewsbinghamton.com/press-releases/163767/oregon-oils-inc-expands-grease-trap-services",
+      "category": "Public Co.",
       "categories": [
-        "Restaurant"
+        "Public Co."
       ],
-      "summary": "A new national restaurant report shows 42% of operators did not turn a profit over the last year, highlighting financial pressure across the industry. Metro Atlanta restaurants face similar challenges, with declining customer frequency and struggling establishments receiving support from local operators.",
+      "summary": "Oregon Oils, Inc expanded its grease trap service offerings in Portland, OR for restaurants and food service businesses, integrating waste oil recycling with grease trap maintenance and environmental services.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Eazy Grease Expands Into Texas, Launches Used Cooking Oil Collection Service in Dallas-Fort Worth",
+      "source": "Business Wire",
+      "source_url": "https://finance.yahoo.com/small-business/articles/eazy-grease-expands-texas-launches-173100124.html",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Renewable Fuels"
+      ],
+      "summary": "Eazy Grease, an independent used cooking oil collection company, began operations in Dallas-Fort Worth on December 10, 2026, serving restaurants across North Texas. The company is building a processing plant with rail spur in the DFW area, scheduled for Q3 2027 completion.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Greasezilla Announces Maui and Sharjah Projects as Its Grease Recovery Technology Expands",
+      "source": "WiseVoter",
+      "source_url": "https://wisevoter.com/world/2026/12/11/greasezilla-maui-sharjah-grease-recovery-projects",
+      "category": "Public Co.",
+      "categories": [
+        "Public Co.",
+        "Renewable Fuels"
+      ],
+      "summary": "Greasezilla announced two new FOG waste processing projects in Maui, Hawaii, and Sharjah, UAE. The company's patented separation technology processes grease trap waste into water, pasteurized solids, and brown grease without chemical polymers.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "IHMM Global DG Transport Regulatory Update: December 1-8, 2026",
+      "source": "International Hazardous Materials Movement (IHMM)",
+      "source_url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "PHMSA issued amendments to hazardous materials regulations effective December 2, 2026, changing how hazardous substances and reportable quantities are identified, with potential impact on waste haulers transporting regulated materials.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -141,102 +202,45 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     },
     {
-      "date": "2026-12-11",
-      "headline": "National Restaurant Association shares menu trend predictions",
-      "source": "Food Business News",
-      "source_url": "https://www.foodbusinessnews.net/articles/31481-national-restaurant-association-shares-menu-trend-predictions",
+      "date": "2026-12-03",
+      "headline": "Atlanta Restaurant Closings and Openings in December 2026",
+      "source": "Buckhead Networking Group",
+      "source_url": "https://www.buckheadnetworkinggroup.com/blogs/atlanta-openings-2026",
       "category": "Restaurant",
       "categories": [
         "Restaurant"
       ],
-      "summary": "The National Restaurant Association released its 2027 What's Hot Culinary Forecast, predicting trends including reimagined comfort foods, 'swicy' flavors, and personalized beverages. The forecast reflects evolving consumer preferences and operator adaptations to market demands.",
-      "relevance_score": 1,
+      "summary": "Atlanta saw multiple restaurant closures in December 2026 including Caf\u00e9 Lily (27 years) and Two Urban Licks (22 years), while new openings included ENZO Steakhouse & Bar and Smileys Burger Club. Regional trends reflect cost pressures on established operators.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     },
     {
-      "date": "2026-12-11",
-      "headline": "2 cafes closing in Berkeley, plus a favorite for Korean fare departs Oakland for SF",
-      "source": "Berkeleyside",
-      "source_url": "https://berkeleyside.org/2026/12/11/moo-bong-ri-arthur-macs-amazonas-melt-new-deli-coffee-lab-close",
+      "date": "2026-12-01",
+      "headline": "New York Restaurant Closures in Early December 2026",
+      "source": "Chili Chili / Eater NY",
+      "source_url": "https://www.chilichili.net/524599/new-york-restaurants-that-have-closed-in-december-2026/",
       "category": "Restaurant",
       "categories": [
         "Restaurant"
       ],
-      "summary": "Multiple restaurant closures announced in the Bay Area including Arthur Mac's in Oakland (December 20), Blue Bottle Berkeley location (end of month), and The New Deli Cafe (December 18). These closures reflect ongoing challenges for independent and established dining concepts.",
-      "relevance_score": 1,
+      "summary": "New York City saw multiple restaurant closures in December 2026, including Empire Szechuan Kyoto (50 years), Leslie, and Dilly Dally. Closures reflect ongoing financial pressures on the restaurant sector.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Restaurant and Kitchen Job Postings Fell 2.0% in IHL's Weekly Survey",
-      "source": "IHL Group / Vinetur",
-      "source_url": "https://www.vinetur.com/en/20261209112803/restaurant-and-kitchen-job-postings-fell-20-in-ihls-weekly-survey.html",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Restaurant and kitchen job postings declined 2.0% in the week ending December 6, indicating softening demand for restaurant and food-service roles at the start of December. The pullback suggests operators were more cautious about adding staff.",
-      "relevance_score": 1,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "South Bay wastewater plant increases treatment capacity to 35 MGD",
-      "source": "Water & Wastewater Digest",
-      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55424089/south-bay-wastewater-plant-increases-treatment-capacity-to-35-mgd",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "USIBWC increased South Bay International Wastewater Treatment Plant capacity from 25 to 35 MGD in 100 days, with construction underway to expand capacity further to 50 MGD by the early 2030s.",
-      "relevance_score": 3,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Sustainable Aviation Fuel Accounts for Less Than 1% of Jet Fuel Despite Technical Viability",
-      "source": "Eco-Business",
-      "source_url": "https://www.eco-business.com/news/sustainable-aviation-fuel-works-today-so-why-does-it-account-for-less-than-1-of-jet-fuel/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Despite proven technical feasibility, sustainable aviation fuel remains under 1% of total jet fuel consumption. The industry faces challenges in scaling production and achieving economies of scale, with global SAF production expected to reach 2.4 million tonnes in 2026.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-12"
+      "first_seen_date": "2026-12-15"
     }
   ]
 }
