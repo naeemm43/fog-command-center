@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-08",
+    "target": "Ag Renewables, Heartwell Renewables",
+    "acquirer": "Bunge, Chevron, Cargill, Love's",
+    "sponsor": "Strategic partnerships",
+    "location": "United States",
+    "deal_type": "Add-On",
+    "deal_size": "Undisclosed",
+    "multiple": "N/A",
+    "services": "",
+    "source": "Energy Solutions",
+    "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
+    "is_target_market": false,
+    "target_market_name": null,
+    "owner_classification": "Unknown",
+    "deal_summary": [
+      "Strategic JVs for renewable fuel feedstock supply"
+    ],
+    "date_confidence": "approximate",
+    "notes": "Market analysis reports UCO pricing at $1,045\u2013$1,200/ton for 2026 benchmarks amid ReFuelEU enforcement and US 45Z North American feedstock rules. Strategic partnerships including Bunge-Chevron Ag Renewables JV (50/50) and Heartwell Renewables (Cargill-Love's JV) target renewable diesel and SAF feedstock supply chains.",
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null
+  },
+  {
     "date": "2026-11-13",
     "target": "Restaurant Technologies (supply agreement)",
     "acquirer": "Phillips 66",

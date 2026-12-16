@@ -1,19 +1,57 @@
 {
-  "timestamp": "2026-12-16T05:47:46Z",
-  "added_news_count": 3,
-  "added_deals_count": 0,
+  "timestamp": "2026-12-16T20:58:46Z",
+  "added_news_count": 15,
+  "added_deals_count": 1,
   "archived_count": 0,
   "new_today_news": [
     {
-      "date": "2026-12-15",
-      "headline": "Marijuana, residency laws factor into Syracuse's plow driver shortage, commissioner says",
-      "source": "CNY Central",
-      "source_url": "https://cnycential.com/news/local/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
-      "category": "Labor/Ops",
+      "date": "2026-12-16",
+      "headline": "California restaurant operators plead guilty to $14 million in tax and insurance fraud",
+      "source": "Nation's Restaurant News",
+      "source_url": "https://www.nrn.com/restaurant-insights",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Syracuse enters winter with 40% of CDL driver positions unfilled despite pay raises. Officials cite federal drug testing amid legal marijuana legalization and city residency requirements as obstacles to recruitment.",
+      "summary": "Two California restaurant operators pleaded guilty to tax and insurance fraud involving $14 million. The case highlights compliance challenges in restaurant operations.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Greasezilla expands FOG treatment technology with projects in Hawaii and UAE",
+      "source": "H2O Global News",
+      "source_url": "https://h2oglobalnews.com/greasezilla-fog-treatment-technology-hawaii-uae/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Greasezilla expanded FOG processing infrastructure with a November selection by Passaic Valley Sewerage Commission (PVSC) in New Jersey for a system handling 15 million gallons annually of hauled grease trap waste. The company opened a regional processing hub in Ashland, Virginia in September 2026, advancing a 30-site national expansion with infrastructure value exceeding $150 million.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Chipotle is removing nonstick grill surface from 2K restaurants",
+      "source": "Nation's Restaurant News",
+      "source_url": "https://www.nrn.com/restaurant-operations",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Chipotle announced removal of nonstick grill surfaces from approximately 2,000 restaurants following public outcry about forever chemical exposure. The move addresses chemical safety concerns in food service equipment.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -25,14 +63,33 @@
     },
     {
       "date": "2026-12-15",
-      "headline": "South Bay wastewater plant gets more funding for expansion",
-      "source": "KPBS",
-      "source_url": "https://www.kpbs.org/news/environment/2026/12/15/south-bay-wastewater-plant-gets-more-funding-for-expansion",
+      "headline": "Syracuse Enters Winter Down 40% of CDL Positions Despite Pay Raises",
+      "source": "CNYCentral",
+      "source_url": "https://cnycentral.com/newsletter-daily/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "Syracuse enters winter season with 40% of CDL driver positions unfilled despite recent pay raises, citing federal drug testing related to marijuana legalization and city residency requirements as recruitment barriers.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Baltimore County sanitary sewer rehabilitation and expansion projects update",
+      "source": "Baltimore County Government",
+      "source_url": "https://www.baltimorecountymd.gov/departments/planning/news/december-15-2026-council-district-1",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "A new $325 million Congressional allocation will fund upgrades to the South Bay International Wastewater Treatment Plant at the US-Mexico border, expanding treatment capacity to 50 million gallons per day by December 2027.",
+      "summary": "Baltimore County is rehabilitating over 73,000 feet of sanitary sewer line in Catonsville and 77,700 linear feet across Catonsville, Arbutus and Halethorpe areas ($14.8 million project, 16% complete). Overbrook Road Relief project removes 700 linear feet of 8-inch pipe to replace with 15-inch PVC, 99% complete at $847,000 cost.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -45,15 +102,192 @@
   ],
   "recent_news": [
     {
-      "date": "2026-12-11",
-      "headline": "Used Cooking Oil (UCO) Prices 2026: Latest Price Updates, Market Trends, Chart and Forecast",
-      "source": "Global Risk Community",
-      "source_url": "https://globalriskcommunity.com/market_research/used-cooking-oil-uco-prices-2026-latest-price-updates-market",
-      "category": "Renewable Fuels",
+      "date": "2026-12-14",
+      "headline": "Dump Ticket Tracking for Grease Trap Haulers: Tie Every Load to Its Receipt",
+      "source": "DynoRoute",
+      "source_url": "https://dynoroute.com/grease-trap-software/blog/dump-ticket-tracking-grease-trap-haulers",
+      "category": "Labor/Ops",
       "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "DynoRoute publishes guidance on dump ticket tracking and software systems for grease trap haulers, addressing operational compliance and manifest documentation challenges specific to FOG and liquid waste haulers.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Grease Trap Pumping Software and QuickBooks: What Syncs, What to Check, and 6 Tools",
+      "source": "DynoRoute",
+      "source_url": "https://dynoroute.com/grease-trap-software/blog/grease-trap-software-quickbooks",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "DynoRoute compares grease trap software solutions and their integration with QuickBooks, covering operational workflow from pump-out to invoice for grease trap and FOG haulers.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "King County's $104 million Coal Creek Sewer Upgrade Project tunneling advances toward Interstate 405",
+      "source": "KOMO News",
+      "source_url": "https://komonews.com/news/local/king-countys-104-million-coal-creek-sewer-upgrade-project-breaking-new-ground-tunneling-project-engineering-environmental-history",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "King County's $104 million Coal Creek Sewer Upgrade Project to install two miles of new sewer pipe shows tunneling advanced over 4,000 feet. The existing system from the 1960s has reached capacity serving Bellevue and Newcastle; tunneling completion expected early 2027 with project completion in 2030.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Orange County Harriman Wastewater Treatment Plant $185 million upgrade and expansion",
+      "source": "Orange County Legislature Physical Services Committee",
+      "source_url": "https://app.govly.com/public/signals/276299",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Orange County (NY) authorized an application to New York State's Clean Water for Housing grant program for up to $30 million toward the $185 million Harriman Wastewater Treatment Plant upgrade and expansion project.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Windsor Colorado North Sewer Expansion approaching completion",
+      "source": "Noco Herald",
+      "source_url": "https://nocoherald.com/2026/12/11/windsor-north-sewer-expansion",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Windsor, Colorado's North Sewer Expansion shows over 5,000 feet of pipeline installed with first tunnel bore under CO 257 complete. Work expected finished by end of 2026 or early January 2027, weather permitting.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "NACWA Hosts 2026 Pretreatment Virtual Workshop with FOG Case Studies",
+      "source": "National Association of Clean Water Agencies (NACWA)",
+      "source_url": "https://www.nacwa.org/docs/default-source/conferences-events/2026-conferences---events/2026-pretreatment/pretreatment-virtual-workshop/2026-pret-virtual-workshop-published-agenda-cleaned.pdf",
+      "category": "Industry Events",
+      "categories": [
+        "Industry Events",
+        "Regulatory"
+      ],
+      "summary": "NACWA held a pretreatment virtual workshop on December 9-10, 2026 featuring case studies on FOG management and other pretreatment topics. Sessions covered policy updates, FOG compliance issues, and best management practices for food-service establishments.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Non-Hazardous Liquid Waste Transporters Permit: Joseph A Cochran & Sons, Inc",
+      "source": "NewsBreak",
+      "source_url": "https://www.newsbreak.com/news/5057570449052-non-hazardous-liquid-waste-transporters-permit-joseph-a-cochran-sons-inc",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "Joseph A Cochran & Sons applied for Delaware Non-Hazardous Liquid Waste Transporters Permit to transport septage and grease trap/cooking oil waste to county wastewater treatment facilities.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    }
+  ],
+  "backfill_news": [
+    {
+      "date": "2026-12-08",
+      "headline": "EPA National Pretreatment Program Update \u2014 Last Updated December 8, 2026",
+      "source": "U.S. Environmental Protection Agency",
+      "source_url": "https://www.epa.gov/npdes/national-pretreatment-program",
+      "category": "Regulatory",
+      "categories": [
+        "Regulatory",
+        "Infrastructure"
+      ],
+      "summary": "EPA updated its National Pretreatment Program page reflecting current program structure and documentation for state/local POTW delegated authority. Page confirms cooperative federal-state-local framework for FOG and industrial pretreatment oversight under 40 CFR Part 403.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Bunge, Chevron, Cargill, Love's Acquires Ag Renewables, Heartwell Renewables",
+      "source": "Energy Solutions",
+      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
+      "category": "M&A",
+      "categories": [
+        "M&A"
+      ],
+      "summary": "Strategic JVs for renewable fuel feedstock supply",
+      "relevance_score": 5,
+      "is_deal": true,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16",
+      "_synthesized_from_deal": true
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "From Maui to Sharjah: Greasezilla's Global Push into Biofuels",
+      "source": "BriefGlance.com",
+      "source_url": "https://briefglance.com/articles/from-maui-to-sharjah-greasezillas-global-push-into-biofuels",
+      "category": "ESG",
+      "categories": [
+        "ESG",
         "Renewable Fuels"
       ],
-      "summary": "Global UCO market recorded firming trend in Q3 2026 supported by strengthening industrial demand and higher feedstock costs. Used cooking oil continues as increasingly important renewable feedstock for biodiesel, renewable diesel and SAF production.",
+      "summary": "Greasezilla is expanding internationally into biofuel production, with new brown grease recovery systems in Maui and partnerships in Sharjah, UAE. The company leverages carbon credit markets (LCFS) to make brown grease a viable and lucrative commodity for energy majors.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -64,19 +298,81 @@
       "first_seen_date": "2026-12-16"
     }
   ],
-  "backfill_news": [],
-  "new_deals": [],
+  "new_deals": [
+    {
+      "date": "2026-12-08",
+      "target": "Ag Renewables, Heartwell Renewables",
+      "acquirer": "Bunge, Chevron, Cargill, Love's",
+      "sponsor": "Strategic partnerships",
+      "location": "United States",
+      "deal_type": "Add-On",
+      "deal_size": "Undisclosed",
+      "multiple": "N/A",
+      "services": "",
+      "source": "Energy Solutions",
+      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
+      "is_target_market": false,
+      "target_market_name": null,
+      "owner_classification": "Unknown",
+      "deal_summary": [
+        "Strategic JVs for renewable fuel feedstock supply"
+      ],
+      "date_confidence": "approximate",
+      "notes": "Market analysis reports UCO pricing at $1,045\u2013$1,200/ton for 2026 benchmarks amid ReFuelEU enforcement and US 45Z North American feedstock rules. Strategic partnerships including Bunge-Chevron Ag Renewables JV (50/50) and Heartwell Renewables (Cargill-Love's JV) target renewable diesel and SAF feedstock supply chains.",
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null
+    }
+  ],
   "new_news": [
     {
-      "date": "2026-12-15",
-      "headline": "Marijuana, residency laws factor into Syracuse's plow driver shortage, commissioner says",
-      "source": "CNY Central",
-      "source_url": "https://cnycential.com/news/local/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
-      "category": "Labor/Ops",
+      "date": "2026-12-16",
+      "headline": "California restaurant operators plead guilty to $14 million in tax and insurance fraud",
+      "source": "Nation's Restaurant News",
+      "source_url": "https://www.nrn.com/restaurant-insights",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Syracuse enters winter with 40% of CDL driver positions unfilled despite pay raises. Officials cite federal drug testing amid legal marijuana legalization and city residency requirements as obstacles to recruitment.",
+      "summary": "Two California restaurant operators pleaded guilty to tax and insurance fraud involving $14 million. The case highlights compliance challenges in restaurant operations.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Greasezilla expands FOG treatment technology with projects in Hawaii and UAE",
+      "source": "H2O Global News",
+      "source_url": "https://h2oglobalnews.com/greasezilla-fog-treatment-technology-hawaii-uae/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Greasezilla expanded FOG processing infrastructure with a November selection by Passaic Valley Sewerage Commission (PVSC) in New Jersey for a system handling 15 million gallons annually of hauled grease trap waste. The company opened a regional processing hub in Ashland, Virginia in September 2026, advancing a 30-site national expansion with infrastructure value exceeding $150 million.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Chipotle is removing nonstick grill surface from 2K restaurants",
+      "source": "Nation's Restaurant News",
+      "source_url": "https://www.nrn.com/restaurant-operations",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Chipotle announced removal of nonstick grill surfaces from approximately 2,000 restaurants following public outcry about forever chemical exposure. The move addresses chemical safety concerns in food service equipment.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -88,14 +384,109 @@
     },
     {
       "date": "2026-12-15",
-      "headline": "South Bay wastewater plant gets more funding for expansion",
-      "source": "KPBS",
-      "source_url": "https://www.kpbs.org/news/environment/2026/12/15/south-bay-wastewater-plant-gets-more-funding-for-expansion",
+      "headline": "Syracuse Enters Winter Down 40% of CDL Positions Despite Pay Raises",
+      "source": "CNYCentral",
+      "source_url": "https://cnycentral.com/newsletter-daily/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "Syracuse enters winter season with 40% of CDL driver positions unfilled despite recent pay raises, citing federal drug testing related to marijuana legalization and city residency requirements as recruitment barriers.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Baltimore County sanitary sewer rehabilitation and expansion projects update",
+      "source": "Baltimore County Government",
+      "source_url": "https://www.baltimorecountymd.gov/departments/planning/news/december-15-2026-council-district-1",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "A new $325 million Congressional allocation will fund upgrades to the South Bay International Wastewater Treatment Plant at the US-Mexico border, expanding treatment capacity to 50 million gallons per day by December 2027.",
+      "summary": "Baltimore County is rehabilitating over 73,000 feet of sanitary sewer line in Catonsville and 77,700 linear feet across Catonsville, Arbutus and Halethorpe areas ($14.8 million project, 16% complete). Overbrook Road Relief project removes 700 linear feet of 8-inch pipe to replace with 15-inch PVC, 99% complete at $847,000 cost.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Dump Ticket Tracking for Grease Trap Haulers: Tie Every Load to Its Receipt",
+      "source": "DynoRoute",
+      "source_url": "https://dynoroute.com/grease-trap-software/blog/dump-ticket-tracking-grease-trap-haulers",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "DynoRoute publishes guidance on dump ticket tracking and software systems for grease trap haulers, addressing operational compliance and manifest documentation challenges specific to FOG and liquid waste haulers.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Grease Trap Pumping Software and QuickBooks: What Syncs, What to Check, and 6 Tools",
+      "source": "DynoRoute",
+      "source_url": "https://dynoroute.com/grease-trap-software/blog/grease-trap-software-quickbooks",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "DynoRoute compares grease trap software solutions and their integration with QuickBooks, covering operational workflow from pump-out to invoice for grease trap and FOG haulers.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "King County's $104 million Coal Creek Sewer Upgrade Project tunneling advances toward Interstate 405",
+      "source": "KOMO News",
+      "source_url": "https://komonews.com/news/local/king-countys-104-million-coal-creek-sewer-upgrade-project-breaking-new-ground-tunneling-project-engineering-environmental-history",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "King County's $104 million Coal Creek Sewer Upgrade Project to install two miles of new sewer pipe shows tunneling advanced over 4,000 feet. The existing system from the 1960s has reached capacity serving Bellevue and Newcastle; tunneling completion expected early 2027 with project completion in 2030.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Orange County Harriman Wastewater Treatment Plant $185 million upgrade and expansion",
+      "source": "Orange County Legislature Physical Services Committee",
+      "source_url": "https://app.govly.com/public/signals/276299",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Orange County (NY) authorized an application to New York State's Clean Water for Housing grant program for up to $30 million toward the $185 million Harriman Wastewater Treatment Plant upgrade and expansion project.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -107,14 +498,113 @@
     },
     {
       "date": "2026-12-11",
-      "headline": "Used Cooking Oil (UCO) Prices 2026: Latest Price Updates, Market Trends, Chart and Forecast",
-      "source": "Global Risk Community",
-      "source_url": "https://globalriskcommunity.com/market_research/used-cooking-oil-uco-prices-2026-latest-price-updates-market",
-      "category": "Renewable Fuels",
+      "headline": "Windsor Colorado North Sewer Expansion approaching completion",
+      "source": "Noco Herald",
+      "source_url": "https://nocoherald.com/2026/12/11/windsor-north-sewer-expansion",
+      "category": "Infrastructure",
       "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Windsor, Colorado's North Sewer Expansion shows over 5,000 feet of pipeline installed with first tunnel bore under CO 257 complete. Work expected finished by end of 2026 or early January 2027, weather permitting.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "NACWA Hosts 2026 Pretreatment Virtual Workshop with FOG Case Studies",
+      "source": "National Association of Clean Water Agencies (NACWA)",
+      "source_url": "https://www.nacwa.org/docs/default-source/conferences-events/2026-conferences---events/2026-pretreatment/pretreatment-virtual-workshop/2026-pret-virtual-workshop-published-agenda-cleaned.pdf",
+      "category": "Industry Events",
+      "categories": [
+        "Industry Events",
+        "Regulatory"
+      ],
+      "summary": "NACWA held a pretreatment virtual workshop on December 9-10, 2026 featuring case studies on FOG management and other pretreatment topics. Sessions covered policy updates, FOG compliance issues, and best management practices for food-service establishments.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Non-Hazardous Liquid Waste Transporters Permit: Joseph A Cochran & Sons, Inc",
+      "source": "NewsBreak",
+      "source_url": "https://www.newsbreak.com/news/5057570449052-non-hazardous-liquid-waste-transporters-permit-joseph-a-cochran-sons-inc",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops"
+      ],
+      "summary": "Joseph A Cochran & Sons applied for Delaware Non-Hazardous Liquid Waste Transporters Permit to transport septage and grease trap/cooking oil waste to county wastewater treatment facilities.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "EPA National Pretreatment Program Update \u2014 Last Updated December 8, 2026",
+      "source": "U.S. Environmental Protection Agency",
+      "source_url": "https://www.epa.gov/npdes/national-pretreatment-program",
+      "category": "Regulatory",
+      "categories": [
+        "Regulatory",
+        "Infrastructure"
+      ],
+      "summary": "EPA updated its National Pretreatment Program page reflecting current program structure and documentation for state/local POTW delegated authority. Page confirms cooperative federal-state-local framework for FOG and industrial pretreatment oversight under 40 CFR Part 403.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Bunge, Chevron, Cargill, Love's Acquires Ag Renewables, Heartwell Renewables",
+      "source": "Energy Solutions",
+      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
+      "category": "M&A",
+      "categories": [
+        "M&A"
+      ],
+      "summary": "Strategic JVs for renewable fuel feedstock supply",
+      "relevance_score": 5,
+      "is_deal": true,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16",
+      "_synthesized_from_deal": true
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "From Maui to Sharjah: Greasezilla's Global Push into Biofuels",
+      "source": "BriefGlance.com",
+      "source_url": "https://briefglance.com/articles/from-maui-to-sharjah-greasezillas-global-push-into-biofuels",
+      "category": "ESG",
+      "categories": [
+        "ESG",
         "Renewable Fuels"
       ],
-      "summary": "Global UCO market recorded firming trend in Q3 2026 supported by strengthening industrial demand and higher feedstock costs. Used cooking oil continues as increasingly important renewable feedstock for biodiesel, renewable diesel and SAF production.",
+      "summary": "Greasezilla is expanding internationally into biofuel production, with new brown grease recovery systems in Maui and partnerships in Sharjah, UAE. The company leverages carbon credit markets (LCFS) to make brown grease a viable and lucrative commodity for energy majors.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
