@@ -1,79 +1,19 @@
 {
-  "timestamp": "2026-12-15T09:53:43Z",
-  "added_news_count": 6,
+  "timestamp": "2026-12-16T05:47:46Z",
+  "added_news_count": 3,
   "added_deals_count": 0,
-  "archived_count": 8,
-  "new_today_news": [],
-  "recent_news": [
+  "archived_count": 0,
+  "new_today_news": [
     {
-      "date": "2026-12-10",
-      "headline": "Oregon Oils, Inc Expands Grease Trap Services",
-      "source": "SignalNews Binghamton",
-      "source_url": "https://signalnewsbinghamton.com/press-releases/163767/oregon-oils-inc-expands-grease-trap-services",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Oregon Oils, Inc expanded its grease trap service offerings in Portland, OR for restaurants and food service businesses, integrating waste oil recycling with grease trap maintenance and environmental services.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Eazy Grease Expands Into Texas, Launches Used Cooking Oil Collection Service in Dallas-Fort Worth",
-      "source": "Business Wire",
-      "source_url": "https://finance.yahoo.com/small-business/articles/eazy-grease-expands-texas-launches-173100124.html",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Renewable Fuels"
-      ],
-      "summary": "Eazy Grease, an independent used cooking oil collection company, began operations in Dallas-Fort Worth on December 10, 2026, serving restaurants across North Texas. The company is building a processing plant with rail spur in the DFW area, scheduled for Q3 2027 completion.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Greasezilla Announces Maui and Sharjah Projects as Its Grease Recovery Technology Expands",
-      "source": "WiseVoter",
-      "source_url": "https://wisevoter.com/world/2026/12/11/greasezilla-maui-sharjah-grease-recovery-projects",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co.",
-        "Renewable Fuels"
-      ],
-      "summary": "Greasezilla announced two new FOG waste processing projects in Maui, Hawaii, and Sharjah, UAE. The company's patented separation technology processes grease trap waste into water, pasteurized solids, and brown grease without chemical polymers.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "IHMM Global DG Transport Regulatory Update: December 1-8, 2026",
-      "source": "International Hazardous Materials Movement (IHMM)",
-      "source_url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/",
+      "date": "2026-12-15",
+      "headline": "Marijuana, residency laws factor into Syracuse's plow driver shortage, commissioner says",
+      "source": "CNY Central",
+      "source_url": "https://cnycential.com/news/local/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
       "category": "Labor/Ops",
       "categories": [
         "Labor/Ops"
       ],
-      "summary": "PHMSA issued amendments to hazardous materials regulations effective December 2, 2026, changing how hazardous substances and reportable quantities are identified, with potential impact on waste haulers transporting regulated materials.",
+      "summary": "Syracuse enters winter with 40% of CDL driver positions unfilled despite pay raises. Officials cite federal drug testing amid legal marijuana legalization and city residency requirements as obstacles to recruitment.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -81,39 +21,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    }
-  ],
-  "backfill_news": [
-    {
-      "date": "2026-12-03",
-      "headline": "Atlanta Restaurant Closings and Openings in December 2026",
-      "source": "Buckhead Networking Group",
-      "source_url": "https://www.buckheadnetworkinggroup.com/blogs/atlanta-openings-2026",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant"
-      ],
-      "summary": "Atlanta saw multiple restaurant closures in December 2026 including Caf\u00e9 Lily (27 years) and Two Urban Licks (22 years), while new openings included ENZO Steakhouse & Bar and Smileys Burger Club. Regional trends reflect cost pressures on established operators.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
+      "first_seen_date": "2026-12-16"
     },
     {
-      "date": "2026-12-01",
-      "headline": "New York Restaurant Closures in Early December 2026",
-      "source": "Chili Chili / Eater NY",
-      "source_url": "https://www.chilichili.net/524599/new-york-restaurants-that-have-closed-in-december-2026/",
-      "category": "Restaurant",
+      "date": "2026-12-15",
+      "headline": "South Bay wastewater plant gets more funding for expansion",
+      "source": "KPBS",
+      "source_url": "https://www.kpbs.org/news/environment/2026/12/15/south-bay-wastewater-plant-gets-more-funding-for-expansion",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant"
+        "Infrastructure"
       ],
-      "summary": "New York City saw multiple restaurant closures in December 2026, including Empire Szechuan Kyoto (50 years), Leslie, and Dilly Dally. Closures reflect ongoing financial pressures on the restaurant sector.",
+      "summary": "A new $325 million Congressional allocation will fund upgrades to the South Bay International Wastewater Treatment Plant at the US-Mexico border, expanding treatment capacity to 50 million gallons per day by December 2027.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -121,80 +40,43 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
+      "first_seen_date": "2026-12-16"
     }
   ],
+  "recent_news": [
+    {
+      "date": "2026-12-11",
+      "headline": "Used Cooking Oil (UCO) Prices 2026: Latest Price Updates, Market Trends, Chart and Forecast",
+      "source": "Global Risk Community",
+      "source_url": "https://globalriskcommunity.com/market_research/used-cooking-oil-uco-prices-2026-latest-price-updates-market",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels"
+      ],
+      "summary": "Global UCO market recorded firming trend in Q3 2026 supported by strengthening industrial demand and higher feedstock costs. Used cooking oil continues as increasingly important renewable feedstock for biodiesel, renewable diesel and SAF production.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-16"
+    }
+  ],
+  "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-10",
-      "headline": "Oregon Oils, Inc Expands Grease Trap Services",
-      "source": "SignalNews Binghamton",
-      "source_url": "https://signalnewsbinghamton.com/press-releases/163767/oregon-oils-inc-expands-grease-trap-services",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Oregon Oils, Inc expanded its grease trap service offerings in Portland, OR for restaurants and food service businesses, integrating waste oil recycling with grease trap maintenance and environmental services.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Eazy Grease Expands Into Texas, Launches Used Cooking Oil Collection Service in Dallas-Fort Worth",
-      "source": "Business Wire",
-      "source_url": "https://finance.yahoo.com/small-business/articles/eazy-grease-expands-texas-launches-173100124.html",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Renewable Fuels"
-      ],
-      "summary": "Eazy Grease, an independent used cooking oil collection company, began operations in Dallas-Fort Worth on December 10, 2026, serving restaurants across North Texas. The company is building a processing plant with rail spur in the DFW area, scheduled for Q3 2027 completion.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Greasezilla Announces Maui and Sharjah Projects as Its Grease Recovery Technology Expands",
-      "source": "WiseVoter",
-      "source_url": "https://wisevoter.com/world/2026/12/11/greasezilla-maui-sharjah-grease-recovery-projects",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co.",
-        "Renewable Fuels"
-      ],
-      "summary": "Greasezilla announced two new FOG waste processing projects in Maui, Hawaii, and Sharjah, UAE. The company's patented separation technology processes grease trap waste into water, pasteurized solids, and brown grease without chemical polymers.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "IHMM Global DG Transport Regulatory Update: December 1-8, 2026",
-      "source": "International Hazardous Materials Movement (IHMM)",
-      "source_url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/",
+      "date": "2026-12-15",
+      "headline": "Marijuana, residency laws factor into Syracuse's plow driver shortage, commissioner says",
+      "source": "CNY Central",
+      "source_url": "https://cnycential.com/news/local/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
       "category": "Labor/Ops",
       "categories": [
         "Labor/Ops"
       ],
-      "summary": "PHMSA issued amendments to hazardous materials regulations effective December 2, 2026, changing how hazardous substances and reportable quantities are identified, with potential impact on waste haulers transporting regulated materials.",
+      "summary": "Syracuse enters winter with 40% of CDL driver positions unfilled despite pay raises. Officials cite federal drug testing amid legal marijuana legalization and city residency requirements as obstacles to recruitment.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -202,18 +84,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
+      "first_seen_date": "2026-12-16"
     },
     {
-      "date": "2026-12-03",
-      "headline": "Atlanta Restaurant Closings and Openings in December 2026",
-      "source": "Buckhead Networking Group",
-      "source_url": "https://www.buckheadnetworkinggroup.com/blogs/atlanta-openings-2026",
-      "category": "Restaurant",
+      "date": "2026-12-15",
+      "headline": "South Bay wastewater plant gets more funding for expansion",
+      "source": "KPBS",
+      "source_url": "https://www.kpbs.org/news/environment/2026/12/15/south-bay-wastewater-plant-gets-more-funding-for-expansion",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant"
+        "Infrastructure"
       ],
-      "summary": "Atlanta saw multiple restaurant closures in December 2026 including Caf\u00e9 Lily (27 years) and Two Urban Licks (22 years), while new openings included ENZO Steakhouse & Bar and Smileys Burger Club. Regional trends reflect cost pressures on established operators.",
+      "summary": "A new $325 million Congressional allocation will fund upgrades to the South Bay International Wastewater Treatment Plant at the US-Mexico border, expanding treatment capacity to 50 million gallons per day by December 2027.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -221,26 +103,26 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
+      "first_seen_date": "2026-12-16"
     },
     {
-      "date": "2026-12-01",
-      "headline": "New York Restaurant Closures in Early December 2026",
-      "source": "Chili Chili / Eater NY",
-      "source_url": "https://www.chilichili.net/524599/new-york-restaurants-that-have-closed-in-december-2026/",
-      "category": "Restaurant",
+      "date": "2026-12-11",
+      "headline": "Used Cooking Oil (UCO) Prices 2026: Latest Price Updates, Market Trends, Chart and Forecast",
+      "source": "Global Risk Community",
+      "source_url": "https://globalriskcommunity.com/market_research/used-cooking-oil-uco-prices-2026-latest-price-updates-market",
+      "category": "Renewable Fuels",
       "categories": [
-        "Restaurant"
+        "Renewable Fuels"
       ],
-      "summary": "New York City saw multiple restaurant closures in December 2026, including Empire Szechuan Kyoto (50 years), Leslie, and Dilly Dally. Closures reflect ongoing financial pressures on the restaurant sector.",
-      "relevance_score": 2,
+      "summary": "Global UCO market recorded firming trend in Q3 2026 supported by strengthening industrial demand and higher feedstock costs. Used cooking oil continues as increasingly important renewable feedstock for biodiesel, renewable diesel and SAF production.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-15"
+      "first_seen_date": "2026-12-16"
     }
   ]
 }
