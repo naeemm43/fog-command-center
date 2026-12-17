@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-10",
+    "target": "Laurel Ridge RNG facility",
+    "acquirer": "Peaks Renewables",
+    "sponsor": "",
+    "location": "Lily, Laurel County, Kentucky",
+    "deal_type": "Add-On",
+    "deal_size": "Undisclosed",
+    "multiple": "N/A",
+    "services": "",
+    "source": "Biomass Magazine / Peaks Renewables",
+    "source_url": "https://biomassmagazine.com/articles/peaks-renewables-acquires-laurel-ridge-rng-facility",
+    "is_target_market": false,
+    "target_market_name": null,
+    "owner_classification": "Unknown",
+    "deal_summary": null,
+    "date_confidence": "verified",
+    "notes": "Peaks Renewables, subsidiary of Summit Utilities, acquired Laurel Ridge RNG facility that captures biogas from landfill and converts to pipeline-quality renewable natural gas.",
+    "latitude": 37.84,
+    "longitude": -84.27,
+    "zoom_hint": "wide"
+  },
+  {
     "date": "2026-12-08",
     "target": "Ag Renewables, Heartwell Renewables",
     "acquirer": "Bunge, Chevron, Cargill, Love's",

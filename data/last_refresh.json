@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16T20:58:46Z",
-  "added_news_count": 15,
+  "timestamp": "2026-12-17T17:51:11Z",
+  "added_news_count": 10,
   "added_deals_count": 1,
-  "archived_count": 0,
+  "archived_count": 2,
   "new_today_news": [
     {
-      "date": "2026-12-16",
-      "headline": "California restaurant operators plead guilty to $14 million in tax and insurance fraud",
-      "source": "Nation's Restaurant News",
-      "source_url": "https://www.nrn.com/restaurant-insights",
-      "category": "Restaurant",
+      "date": "2026-12-17",
+      "headline": "Denali Borough Assembly raises landfill tipping fee to $165 a ton on 4-2 vote",
+      "source": "AlaskaNews",
+      "source_url": "https://alaskanews.com/c/alaska-news/denali-borough-assembly-raises-landfill-tipping-fee-to-165-a-ton-on-4-2-vote",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant"
+        "Infrastructure"
       ],
-      "summary": "Two California restaurant operators pleaded guilty to tax and insurance fraud involving $14 million. The case highlights compliance challenges in restaurant operations.",
+      "summary": "Denali Borough Assembly voted to raise the landfill tipping fee to $165 per ton, a 10% increase effective January 1, 2027. Finance staff recommended the increase to maintain predictable and manageable rate adjustments for residents and businesses.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -21,18 +21,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-16",
-      "headline": "Greasezilla expands FOG treatment technology with projects in Hawaii and UAE",
-      "source": "H2O Global News",
-      "source_url": "https://h2oglobalnews.com/greasezilla-fog-treatment-technology-hawaii-uae/",
-      "category": "Infrastructure",
+      "date": "2026-12-17",
+      "headline": "The Water and Wastewater Equipment, Treatment and Transport (WWETT) Show Highlights the Critical Role of Education and Workshops in Advancing the Water and Wastewater Sector",
+      "source": "GlobeNewswire",
+      "source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-17-the-water-and-wastewater-equipment-treatment-and-transport-wwett-show-highlights-the-critical-role-of-education-and-workshops-in-advancing-the-water-and-wastewater-sector",
+      "category": "Industry Events",
       "categories": [
-        "Infrastructure"
+        "Industry Events"
       ],
-      "summary": "Greasezilla expanded FOG processing infrastructure with a November selection by Passaic Valley Sewerage Commission (PVSC) in New Jersey for a system handling 15 million gallons annually of hauled grease trap waste. The company opened a regional processing hub in Ashland, Virginia in September 2026, advancing a 30-site national expansion with infrastructure value exceeding $150 million.",
+      "summary": "The WWETT Show (February 22-25, 2027, Indiana Convention Center) will spotlight the critical role of education and workshops in advancing the water and wastewater sector. New for 2027, the show will introduce interactive forums designed to encourage connection, collaboration, and growth throughout the industry.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -40,77 +40,58 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Chipotle is removing nonstick grill surface from 2K restaurants",
-      "source": "Nation's Restaurant News",
-      "source_url": "https://www.nrn.com/restaurant-operations",
-      "category": "Restaurant",
+      "date": "2026-12-16",
+      "headline": "Barclays Upgrades Clean Harbors to Overweight on Valuation",
+      "source": "Investing.com",
+      "source_url": "https://investing.com/news/analyst-ratings/barclays-upgrades-clean-harbors-stock-rating-to-overweight-on-valuation-93CH-5089410",
+      "category": "Public Co.",
       "categories": [
-        "Restaurant"
+        "Public Co."
       ],
-      "summary": "Chipotle announced removal of nonstick grill surfaces from approximately 2,000 restaurants following public outcry about forever chemical exposure. The move addresses chemical safety concerns in food service equipment.",
-      "relevance_score": 2,
+      "summary": "Barclays upgraded Clean Harbors (NYSE: CLH) to Overweight from Equal Weight, noting the company trades at 12.4x 2027 estimated adjusted EBITDA, a discount to solid waste peers. The upgrade reflects confidence in Clean Harbors' execution despite cyclical earnings exposure.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Syracuse Enters Winter Down 40% of CDL Positions Despite Pay Raises",
-      "source": "CNYCentral",
-      "source_url": "https://cnycentral.com/newsletter-daily/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
-      "category": "Labor/Ops",
+      "date": "2026-12-16",
+      "headline": "Mobius Renewables completes RNG project at JBS beef-processing facility in Utah",
+      "source": "DataM Intelligence / Organic Biogas Market Report",
+      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
+      "category": "Technology",
       "categories": [
-        "Labor/Ops"
+        "Technology"
       ],
-      "summary": "Syracuse enters winter season with 40% of CDL driver positions unfilled despite recent pay raises, citing federal drug testing related to marijuana legalization and city residency requirements as recruitment barriers.",
-      "relevance_score": 2,
+      "summary": "Mobius Renewables completed conversion of industrial wastewater biogas into pipeline-quality renewable natural gas at JBS beef-processing facility in Hyrum, Utah, demonstrating industrial waste-to-energy capabilities.",
+      "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Baltimore County sanitary sewer rehabilitation and expansion projects update",
-      "source": "Baltimore County Government",
-      "source_url": "https://www.baltimorecountymd.gov/departments/planning/news/december-15-2026-council-district-1",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "Baltimore County is rehabilitating over 73,000 feet of sanitary sewer line in Catonsville and 77,700 linear feet across Catonsville, Arbutus and Halethorpe areas ($14.8 million project, 16% complete). Overbrook Road Relief project removes 700 linear feet of 8-inch pipe to replace with 15-inch PVC, 99% complete at $847,000 cost.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     }
   ],
   "recent_news": [
     {
-      "date": "2026-12-14",
-      "headline": "Dump Ticket Tracking for Grease Trap Haulers: Tie Every Load to Its Receipt",
-      "source": "DynoRoute",
-      "source_url": "https://dynoroute.com/grease-trap-software/blog/dump-ticket-tracking-grease-trap-haulers",
-      "category": "Labor/Ops",
+      "date": "2026-12-15",
+      "headline": "UK relaxes sustainable aviation fuel rules following pressure from airlines",
+      "source": "FlightGlobal",
+      "source_url": "https://www.flightglobal.com/airlines/2026/12/uk-relaxes-sustainable-aviation-fuel-rules-following-pressure-from-airlines/",
+      "category": "Renewable Fuels",
       "categories": [
-        "Labor/Ops"
+        "Renewable Fuels"
       ],
-      "summary": "DynoRoute publishes guidance on dump ticket tracking and software systems for grease trap haulers, addressing operational compliance and manifest documentation challenges specific to FOG and liquid waste haulers.",
+      "summary": "UK regulations requiring airlines to reduce reliance on SAF derived from used cooking oil and switch to next-generation SAF have been pushed back following airline pressure, in a decision announced December 14.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -118,95 +99,19 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-14",
-      "headline": "Grease Trap Pumping Software and QuickBooks: What Syncs, What to Check, and 6 Tools",
-      "source": "DynoRoute",
-      "source_url": "https://dynoroute.com/grease-trap-software/blog/grease-trap-software-quickbooks",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "DynoRoute compares grease trap software solutions and their integration with QuickBooks, covering operational workflow from pump-out to invoice for grease trap and FOG haulers.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "King County's $104 million Coal Creek Sewer Upgrade Project tunneling advances toward Interstate 405",
-      "source": "KOMO News",
-      "source_url": "https://komonews.com/news/local/king-countys-104-million-coal-creek-sewer-upgrade-project-breaking-new-ground-tunneling-project-engineering-environmental-history",
+      "date": "2026-12-15",
+      "headline": "Century Council Adopts Fats, Oils, And Grease Control Ordinance",
+      "source": "NorthEscambia.com",
+      "source_url": "http://www.northescambia.com/2026/12/century-council-adopts-fats-oils-and-grease-control-ordinance",
       "category": "Infrastructure",
       "categories": [
-        "Infrastructure"
-      ],
-      "summary": "King County's $104 million Coal Creek Sewer Upgrade Project to install two miles of new sewer pipe shows tunneling advanced over 4,000 feet. The existing system from the 1960s has reached capacity serving Bellevue and Newcastle; tunneling completion expected early 2027 with project completion in 2030.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Orange County Harriman Wastewater Treatment Plant $185 million upgrade and expansion",
-      "source": "Orange County Legislature Physical Services Committee",
-      "source_url": "https://app.govly.com/public/signals/276299",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "Orange County (NY) authorized an application to New York State's Clean Water for Housing grant program for up to $30 million toward the $185 million Harriman Wastewater Treatment Plant upgrade and expansion project.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Windsor Colorado North Sewer Expansion approaching completion",
-      "source": "Noco Herald",
-      "source_url": "https://nocoherald.com/2026/12/11/windsor-north-sewer-expansion",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "Windsor, Colorado's North Sewer Expansion shows over 5,000 feet of pipeline installed with first tunnel bore under CO 257 complete. Work expected finished by end of 2026 or early January 2027, weather permitting.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "NACWA Hosts 2026 Pretreatment Virtual Workshop with FOG Case Studies",
-      "source": "National Association of Clean Water Agencies (NACWA)",
-      "source_url": "https://www.nacwa.org/docs/default-source/conferences-events/2026-conferences---events/2026-pretreatment/pretreatment-virtual-workshop/2026-pret-virtual-workshop-published-agenda-cleaned.pdf",
-      "category": "Industry Events",
-      "categories": [
-        "Industry Events",
+        "Infrastructure",
         "Regulatory"
       ],
-      "summary": "NACWA held a pretreatment virtual workshop on December 9-10, 2026 featuring case studies on FOG management and other pretreatment topics. Sessions covered policy updates, FOG compliance issues, and best management practices for food-service establishments.",
+      "summary": "The Century Town Council approved a formal FOG Control Program ordinance for the town's wastewater system, establishing grease trap and interceptor standards for all food service establishments. The ordinance mandates a 100 mg/L oil and grease discharge limit, quarterly maintenance reporting, and grease trap cleaning at least four times per year to prevent sewer blockages and overflows.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -214,127 +119,123 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-09",
-      "headline": "Non-Hazardous Liquid Waste Transporters Permit: Joseph A Cochran & Sons, Inc",
-      "source": "NewsBreak",
-      "source_url": "https://www.newsbreak.com/news/5057570449052-non-hazardous-liquid-waste-transporters-permit-joseph-a-cochran-sons-inc",
-      "category": "Labor/Ops",
+      "date": "2026-12-10",
+      "headline": "Peaks Renewables acquires Laurel Ridge renewable natural gas facility in Kentucky",
+      "source": "Biomass Magazine / Peaks Renewables",
+      "source_url": "https://biomassmagazine.com/articles/peaks-renewables-acquires-laurel-ridge-rng-facility",
+      "category": "Technology",
       "categories": [
-        "Labor/Ops"
+        "Technology",
+        "M&A"
       ],
-      "summary": "Joseph A Cochran & Sons applied for Delaware Non-Hazardous Liquid Waste Transporters Permit to transport septage and grease trap/cooking oil waste to county wastewater treatment facilities.",
-      "relevance_score": 4,
-      "is_deal": false,
+      "summary": "Peaks Renewables, subsidiary of Summit Utilities, acquired Laurel Ridge RNG facility that captures biogas from landfill and converts to pipeline-quality renewable natural gas.",
+      "relevance_score": 2,
+      "is_deal": true,
       "is_target_market": false,
       "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "latitude": 37.84,
+      "longitude": -84.27,
+      "zoom_hint": "wide",
+      "first_seen_date": "2026-12-17"
     }
   ],
   "backfill_news": [
     {
       "date": "2026-12-08",
-      "headline": "EPA National Pretreatment Program Update \u2014 Last Updated December 8, 2026",
-      "source": "U.S. Environmental Protection Agency",
-      "source_url": "https://www.epa.gov/npdes/national-pretreatment-program",
-      "category": "Regulatory",
+      "headline": "Transfer Station Refuse Fee Increase - Starting January 1, 2027",
+      "source": "City of Keene",
+      "source_url": "https://keenenh.gov/news/transfer-station-refuse-fee-increase-starting-january-1-2027/",
+      "category": "Infrastructure",
       "categories": [
-        "Regulatory",
         "Infrastructure"
       ],
-      "summary": "EPA updated its National Pretreatment Program page reflecting current program structure and documentation for state/local POTW delegated authority. Page confirms cooperative federal-state-local framework for FOG and industrial pretreatment oversight under 40 CFR Part 403.",
-      "relevance_score": 4,
+      "summary": "Keene Transfer Station's refuse tipping fee will increase from $186 to $195 per ton starting January 1, 2027, reflecting increased contractual costs for landfill disposal. All other transfer station fees will remain unchanged.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
       "date": "2026-12-08",
-      "headline": "Bunge, Chevron, Cargill, Love's Acquires Ag Renewables, Heartwell Renewables",
-      "source": "Energy Solutions",
-      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
-      "category": "M&A",
-      "categories": [
-        "M&A"
-      ],
-      "summary": "Strategic JVs for renewable fuel feedstock supply",
-      "relevance_score": 5,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16",
-      "_synthesized_from_deal": true
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "From Maui to Sharjah: Greasezilla's Global Push into Biofuels",
-      "source": "BriefGlance.com",
-      "source_url": "https://briefglance.com/articles/from-maui-to-sharjah-greasezillas-global-push-into-biofuels",
+      "headline": "A Reflection on 2026: What Food Businesses Need to Know About Food Waste for the Year Ahead",
+      "source": "ReFED",
+      "source_url": "https://refed.org/articles/a-reflection-on-2026-what-food-businesses-need-to-know-about-food-waste-for-the-year-ahead/",
       "category": "ESG",
       "categories": [
-        "ESG",
-        "Renewable Fuels"
+        "ESG"
       ],
-      "summary": "Greasezilla is expanding internationally into biofuel production, with new brown grease recovery systems in Maui and partnerships in Sharjah, UAE. The company leverages carbon credit markets (LCFS) to make brown grease a viable and lucrative commodity for energy majors.",
-      "relevance_score": 5,
+      "summary": "Analysis of 2026 food waste measurement and reporting guidance for retail and foodservice companies. Highlights 15.4% food inefficiency rate improvement in foodservice and discusses public reporting frameworks and accountability measures.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Tipping Fees Increasing at Wellington County waste facilities",
+      "source": "100.1 News",
+      "source_url": "https://theranch100.com/tipping-fees-increasing-at-county-waste-facilities/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Wellington County approved an increase in tipping fees from $160 to $180 per tonne, effective in 2027. The increase is intended to maintain pace with industry trends and preserve landfill capacity.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-17"
     }
   ],
   "new_deals": [
     {
-      "date": "2026-12-08",
-      "target": "Ag Renewables, Heartwell Renewables",
-      "acquirer": "Bunge, Chevron, Cargill, Love's",
-      "sponsor": "Strategic partnerships",
-      "location": "United States",
+      "date": "2026-12-10",
+      "target": "Laurel Ridge RNG facility",
+      "acquirer": "Peaks Renewables",
+      "sponsor": "",
+      "location": "Lily, Laurel County, Kentucky",
       "deal_type": "Add-On",
       "deal_size": "Undisclosed",
       "multiple": "N/A",
       "services": "",
-      "source": "Energy Solutions",
-      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
+      "source": "Biomass Magazine / Peaks Renewables",
+      "source_url": "https://biomassmagazine.com/articles/peaks-renewables-acquires-laurel-ridge-rng-facility",
       "is_target_market": false,
       "target_market_name": null,
       "owner_classification": "Unknown",
-      "deal_summary": [
-        "Strategic JVs for renewable fuel feedstock supply"
-      ],
-      "date_confidence": "approximate",
-      "notes": "Market analysis reports UCO pricing at $1,045\u2013$1,200/ton for 2026 benchmarks amid ReFuelEU enforcement and US 45Z North American feedstock rules. Strategic partnerships including Bunge-Chevron Ag Renewables JV (50/50) and Heartwell Renewables (Cargill-Love's JV) target renewable diesel and SAF feedstock supply chains.",
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null
+      "deal_summary": null,
+      "date_confidence": "verified",
+      "notes": "Peaks Renewables, subsidiary of Summit Utilities, acquired Laurel Ridge RNG facility that captures biogas from landfill and converts to pipeline-quality renewable natural gas.",
+      "latitude": 37.84,
+      "longitude": -84.27,
+      "zoom_hint": "wide"
     }
   ],
   "new_news": [
     {
-      "date": "2026-12-16",
-      "headline": "California restaurant operators plead guilty to $14 million in tax and insurance fraud",
-      "source": "Nation's Restaurant News",
-      "source_url": "https://www.nrn.com/restaurant-insights",
-      "category": "Restaurant",
+      "date": "2026-12-17",
+      "headline": "Denali Borough Assembly raises landfill tipping fee to $165 a ton on 4-2 vote",
+      "source": "AlaskaNews",
+      "source_url": "https://alaskanews.com/c/alaska-news/denali-borough-assembly-raises-landfill-tipping-fee-to-165-a-ton-on-4-2-vote",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant"
+        "Infrastructure"
       ],
-      "summary": "Two California restaurant operators pleaded guilty to tax and insurance fraud involving $14 million. The case highlights compliance challenges in restaurant operations.",
+      "summary": "Denali Borough Assembly voted to raise the landfill tipping fee to $165 per ton, a 10% increase effective January 1, 2027. Finance staff recommended the increase to maintain predictable and manageable rate adjustments for residents and businesses.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -342,18 +243,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-16",
-      "headline": "Greasezilla expands FOG treatment technology with projects in Hawaii and UAE",
-      "source": "H2O Global News",
-      "source_url": "https://h2oglobalnews.com/greasezilla-fog-treatment-technology-hawaii-uae/",
-      "category": "Infrastructure",
+      "date": "2026-12-17",
+      "headline": "The Water and Wastewater Equipment, Treatment and Transport (WWETT) Show Highlights the Critical Role of Education and Workshops in Advancing the Water and Wastewater Sector",
+      "source": "GlobeNewswire",
+      "source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-17-the-water-and-wastewater-equipment-treatment-and-transport-wwett-show-highlights-the-critical-role-of-education-and-workshops-in-advancing-the-water-and-wastewater-sector",
+      "category": "Industry Events",
       "categories": [
-        "Infrastructure"
+        "Industry Events"
       ],
-      "summary": "Greasezilla expanded FOG processing infrastructure with a November selection by Passaic Valley Sewerage Commission (PVSC) in New Jersey for a system handling 15 million gallons annually of hauled grease trap waste. The company opened a regional processing hub in Ashland, Virginia in September 2026, advancing a 30-site national expansion with infrastructure value exceeding $150 million.",
+      "summary": "The WWETT Show (February 22-25, 2027, Indiana Convention Center) will spotlight the critical role of education and workshops in advancing the water and wastewater sector. New for 2027, the show will introduce interactive forums designed to encourage connection, collaboration, and growth throughout the industry.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -361,75 +262,56 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Chipotle is removing nonstick grill surface from 2K restaurants",
-      "source": "Nation's Restaurant News",
-      "source_url": "https://www.nrn.com/restaurant-operations",
-      "category": "Restaurant",
+      "date": "2026-12-16",
+      "headline": "Barclays Upgrades Clean Harbors to Overweight on Valuation",
+      "source": "Investing.com",
+      "source_url": "https://investing.com/news/analyst-ratings/barclays-upgrades-clean-harbors-stock-rating-to-overweight-on-valuation-93CH-5089410",
+      "category": "Public Co.",
       "categories": [
-        "Restaurant"
+        "Public Co."
       ],
-      "summary": "Chipotle announced removal of nonstick grill surfaces from approximately 2,000 restaurants following public outcry about forever chemical exposure. The move addresses chemical safety concerns in food service equipment.",
-      "relevance_score": 2,
+      "summary": "Barclays upgraded Clean Harbors (NYSE: CLH) to Overweight from Equal Weight, noting the company trades at 12.4x 2027 estimated adjusted EBITDA, a discount to solid waste peers. The upgrade reflects confidence in Clean Harbors' execution despite cyclical earnings exposure.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Syracuse Enters Winter Down 40% of CDL Positions Despite Pay Raises",
-      "source": "CNYCentral",
-      "source_url": "https://cnycentral.com/newsletter-daily/marijuana-residency-laws-factor-into-syracuses-plow-driver-shortage-commissioner-says",
-      "category": "Labor/Ops",
+      "date": "2026-12-16",
+      "headline": "Mobius Renewables completes RNG project at JBS beef-processing facility in Utah",
+      "source": "DataM Intelligence / Organic Biogas Market Report",
+      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
+      "category": "Technology",
       "categories": [
-        "Labor/Ops"
+        "Technology"
       ],
-      "summary": "Syracuse enters winter season with 40% of CDL driver positions unfilled despite recent pay raises, citing federal drug testing related to marijuana legalization and city residency requirements as recruitment barriers.",
-      "relevance_score": 2,
+      "summary": "Mobius Renewables completed conversion of industrial wastewater biogas into pipeline-quality renewable natural gas at JBS beef-processing facility in Hyrum, Utah, demonstrating industrial waste-to-energy capabilities.",
+      "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
       "date": "2026-12-15",
-      "headline": "Baltimore County sanitary sewer rehabilitation and expansion projects update",
-      "source": "Baltimore County Government",
-      "source_url": "https://www.baltimorecountymd.gov/departments/planning/news/december-15-2026-council-district-1",
-      "category": "Infrastructure",
+      "headline": "UK relaxes sustainable aviation fuel rules following pressure from airlines",
+      "source": "FlightGlobal",
+      "source_url": "https://www.flightglobal.com/airlines/2026/12/uk-relaxes-sustainable-aviation-fuel-rules-following-pressure-from-airlines/",
+      "category": "Renewable Fuels",
       "categories": [
-        "Infrastructure"
+        "Renewable Fuels"
       ],
-      "summary": "Baltimore County is rehabilitating over 73,000 feet of sanitary sewer line in Catonsville and 77,700 linear feet across Catonsville, Arbutus and Halethorpe areas ($14.8 million project, 16% complete). Overbrook Road Relief project removes 700 linear feet of 8-inch pipe to replace with 15-inch PVC, 99% complete at $847,000 cost.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Dump Ticket Tracking for Grease Trap Haulers: Tie Every Load to Its Receipt",
-      "source": "DynoRoute",
-      "source_url": "https://dynoroute.com/grease-trap-software/blog/dump-ticket-tracking-grease-trap-haulers",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "DynoRoute publishes guidance on dump ticket tracking and software systems for grease trap haulers, addressing operational compliance and manifest documentation challenges specific to FOG and liquid waste haulers.",
+      "summary": "UK regulations requiring airlines to reduce reliance on SAF derived from used cooking oil and switch to next-generation SAF have been pushed back following airline pressure, in a decision announced December 14.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -437,182 +319,104 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
-      "date": "2026-12-14",
-      "headline": "Grease Trap Pumping Software and QuickBooks: What Syncs, What to Check, and 6 Tools",
-      "source": "DynoRoute",
-      "source_url": "https://dynoroute.com/grease-trap-software/blog/grease-trap-software-quickbooks",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "DynoRoute compares grease trap software solutions and their integration with QuickBooks, covering operational workflow from pump-out to invoice for grease trap and FOG haulers.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "King County's $104 million Coal Creek Sewer Upgrade Project tunneling advances toward Interstate 405",
-      "source": "KOMO News",
-      "source_url": "https://komonews.com/news/local/king-countys-104-million-coal-creek-sewer-upgrade-project-breaking-new-ground-tunneling-project-engineering-environmental-history",
+      "date": "2026-12-15",
+      "headline": "Century Council Adopts Fats, Oils, And Grease Control Ordinance",
+      "source": "NorthEscambia.com",
+      "source_url": "http://www.northescambia.com/2026/12/century-council-adopts-fats-oils-and-grease-control-ordinance",
       "category": "Infrastructure",
       "categories": [
-        "Infrastructure"
+        "Infrastructure",
+        "Regulatory"
       ],
-      "summary": "King County's $104 million Coal Creek Sewer Upgrade Project to install two miles of new sewer pipe shows tunneling advanced over 4,000 feet. The existing system from the 1960s has reached capacity serving Bellevue and Newcastle; tunneling completion expected early 2027 with project completion in 2030.",
-      "relevance_score": 2,
+      "summary": "The Century Town Council approved a formal FOG Control Program ordinance for the town's wastewater system, establishing grease trap and interceptor standards for all food service establishments. The ordinance mandates a 100 mg/L oil and grease discharge limit, quarterly maintenance reporting, and grease trap cleaning at least four times per year to prevent sewer blockages and overflows.",
+      "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Orange County Harriman Wastewater Treatment Plant $185 million upgrade and expansion",
-      "source": "Orange County Legislature Physical Services Committee",
-      "source_url": "https://app.govly.com/public/signals/276299",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "Orange County (NY) authorized an application to New York State's Clean Water for Housing grant program for up to $30 million toward the $185 million Harriman Wastewater Treatment Plant upgrade and expansion project.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Windsor Colorado North Sewer Expansion approaching completion",
-      "source": "Noco Herald",
-      "source_url": "https://nocoherald.com/2026/12/11/windsor-north-sewer-expansion",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure"
-      ],
-      "summary": "Windsor, Colorado's North Sewer Expansion shows over 5,000 feet of pipeline installed with first tunnel bore under CO 257 complete. Work expected finished by end of 2026 or early January 2027, weather permitting.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
     },
     {
       "date": "2026-12-10",
-      "headline": "NACWA Hosts 2026 Pretreatment Virtual Workshop with FOG Case Studies",
-      "source": "National Association of Clean Water Agencies (NACWA)",
-      "source_url": "https://www.nacwa.org/docs/default-source/conferences-events/2026-conferences---events/2026-pretreatment/pretreatment-virtual-workshop/2026-pret-virtual-workshop-published-agenda-cleaned.pdf",
-      "category": "Industry Events",
+      "headline": "Peaks Renewables acquires Laurel Ridge renewable natural gas facility in Kentucky",
+      "source": "Biomass Magazine / Peaks Renewables",
+      "source_url": "https://biomassmagazine.com/articles/peaks-renewables-acquires-laurel-ridge-rng-facility",
+      "category": "Technology",
       "categories": [
-        "Industry Events",
-        "Regulatory"
-      ],
-      "summary": "NACWA held a pretreatment virtual workshop on December 9-10, 2026 featuring case studies on FOG management and other pretreatment topics. Sessions covered policy updates, FOG compliance issues, and best management practices for food-service establishments.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Non-Hazardous Liquid Waste Transporters Permit: Joseph A Cochran & Sons, Inc",
-      "source": "NewsBreak",
-      "source_url": "https://www.newsbreak.com/news/5057570449052-non-hazardous-liquid-waste-transporters-permit-joseph-a-cochran-sons-inc",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops"
-      ],
-      "summary": "Joseph A Cochran & Sons applied for Delaware Non-Hazardous Liquid Waste Transporters Permit to transport septage and grease trap/cooking oil waste to county wastewater treatment facilities.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "EPA National Pretreatment Program Update \u2014 Last Updated December 8, 2026",
-      "source": "U.S. Environmental Protection Agency",
-      "source_url": "https://www.epa.gov/npdes/national-pretreatment-program",
-      "category": "Regulatory",
-      "categories": [
-        "Regulatory",
-        "Infrastructure"
-      ],
-      "summary": "EPA updated its National Pretreatment Program page reflecting current program structure and documentation for state/local POTW delegated authority. Page confirms cooperative federal-state-local framework for FOG and industrial pretreatment oversight under 40 CFR Part 403.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Bunge, Chevron, Cargill, Love's Acquires Ag Renewables, Heartwell Renewables",
-      "source": "Energy Solutions",
-      "source_url": "https://energy-solutions.co/articles/sub/used-cooking-oil-uco-market-2026",
-      "category": "M&A",
-      "categories": [
+        "Technology",
         "M&A"
       ],
-      "summary": "Strategic JVs for renewable fuel feedstock supply",
-      "relevance_score": 5,
+      "summary": "Peaks Renewables, subsidiary of Summit Utilities, acquired Laurel Ridge RNG facility that captures biogas from landfill and converts to pipeline-quality renewable natural gas.",
+      "relevance_score": 2,
       "is_deal": true,
       "is_target_market": false,
       "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-16",
-      "_synthesized_from_deal": true
+      "latitude": 37.84,
+      "longitude": -84.27,
+      "zoom_hint": "wide",
+      "first_seen_date": "2026-12-17"
     },
     {
       "date": "2026-12-08",
-      "headline": "From Maui to Sharjah: Greasezilla's Global Push into Biofuels",
-      "source": "BriefGlance.com",
-      "source_url": "https://briefglance.com/articles/from-maui-to-sharjah-greasezillas-global-push-into-biofuels",
-      "category": "ESG",
+      "headline": "Transfer Station Refuse Fee Increase - Starting January 1, 2027",
+      "source": "City of Keene",
+      "source_url": "https://keenenh.gov/news/transfer-station-refuse-fee-increase-starting-january-1-2027/",
+      "category": "Infrastructure",
       "categories": [
-        "ESG",
-        "Renewable Fuels"
+        "Infrastructure"
       ],
-      "summary": "Greasezilla is expanding internationally into biofuel production, with new brown grease recovery systems in Maui and partnerships in Sharjah, UAE. The company leverages carbon credit markets (LCFS) to make brown grease a viable and lucrative commodity for energy majors.",
-      "relevance_score": 5,
+      "summary": "Keene Transfer Station's refuse tipping fee will increase from $186 to $195 per ton starting January 1, 2027, reflecting increased contractual costs for landfill disposal. All other transfer station fees will remain unchanged.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-16"
+      "first_seen_date": "2026-12-17"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "A Reflection on 2026: What Food Businesses Need to Know About Food Waste for the Year Ahead",
+      "source": "ReFED",
+      "source_url": "https://refed.org/articles/a-reflection-on-2026-what-food-businesses-need-to-know-about-food-waste-for-the-year-ahead/",
+      "category": "ESG",
+      "categories": [
+        "ESG"
+      ],
+      "summary": "Analysis of 2026 food waste measurement and reporting guidance for retail and foodservice companies. Highlights 15.4% food inefficiency rate improvement in foodservice and discusses public reporting frameworks and accountability measures.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-17"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Tipping Fees Increasing at Wellington County waste facilities",
+      "source": "100.1 News",
+      "source_url": "https://theranch100.com/tipping-fees-increasing-at-county-waste-facilities/",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Wellington County approved an increase in tipping fees from $160 to $180 per tonne, effective in 2027. The increase is intended to maintain pace with industry trends and preserve landfill capacity.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-17"
     }
   ]
 }

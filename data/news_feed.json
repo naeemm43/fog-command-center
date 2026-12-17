@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-17",
+    "headline": "Denali Borough Assembly raises landfill tipping fee to $165 a ton on 4-2 vote",
+    "source": "AlaskaNews",
+    "source_url": "https://alaskanews.com/c/alaska-news/denali-borough-assembly-raises-landfill-tipping-fee-to-165-a-ton-on-4-2-vote",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "Denali Borough Assembly voted to raise the landfill tipping fee to $165 per ton, a 10% increase effective January 1, 2027. Finance staff recommended the increase to maintain predictable and manageable rate adjustments for residents and businesses.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "The Water and Wastewater Equipment, Treatment and Transport (WWETT) Show Highlights the Critical Role of Education and Workshops in Advancing the Water and Wastewater Sector",
+    "source": "GlobeNewswire",
+    "source_url": "https://www.financialcontent.com/article/gnwcq-2026-12-17-the-water-and-wastewater-equipment-treatment-and-transport-wwett-show-highlights-the-critical-role-of-education-and-workshops-in-advancing-the-water-and-wastewater-sector",
+    "category": "Industry Events",
+    "categories": [
+      "Industry Events"
+    ],
+    "summary": "The WWETT Show (February 22-25, 2027, Indiana Convention Center) will spotlight the critical role of education and workshops in advancing the water and wastewater sector. New for 2027, the show will introduce interactive forums designed to encourage connection, collaboration, and growth throughout the industry.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
     "date": "2026-12-16",
     "headline": "California restaurant operators plead guilty to $14 million in tax and insurance fraud",
     "source": "Nation's Restaurant News",
@@ -36,6 +74,44 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Barclays Upgrades Clean Harbors to Overweight on Valuation",
+    "source": "Investing.com",
+    "source_url": "https://investing.com/news/analyst-ratings/barclays-upgrades-clean-harbors-stock-rating-to-overweight-on-valuation-93CH-5089410",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "Barclays upgraded Clean Harbors (NYSE: CLH) to Overweight from Equal Weight, noting the company trades at 12.4x 2027 estimated adjusted EBITDA, a discount to solid waste peers. The upgrade reflects confidence in Clean Harbors' execution despite cyclical earnings exposure.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Mobius Renewables completes RNG project at JBS beef-processing facility in Utah",
+    "source": "DataM Intelligence / Organic Biogas Market Report",
+    "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
+    "category": "Technology",
+    "categories": [
+      "Technology"
+    ],
+    "summary": "Mobius Renewables completed conversion of industrial wastewater biogas into pipeline-quality renewable natural gas at JBS beef-processing facility in Hyrum, Utah, demonstrating industrial waste-to-energy capabilities.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
   },
   {
     "date": "2026-12-15",
@@ -131,6 +207,45 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "UK relaxes sustainable aviation fuel rules following pressure from airlines",
+    "source": "FlightGlobal",
+    "source_url": "https://www.flightglobal.com/airlines/2026/12/uk-relaxes-sustainable-aviation-fuel-rules-following-pressure-from-airlines/",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "UK regulations requiring airlines to reduce reliance on SAF derived from used cooking oil and switch to next-generation SAF have been pushed back following airline pressure, in a decision announced December 14.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Century Council Adopts Fats, Oils, And Grease Control Ordinance",
+    "source": "NorthEscambia.com",
+    "source_url": "http://www.northescambia.com/2026/12/century-council-adopts-fats-oils-and-grease-control-ordinance",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "Regulatory"
+    ],
+    "summary": "The Century Town Council approved a formal FOG Control Program ordinance for the town's wastewater system, establishing grease trap and interceptor standards for all food service establishments. The ordinance mandates a 100 mg/L oil and grease discharge limit, quarterly maintenance reporting, and grease trap cleaning at least four times per year to prevent sewer blockages and overflows.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
   },
   {
     "date": "2026-12-14",
@@ -361,6 +476,26 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Peaks Renewables acquires Laurel Ridge renewable natural gas facility in Kentucky",
+    "source": "Biomass Magazine / Peaks Renewables",
+    "source_url": "https://biomassmagazine.com/articles/peaks-renewables-acquires-laurel-ridge-rng-facility",
+    "category": "Technology",
+    "categories": [
+      "Technology",
+      "M&A"
+    ],
+    "summary": "Peaks Renewables, subsidiary of Summit Utilities, acquired Laurel Ridge RNG facility that captures biogas from landfill and converts to pipeline-quality renewable natural gas.",
+    "relevance_score": 2,
+    "is_deal": true,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": 37.84,
+    "longitude": -84.27,
+    "zoom_hint": "wide",
+    "first_seen_date": "2026-12-17"
   },
   {
     "date": "2026-12-09",
@@ -693,6 +828,44 @@
     "first_seen_date": "2026-12-16"
   },
   {
+    "date": "2026-12-08",
+    "headline": "Transfer Station Refuse Fee Increase - Starting January 1, 2027",
+    "source": "City of Keene",
+    "source_url": "https://keenenh.gov/news/transfer-station-refuse-fee-increase-starting-january-1-2027/",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "Keene Transfer Station's refuse tipping fee will increase from $186 to $195 per ton starting January 1, 2027, reflecting increased contractual costs for landfill disposal. All other transfer station fees will remain unchanged.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "A Reflection on 2026: What Food Businesses Need to Know About Food Waste for the Year Ahead",
+    "source": "ReFED",
+    "source_url": "https://refed.org/articles/a-reflection-on-2026-what-food-businesses-need-to-know-about-food-waste-for-the-year-ahead/",
+    "category": "ESG",
+    "categories": [
+      "ESG"
+    ],
+    "summary": "Analysis of 2026 food waste measurement and reporting guidance for retail and foodservice companies. Highlights 15.4% food inefficiency rate improvement in foodservice and discusses public reporting frameworks and accountability measures.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
+  },
+  {
     "date": "2026-12-07",
     "headline": "Hazardous Waste Pros Brace for Greater Volumes and Complexities",
     "source": "Waste360",
@@ -902,6 +1075,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-10"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Tipping Fees Increasing at Wellington County waste facilities",
+    "source": "100.1 News",
+    "source_url": "https://theranch100.com/tipping-fees-increasing-at-county-waste-facilities/",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "Wellington County approved an increase in tipping fees from $160 to $180 per tonne, effective in 2027. The increase is intended to maintain pace with industry trends and preserve landfill capacity.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-17"
   },
   {
     "date": "2026-12-03",
@@ -11331,44 +11523,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-07-06"
-  },
-  {
-    "date": "2026-06-20",
-    "headline": "Clean Harbors Attracts Analyst Attention with Raised Full-Year Earnings Estimates; Zacks Rank #2",
-    "source": "Simply Wall St",
-    "source_url": "https://simplywall.st/stocks/us/commercial-services/nyse-clh/clean-harbors/news/how-upgraded-earnings-estimates-and-zacks-rank-shape-clean-h",
-    "category": "Public Co.",
-    "categories": [
-      "Public Co."
-    ],
-    "summary": "Analysts raised full-year earnings estimates for Clean Harbors and assigned a Zacks Rank #2, reflecting improved expectations. The company's environmental and industrial waste services are viewed as resilient with rising free cash flow margins.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-22"
-  },
-  {
-    "date": "2026-06-20",
-    "headline": "Vacuum Truck Lifecycle Cost Analysis: Ownership vs. Replacement",
-    "source": "PC Tech Magazine",
-    "source_url": "https://pctechmag.com/2026/05/vacuum-truck-lifecycle-cost-analysis-ownership-vs-replacement/",
-    "category": "Labor/Ops",
-    "categories": [
-      "Labor/Ops"
-    ],
-    "summary": "Analyzes operational and financial considerations for fleet managers deciding whether to maintain or replace aging vacuum trucks used in waste services, covering maintenance costs, downtime, fuel efficiency, and planned replacement strategies.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-24"
   },
   {
     "date": null,
