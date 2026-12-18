@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-18",
+    "headline": "Air India operates India's first international flight using domestically produced sustainable aviation fuel",
+    "source": "Open The Magazine",
+    "source_url": "https://openthemagazine.com/business/can-the-oil-that-fries-your-samosa-power-an-air-india-flight-to-london",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Air India flight AI2015 operated from New Delhi to London on December 18, 2026, using sustainable aviation fuel produced at Indian Oil Corporation's Panipat refinery. The SAF production demonstrates India's domestic capability to convert waste feedstocks into renewable aviation fuels.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Petrobras announces plan to process used cooking oil into renewable fuels across Brazil's refineries",
+    "source": "El Fondo",
+    "source_url": "https://www.el-fondo.com/en/news/petrobras-to-turn-used-cooking-oil-into-aviation-fuel-and-diesel",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Petrobras CEO announced an expansion initiative to process used cooking oil collected by cooperatives into co-processed diesel, biodiesel, and sustainable aviation fuel across nine refineries. Starting in 2027, the program will establish collection and supply chains in S\u00e3o Paulo and Bahia, funding 27.2 million reais for five UCO collection projects.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "COMMODITIES 2027: Asia UCO, tallow prices seen stabilizing on biofuel demand",
+    "source": "S&P Global Energy",
+    "source_url": "https://spglobal.com/energy/en/news-research/latest-news/agriculture/121726-commodities-2027-asia-uco-tallow-prices-seen-stabilizing-on-biofuel-demand",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops",
+      "Renewable Fuels"
+    ],
+    "summary": "Biofuel demand from renewable diesel and sustainable aviation fuel producers is expected to underpin waste-based feedstock markets. Proposed US tariff increases on Chinese and Malaysian UCO could redirect Asian exports while European antidumping investigations into Chinese SAF may affect capacity utilization and UCO availability.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Global used cooking oil market faces shifting trade flows in 2027",
+    "source": "UkrAgroConsult",
+    "source_url": "https://ukragroconsult.com/en/news/global-used-cooking-oil-market-faces-shifting-trade-flows-in-2027",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops",
+      "Renewable Fuels"
+    ],
+    "summary": "UCO and animal fat prices in Asia may stabilize in 2027 supported by renewable diesel and SAF demand, but trade restrictions, logistics costs and feedstock competition could limit gains. Proposed US tariff increases on Chinese UCO from 12.5% to 20% and Malaysian UCO from 10% to 18% could shift Asian exports to Europe and Asia.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Used Cooking Oil Given New Lease of Life on Leicestershire Construction Site",
+    "source": "East Midlands Business Link",
+    "source_url": "https://eastmidlandsbusinesslink.co.uk/mag/property/used-cooking-oil-given-new-lease-of-life-on-leicestershire-construction-site",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "Renewable Fuels"
+    ],
+    "summary": "A UK construction project is using B100 biodiesel produced from waste materials including used cooking oil to power machinery and generate on-site electricity, representing the largest project of its kind in the UK.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
+  },
+  {
     "date": "2026-12-17",
     "headline": "Denali Borough Assembly raises landfill tipping fee to $165 a ton on 4-2 vote",
     "source": "AlaskaNews",
@@ -112,6 +210,26 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Seattle and King County Penalized for Sewer Overflow Violations",
+    "source": "Washington State Department of Ecology",
+    "source_url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/dec-16-seattle-and-king-county-penalized-for-sewer-overflow-violations",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "Regulatory"
+    ],
+    "summary": "The Washington Department of Ecology and EPA jointly issued penalties to Seattle and King County for violating combined sewer overflow consent decrees and state water quality permits. The penalties enforce requirements to minimize untreated sewage reaching waterways by reducing overflows to no more than once per year.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
   },
   {
     "date": "2026-12-15",
@@ -417,6 +535,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Congress secures floor vote on Renewable Fuel Standard reform legislation",
+    "source": "DTN",
+    "source_url": "https://www.dtnpf.com/agriculture/web/ag/blogs/ethanol-blog/blog-post/2026/12/11/floor-vote-renewable-fuel-standard",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Representatives Scott Perry and Chip Roy secured a House floor vote on RFS reform legislation. Proposed bills include measures to phase out the RFS from 2028-2032, terminate by 2034, and expand Reid vapor pressure waivers for ethanol blends.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
   },
   {
     "date": "2026-12-10",
@@ -1094,6 +1231,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Biodiesel Magazine highlights missing collection infrastructure as constraint on renewable fuel growth",
+    "source": "Biodiesel Magazine",
+    "source_url": "https://biodieselmagazine.com/articles/the-missing-link-in-renewable-fuel-growth",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "As renewable fuel production expands, securing sufficient feedstock remains central, with collection infrastructure for used cooking oil from commercial kitchens identified as critical to converting UCO into renewable diesel and SAF at scale. Moeve demonstrated SAF production from UCO at its San Roque Energy Park.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-18"
   },
   {
     "date": "2026-12-03",
