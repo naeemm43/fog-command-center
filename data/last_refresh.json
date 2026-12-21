@@ -1,160 +1,42 @@
 {
-  "timestamp": "2026-12-18T17:35:38Z",
-  "added_news_count": 8,
+  "timestamp": "2026-12-21T20:59:32Z",
+  "added_news_count": 3,
   "added_deals_count": 0,
-  "archived_count": 0,
-  "new_today_news": [
-    {
-      "date": "2026-12-18",
-      "headline": "Air India operates India's first international flight using domestically produced sustainable aviation fuel",
-      "source": "Open The Magazine",
-      "source_url": "https://openthemagazine.com/business/can-the-oil-that-fries-your-samosa-power-an-air-india-flight-to-london",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Air India flight AI2015 operated from New Delhi to London on December 18, 2026, using sustainable aviation fuel produced at Indian Oil Corporation's Panipat refinery. The SAF production demonstrates India's domestic capability to convert waste feedstocks into renewable aviation fuels.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Petrobras announces plan to process used cooking oil into renewable fuels across Brazil's refineries",
-      "source": "El Fondo",
-      "source_url": "https://www.el-fondo.com/en/news/petrobras-to-turn-used-cooking-oil-into-aviation-fuel-and-diesel",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Petrobras CEO announced an expansion initiative to process used cooking oil collected by cooperatives into co-processed diesel, biodiesel, and sustainable aviation fuel across nine refineries. Starting in 2027, the program will establish collection and supply chains in S\u00e3o Paulo and Bahia, funding 27.2 million reais for five UCO collection projects.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "COMMODITIES 2027: Asia UCO, tallow prices seen stabilizing on biofuel demand",
-      "source": "S&P Global Energy",
-      "source_url": "https://spglobal.com/energy/en/news-research/latest-news/agriculture/121726-commodities-2027-asia-uco-tallow-prices-seen-stabilizing-on-biofuel-demand",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops",
-        "Renewable Fuels"
-      ],
-      "summary": "Biofuel demand from renewable diesel and sustainable aviation fuel producers is expected to underpin waste-based feedstock markets. Proposed US tariff increases on Chinese and Malaysian UCO could redirect Asian exports while European antidumping investigations into Chinese SAF may affect capacity utilization and UCO availability.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Global used cooking oil market faces shifting trade flows in 2027",
-      "source": "UkrAgroConsult",
-      "source_url": "https://ukragroconsult.com/en/news/global-used-cooking-oil-market-faces-shifting-trade-flows-in-2027",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops",
-        "Renewable Fuels"
-      ],
-      "summary": "UCO and animal fat prices in Asia may stabilize in 2027 supported by renewable diesel and SAF demand, but trade restrictions, logistics costs and feedstock competition could limit gains. Proposed US tariff increases on Chinese UCO from 12.5% to 20% and Malaysian UCO from 10% to 18% could shift Asian exports to Europe and Asia.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Used Cooking Oil Given New Lease of Life on Leicestershire Construction Site",
-      "source": "East Midlands Business Link",
-      "source_url": "https://eastmidlandsbusinesslink.co.uk/mag/property/used-cooking-oil-given-new-lease-of-life-on-leicestershire-construction-site",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Renewable Fuels"
-      ],
-      "summary": "A UK construction project is using B100 biodiesel produced from waste materials including used cooking oil to power machinery and generate on-site electricity, representing the largest project of its kind in the UK.",
-      "relevance_score": 3,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    }
-  ],
-  "recent_news": [
-    {
-      "date": "2026-12-16",
-      "headline": "Seattle and King County Penalized for Sewer Overflow Violations",
-      "source": "Washington State Department of Ecology",
-      "source_url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/dec-16-seattle-and-king-county-penalized-for-sewer-overflow-violations",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Regulatory"
-      ],
-      "summary": "The Washington Department of Ecology and EPA jointly issued penalties to Seattle and King County for violating combined sewer overflow consent decrees and state water quality permits. The penalties enforce requirements to minimize untreated sewage reaching waterways by reducing overflows to no more than once per year.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Congress secures floor vote on Renewable Fuel Standard reform legislation",
-      "source": "DTN",
-      "source_url": "https://www.dtnpf.com/agriculture/web/ag/blogs/ethanol-blog/blog-post/2026/12/11/floor-vote-renewable-fuel-standard",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Representatives Scott Perry and Chip Roy secured a House floor vote on RFS reform legislation. Proposed bills include measures to phase out the RFS from 2028-2032, terminate by 2034, and expand Reid vapor pressure waivers for ethanol blends.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    }
-  ],
+  "archived_count": 10,
+  "new_today_news": [],
+  "recent_news": [],
   "backfill_news": [
     {
-      "date": "2026-12-04",
-      "headline": "Biodiesel Magazine highlights missing collection infrastructure as constraint on renewable fuel growth",
-      "source": "Biodiesel Magazine",
-      "source_url": "https://biodieselmagazine.com/articles/the-missing-link-in-renewable-fuel-growth",
+      "date": "2026-12-08",
+      "headline": "Kalamazoo sewer overflow spills 1,000 gallons from roots and rags blockage",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com/world/us/mi/kalamazoo/2026/12/08/kalamazoo-sewer-overflow-miller-fulford",
+      "category": "Regulatory",
+      "categories": [
+        "Regulatory",
+        "Infrastructure"
+      ],
+      "summary": "A sanitary sewer overflow near Miller Road and Fulford Street in Kalamazoo on December 7, 2026, discharged approximately 1,000 gallons from a manhole. The blockage was caused by roots and rags and was cleared by city crews before 10:15 a.m.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-21"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Darling Ingredients: Turning Waste Streams into Food, Feed and Fuel",
+      "source": "50 Climate Leaders",
+      "source_url": "https://50climateleaders.com/darling-ingredients-the-greenest-company-on-the-planet/",
       "category": "Renewable Fuels",
       "categories": [
-        "Renewable Fuels"
+        "Renewable Fuels",
+        "Public Co."
       ],
-      "summary": "As renewable fuel production expands, securing sufficient feedstock remains central, with collection infrastructure for used cooking oil from commercial kitchens identified as critical to converting UCO into renewable diesel and SAF at scale. Moeve demonstrated SAF production from UCO at its San Roque Energy Park.",
+      "summary": "Profile of Darling Ingredients describes how the Texas-based company collects and processes animal by-products and used cooking oil into ingredients for food, animal feed, fertilizer, and renewable fuel through its Diamond Green Diesel joint venture with Valero.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -162,21 +44,42 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
+      "first_seen_date": "2026-12-21"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "MetroConnects working to make repairs after sanitary sewer overflow",
+      "source": "Metro Connects (Metropolitan Sewer Subdistrict)",
+      "source_url": "https://metroconnects.org/metroconnects-working-to-make-repairs-after-sanitary-sewer-overflow/",
+      "category": "Regulatory",
+      "categories": [
+        "Regulatory",
+        "Infrastructure"
+      ],
+      "summary": "Metropolitan Sewer Subdistrict (MetroConnects) responded to a sanitary sewer overflow near the 1500 block of South Batesville Road on December 7, 2026. Crews actively made repairs and cleaned the affected area; the overflow did not impact nearby waterways or drinking water supplies.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-21"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-18",
-      "headline": "Air India operates India's first international flight using domestically produced sustainable aviation fuel",
-      "source": "Open The Magazine",
-      "source_url": "https://openthemagazine.com/business/can-the-oil-that-fries-your-samosa-power-an-air-india-flight-to-london",
-      "category": "Renewable Fuels",
+      "date": "2026-12-08",
+      "headline": "Kalamazoo sewer overflow spills 1,000 gallons from roots and rags blockage",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com/world/us/mi/kalamazoo/2026/12/08/kalamazoo-sewer-overflow-miller-fulford",
+      "category": "Regulatory",
       "categories": [
-        "Renewable Fuels"
+        "Regulatory",
+        "Infrastructure"
       ],
-      "summary": "Air India flight AI2015 operated from New Delhi to London on December 18, 2026, using sustainable aviation fuel produced at Indian Oil Corporation's Panipat refinery. The SAF production demonstrates India's domestic capability to convert waste feedstocks into renewable aviation fuels.",
+      "summary": "A sanitary sewer overflow near Miller Road and Fulford Street in Kalamazoo on December 7, 2026, discharged approximately 1,000 gallons from a manhole. The blockage was caused by roots and rags and was cleared by city crews before 10:15 a.m.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -184,18 +87,19 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
+      "first_seen_date": "2026-12-21"
     },
     {
-      "date": "2026-12-18",
-      "headline": "Petrobras announces plan to process used cooking oil into renewable fuels across Brazil's refineries",
-      "source": "El Fondo",
-      "source_url": "https://www.el-fondo.com/en/news/petrobras-to-turn-used-cooking-oil-into-aviation-fuel-and-diesel",
+      "date": "2026-12-08",
+      "headline": "Darling Ingredients: Turning Waste Streams into Food, Feed and Fuel",
+      "source": "50 Climate Leaders",
+      "source_url": "https://50climateleaders.com/darling-ingredients-the-greenest-company-on-the-planet/",
       "category": "Renewable Fuels",
       "categories": [
-        "Renewable Fuels"
+        "Renewable Fuels",
+        "Public Co."
       ],
-      "summary": "Petrobras CEO announced an expansion initiative to process used cooking oil collected by cooperatives into co-processed diesel, biodiesel, and sustainable aviation fuel across nine refineries. Starting in 2027, the program will establish collection and supply chains in S\u00e3o Paulo and Bahia, funding 27.2 million reais for five UCO collection projects.",
+      "summary": "Profile of Darling Ingredients describes how the Texas-based company collects and processes animal by-products and used cooking oil into ingredients for food, animal feed, fertilizer, and renewable fuel through its Diamond Green Diesel joint venture with Valero.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -203,19 +107,19 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
+      "first_seen_date": "2026-12-21"
     },
     {
-      "date": "2026-12-18",
-      "headline": "COMMODITIES 2027: Asia UCO, tallow prices seen stabilizing on biofuel demand",
-      "source": "S&P Global Energy",
-      "source_url": "https://spglobal.com/energy/en/news-research/latest-news/agriculture/121726-commodities-2027-asia-uco-tallow-prices-seen-stabilizing-on-biofuel-demand",
-      "category": "Labor/Ops",
+      "date": "2026-12-07",
+      "headline": "MetroConnects working to make repairs after sanitary sewer overflow",
+      "source": "Metro Connects (Metropolitan Sewer Subdistrict)",
+      "source_url": "https://metroconnects.org/metroconnects-working-to-make-repairs-after-sanitary-sewer-overflow/",
+      "category": "Regulatory",
       "categories": [
-        "Labor/Ops",
-        "Renewable Fuels"
+        "Regulatory",
+        "Infrastructure"
       ],
-      "summary": "Biofuel demand from renewable diesel and sustainable aviation fuel producers is expected to underpin waste-based feedstock markets. Proposed US tariff increases on Chinese and Malaysian UCO could redirect Asian exports while European antidumping investigations into Chinese SAF may affect capacity utilization and UCO availability.",
+      "summary": "Metropolitan Sewer Subdistrict (MetroConnects) responded to a sanitary sewer overflow near the 1500 block of South Batesville Road on December 7, 2026. Crews actively made repairs and cleaned the affected area; the overflow did not impact nearby waterways or drinking water supplies.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -223,105 +127,7 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Global used cooking oil market faces shifting trade flows in 2027",
-      "source": "UkrAgroConsult",
-      "source_url": "https://ukragroconsult.com/en/news/global-used-cooking-oil-market-faces-shifting-trade-flows-in-2027",
-      "category": "Labor/Ops",
-      "categories": [
-        "Labor/Ops",
-        "Renewable Fuels"
-      ],
-      "summary": "UCO and animal fat prices in Asia may stabilize in 2027 supported by renewable diesel and SAF demand, but trade restrictions, logistics costs and feedstock competition could limit gains. Proposed US tariff increases on Chinese UCO from 12.5% to 20% and Malaysian UCO from 10% to 18% could shift Asian exports to Europe and Asia.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Used Cooking Oil Given New Lease of Life on Leicestershire Construction Site",
-      "source": "East Midlands Business Link",
-      "source_url": "https://eastmidlandsbusinesslink.co.uk/mag/property/used-cooking-oil-given-new-lease-of-life-on-leicestershire-construction-site",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Renewable Fuels"
-      ],
-      "summary": "A UK construction project is using B100 biodiesel produced from waste materials including used cooking oil to power machinery and generate on-site electricity, representing the largest project of its kind in the UK.",
-      "relevance_score": 3,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Seattle and King County Penalized for Sewer Overflow Violations",
-      "source": "Washington State Department of Ecology",
-      "source_url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/dec-16-seattle-and-king-county-penalized-for-sewer-overflow-violations",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Regulatory"
-      ],
-      "summary": "The Washington Department of Ecology and EPA jointly issued penalties to Seattle and King County for violating combined sewer overflow consent decrees and state water quality permits. The penalties enforce requirements to minimize untreated sewage reaching waterways by reducing overflows to no more than once per year.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Congress secures floor vote on Renewable Fuel Standard reform legislation",
-      "source": "DTN",
-      "source_url": "https://www.dtnpf.com/agriculture/web/ag/blogs/ethanol-blog/blog-post/2026/12/11/floor-vote-renewable-fuel-standard",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "Representatives Scott Perry and Chip Roy secured a House floor vote on RFS reform legislation. Proposed bills include measures to phase out the RFS from 2028-2032, terminate by 2034, and expand Reid vapor pressure waivers for ethanol blends.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Biodiesel Magazine highlights missing collection infrastructure as constraint on renewable fuel growth",
-      "source": "Biodiesel Magazine",
-      "source_url": "https://biodieselmagazine.com/articles/the-missing-link-in-renewable-fuel-growth",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels"
-      ],
-      "summary": "As renewable fuel production expands, securing sufficient feedstock remains central, with collection infrastructure for used cooking oil from commercial kitchens identified as critical to converting UCO into renewable diesel and SAF at scale. Moeve demonstrated SAF production from UCO at its San Roque Energy Park.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-18"
+      "first_seen_date": "2026-12-21"
     }
   ]
 }
