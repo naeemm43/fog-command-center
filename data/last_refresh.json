@@ -1,42 +1,19 @@
 {
-  "timestamp": "2026-12-21T20:59:32Z",
-  "added_news_count": 3,
+  "timestamp": "2026-12-22T19:01:37Z",
+  "added_news_count": 4,
   "added_deals_count": 0,
-  "archived_count": 10,
-  "new_today_news": [],
-  "recent_news": [],
-  "backfill_news": [
+  "archived_count": 3,
+  "new_today_news": [
     {
-      "date": "2026-12-08",
-      "headline": "Kalamazoo sewer overflow spills 1,000 gallons from roots and rags blockage",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com/world/us/mi/kalamazoo/2026/12/08/kalamazoo-sewer-overflow-miller-fulford",
-      "category": "Regulatory",
+      "date": "2026-12-21",
+      "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
+      "source": "Zacks.com",
+      "source_url": "https://www.zacks.com/stock/news/3048414/clean-harbors-stock-rises-216-ytd-should-you-buy-hold-or-sell",
+      "category": "Public Co.",
       "categories": [
-        "Regulatory",
-        "Infrastructure"
-      ],
-      "summary": "A sanitary sewer overflow near Miller Road and Fulford Street in Kalamazoo on December 7, 2026, discharged approximately 1,000 gallons from a manhole. The blockage was caused by roots and rags and was cleared by city crews before 10:15 a.m.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Darling Ingredients: Turning Waste Streams into Food, Feed and Fuel",
-      "source": "50 Climate Leaders",
-      "source_url": "https://50climateleaders.com/darling-ingredients-the-greenest-company-on-the-planet/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels",
         "Public Co."
       ],
-      "summary": "Profile of Darling Ingredients describes how the Texas-based company collects and processes animal by-products and used cooking oil into ingredients for food, animal feed, fertilizer, and renewable fuel through its Diamond Green Diesel joint venture with Valero.",
+      "summary": "Clean Harbors' third-quarter 2026 gross profit increased to $661.4 million from $500.8 million a year earlier, with gross margin expanding to 35.4% from 32.3%. The Zacks Consensus Estimate for 2026 earnings is pegged at $10.44 per share, indicating year-over-year growth of 43.4%.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -44,62 +21,82 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
-    },
+      "first_seen_date": "2026-12-22"
+    }
+  ],
+  "recent_news": [
     {
-      "date": "2026-12-07",
-      "headline": "MetroConnects working to make repairs after sanitary sewer overflow",
-      "source": "Metro Connects (Metropolitan Sewer Subdistrict)",
-      "source_url": "https://metroconnects.org/metroconnects-working-to-make-repairs-after-sanitary-sewer-overflow/",
-      "category": "Regulatory",
+      "date": "2026-12-18",
+      "headline": "45% of restaurant operators grew traffic in 2026",
+      "source": "Restaurant Dive",
+      "source_url": "https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/",
+      "category": "Restaurant",
       "categories": [
-        "Regulatory",
-        "Infrastructure"
+        "Restaurant"
       ],
-      "summary": "Metropolitan Sewer Subdistrict (MetroConnects) responded to a sanitary sewer overflow near the 1500 block of South Batesville Road on December 7, 2026. Crews actively made repairs and cleaned the affected area; the overflow did not impact nearby waterways or drinking water supplies.",
-      "relevance_score": 4,
+      "summary": "Restaurant365 survey shows 45% of operators experienced traffic growth in 2026, up from 28% at year start. Dine-in visits improved significantly as economic conditions and inflation pressures eased.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
+      "first_seen_date": "2026-12-22"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Sysco closes Restaurant Depot acquisition",
+      "source": "QSR Pro",
+      "source_url": "https://qsr.pro/archive/2026/12",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "M&A"
+      ],
+      "summary": "Sysco completed its Restaurant Depot acquisition, putting its delivered business and a 172-store warehouse chain under one corporate parent. This consolidation affects food service supply chains and potentially grease trap service routing logistics for restaurant operators.",
+      "relevance_score": 2,
+      "is_deal": true,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-22"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Organic Biogas Market to Reach USD 22.0 Billion by 2033 as Europe Reports \u20ac36 Billion in Planned Biomethane Investments",
+      "source": "OpenPR (DataM Intelligence)",
+      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
+      "category": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "summary": "December 2026 report on global organic biogas market growth. Mobius Renewables completed an RNG project at JBS beef-processing facility in Hyrum, Utah, converting industrial wastewater biogas with FOG inhibitory compounds into pipeline-quality renewable natural gas. EnviTec Biogas completed December 2026 biomethane commissioning milestones in France and Belgium.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-22"
     }
   ],
+  "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-08",
-      "headline": "Kalamazoo sewer overflow spills 1,000 gallons from roots and rags blockage",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com/world/us/mi/kalamazoo/2026/12/08/kalamazoo-sewer-overflow-miller-fulford",
-      "category": "Regulatory",
+      "date": "2026-12-21",
+      "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
+      "source": "Zacks.com",
+      "source_url": "https://www.zacks.com/stock/news/3048414/clean-harbors-stock-rises-216-ytd-should-you-buy-hold-or-sell",
+      "category": "Public Co.",
       "categories": [
-        "Regulatory",
-        "Infrastructure"
-      ],
-      "summary": "A sanitary sewer overflow near Miller Road and Fulford Street in Kalamazoo on December 7, 2026, discharged approximately 1,000 gallons from a manhole. The blockage was caused by roots and rags and was cleared by city crews before 10:15 a.m.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Darling Ingredients: Turning Waste Streams into Food, Feed and Fuel",
-      "source": "50 Climate Leaders",
-      "source_url": "https://50climateleaders.com/darling-ingredients-the-greenest-company-on-the-planet/",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels",
         "Public Co."
       ],
-      "summary": "Profile of Darling Ingredients describes how the Texas-based company collects and processes animal by-products and used cooking oil into ingredients for food, animal feed, fertilizer, and renewable fuel through its Diamond Green Diesel joint venture with Valero.",
+      "summary": "Clean Harbors' third-quarter 2026 gross profit increased to $661.4 million from $500.8 million a year earlier, with gross margin expanding to 35.4% from 32.3%. The Zacks Consensus Estimate for 2026 earnings is pegged at $10.44 per share, indicating year-over-year growth of 43.4%.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -107,27 +104,65 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
+      "first_seen_date": "2026-12-22"
     },
     {
-      "date": "2026-12-07",
-      "headline": "MetroConnects working to make repairs after sanitary sewer overflow",
-      "source": "Metro Connects (Metropolitan Sewer Subdistrict)",
-      "source_url": "https://metroconnects.org/metroconnects-working-to-make-repairs-after-sanitary-sewer-overflow/",
-      "category": "Regulatory",
+      "date": "2026-12-18",
+      "headline": "45% of restaurant operators grew traffic in 2026",
+      "source": "Restaurant Dive",
+      "source_url": "https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/",
+      "category": "Restaurant",
       "categories": [
-        "Regulatory",
-        "Infrastructure"
+        "Restaurant"
       ],
-      "summary": "Metropolitan Sewer Subdistrict (MetroConnects) responded to a sanitary sewer overflow near the 1500 block of South Batesville Road on December 7, 2026. Crews actively made repairs and cleaned the affected area; the overflow did not impact nearby waterways or drinking water supplies.",
-      "relevance_score": 4,
+      "summary": "Restaurant365 survey shows 45% of operators experienced traffic growth in 2026, up from 28% at year start. Dine-in visits improved significantly as economic conditions and inflation pressures eased.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-21"
+      "first_seen_date": "2026-12-22"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Sysco closes Restaurant Depot acquisition",
+      "source": "QSR Pro",
+      "source_url": "https://qsr.pro/archive/2026/12",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "M&A"
+      ],
+      "summary": "Sysco completed its Restaurant Depot acquisition, putting its delivered business and a 172-store warehouse chain under one corporate parent. This consolidation affects food service supply chains and potentially grease trap service routing logistics for restaurant operators.",
+      "relevance_score": 2,
+      "is_deal": true,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-22"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Organic Biogas Market to Reach USD 22.0 Billion by 2033 as Europe Reports \u20ac36 Billion in Planned Biomethane Investments",
+      "source": "OpenPR (DataM Intelligence)",
+      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
+      "category": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "summary": "December 2026 report on global organic biogas market growth. Mobius Renewables completed an RNG project at JBS beef-processing facility in Hyrum, Utah, converting industrial wastewater biogas with FOG inhibitory compounds into pipeline-quality renewable natural gas. EnviTec Biogas completed December 2026 biomethane commissioning milestones in France and Belgium.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-22"
     }
   ]
 }
