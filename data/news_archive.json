@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-06-26",
+    "headline": "King County Mouth of Duwamish Wet Weather Facilities Program - Combined Sewer Overflow Infrastructure",
+    "source": "King County Department of Natural Resources and Parks",
+    "source_url": "https://cdn.kingcounty.gov/-/media/king-county/depts/dnrp/waste-services/wastewater-treatment/program/mdcso/docs/sepa/mdcso_dns.pdf",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "Regulatory"
+    ],
+    "summary": "King County is advancing CSO control infrastructure to comply with EPA consent decree obligations through December 31, 2034. The project includes SODO Wet Weather Treatment Station and Chelan Wet Weather Storage projects targeting five combined sewer overflow outfalls in Duwamish River and Elliott Bay.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-07-01"
+  },
+  {
+    "date": "2026-06-26",
+    "headline": "Wind River Environmental Acquires HydroTech Environmental, LLC",
+    "source": "Wind River Environmental",
+    "source_url": "https://www.wrenvironmental.com/blog/2026/june/wind-river-environmental-acquires-hydrotech-envi/",
+    "category": "M&A",
+    "categories": [
+      "M&A"
+    ],
+    "summary": "Wind River Environmental, the leading provider of non-hazardous liquid waste services in the Eastern United States, has acquired HydroTech Environmental, LLC, which specializes in sludge and non-sludge hauling across Pennsylvania. This strategic acquisition strengthens Wind River's local operations and service capabilities in the Mid Atlantic.",
+    "relevance_score": 5,
+    "is_deal": true,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": 40.876,
+    "longitude": -77.822,
+    "zoom_hint": "wide",
+    "first_seen_date": "2026-07-09"
+  },
+  {
     "date": "2026-06-25",
     "headline": "GFL Environmental Completes US$750 Million Senior Notes Offering Due 2031",
     "source": "TipRanks",

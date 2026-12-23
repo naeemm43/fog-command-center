@@ -1,79 +1,21 @@
 {
-  "timestamp": "2026-12-22T19:01:37Z",
+  "timestamp": "2026-12-23T18:54:20Z",
   "added_news_count": 4,
   "added_deals_count": 0,
-  "archived_count": 3,
-  "new_today_news": [
-    {
-      "date": "2026-12-21",
-      "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
-      "source": "Zacks.com",
-      "source_url": "https://www.zacks.com/stock/news/3048414/clean-harbors-stock-rises-216-ytd-should-you-buy-hold-or-sell",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Clean Harbors' third-quarter 2026 gross profit increased to $661.4 million from $500.8 million a year earlier, with gross margin expanding to 35.4% from 32.3%. The Zacks Consensus Estimate for 2026 earnings is pegged at $10.44 per share, indicating year-over-year growth of 43.4%.",
-      "relevance_score": 5,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
-    }
-  ],
+  "archived_count": 2,
+  "new_today_news": [],
   "recent_news": [
     {
-      "date": "2026-12-18",
-      "headline": "45% of restaurant operators grew traffic in 2026",
-      "source": "Restaurant Dive",
-      "source_url": "https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/",
-      "category": "Restaurant",
+      "date": "2026-12-19",
+      "headline": "Ecology and EPA issue penalties to Seattle and King County for sewer overflow violations",
+      "source": "Lynnwood Times",
+      "source_url": "https://lynnwoodtimes.com/2026/12/19/sewer-overflow/",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant"
+        "Infrastructure",
+        "Regulatory"
       ],
-      "summary": "Restaurant365 survey shows 45% of operators experienced traffic growth in 2026, up from 28% at year start. Dine-in visits improved significantly as economic conditions and inflation pressures eased.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Sysco closes Restaurant Depot acquisition",
-      "source": "QSR Pro",
-      "source_url": "https://qsr.pro/archive/2026/12",
-      "category": "Restaurant",
-      "categories": [
-        "Restaurant",
-        "M&A"
-      ],
-      "summary": "Sysco completed its Restaurant Depot acquisition, putting its delivered business and a 172-store warehouse chain under one corporate parent. This consolidation affects food service supply chains and potentially grease trap service routing logistics for restaurant operators.",
-      "relevance_score": 2,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Organic Biogas Market to Reach USD 22.0 Billion by 2033 as Europe Reports \u20ac36 Billion in Planned Biomethane Investments",
-      "source": "OpenPR (DataM Intelligence)",
-      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
-      "category": "Technology",
-      "categories": [
-        "Technology"
-      ],
-      "summary": "December 2026 report on global organic biogas market growth. Mobius Renewables completed an RNG project at JBS beef-processing facility in Hyrum, Utah, converting industrial wastewater biogas with FOG inhibitory compounds into pipeline-quality renewable natural gas. EnviTec Biogas completed December 2026 biomethane commissioning milestones in France and Belgium.",
+      "summary": "The Washington Department of Ecology and the EPA jointly issued penalties to Seattle and King County for violating combined sewer overflow consent decree conditions. The penalties are required under separate legal agreements negotiated in 2013 and amended in 2025 to ensure compliance with state water quality regulations.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -81,22 +23,82 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
+      "first_seen_date": "2026-12-23"
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "Petrobras Puts $9 Million Into Waste Picker Projects",
+      "source": "ESG News",
+      "source_url": "https://esgnews.com/petrobras-waste-pickers-cooking-oil-projects/",
+      "category": "ESG",
+      "categories": [
+        "ESG",
+        "Renewable Fuels"
+      ],
+      "summary": "Petrobras announced $9 million in funding for nine waste picker projects, with $4.8 million directed to five projects collecting used cooking oil and residual fats near its REPLAN, RPBC and REVAP refineries in Brazil. The investment supports waste picker cooperatives in S\u00e3o Paulo, Rio de Janeiro, and Bahia.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-23"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Palm Coast approves $160M wastewater treatment plant expansion",
+      "source": "Water & Wastewater Digest",
+      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55425898/palm-coast-approves-160m-wastewater-treatment-plant-expansion",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Palm Coast, Florida approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, increasing permitted treatment capacity from 6.83 MGD to 10.83 MGD. Construction is scheduled for completion in January 2030, with total costs approximately $186 million after grant reimbursements.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-23"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Where Does It Go? The Hidden Journey of Used Cooking Oil and Why the Sink Is Never the Answer",
+      "source": "Smart Green Post",
+      "source_url": "https://www.smartgreenpost.com/2026/12/16/where-does-it-go-the-hidden-journey-of-used-cooking-oil-and-why-the-sink-is-never-the-answer/",
+      "category": "ESG",
+      "categories": [
+        "ESG",
+        "Renewable Fuels"
+      ],
+      "summary": "An educational guide explaining the proper collection, filtering, and recycling of used cooking oil as a special domestic waste stream, with details on how recovered oil enters a circular economy through transesterification to produce biodiesel.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-23"
     }
   ],
   "backfill_news": [],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-21",
-      "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
-      "source": "Zacks.com",
-      "source_url": "https://www.zacks.com/stock/news/3048414/clean-harbors-stock-rises-216-ytd-should-you-buy-hold-or-sell",
-      "category": "Public Co.",
+      "date": "2026-12-19",
+      "headline": "Ecology and EPA issue penalties to Seattle and King County for sewer overflow violations",
+      "source": "Lynnwood Times",
+      "source_url": "https://lynnwoodtimes.com/2026/12/19/sewer-overflow/",
+      "category": "Infrastructure",
       "categories": [
-        "Public Co."
+        "Infrastructure",
+        "Regulatory"
       ],
-      "summary": "Clean Harbors' third-quarter 2026 gross profit increased to $661.4 million from $500.8 million a year earlier, with gross margin expanding to 35.4% from 32.3%. The Zacks Consensus Estimate for 2026 earnings is pegged at $10.44 per share, indicating year-over-year growth of 43.4%.",
+      "summary": "The Washington Department of Ecology and the EPA jointly issued penalties to Seattle and King County for violating combined sewer overflow consent decree conditions. The penalties are required under separate legal agreements negotiated in 2013 and amended in 2025 to ensure compliance with state water quality regulations.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -104,65 +106,66 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
+      "first_seen_date": "2026-12-23"
     },
     {
       "date": "2026-12-18",
-      "headline": "45% of restaurant operators grew traffic in 2026",
-      "source": "Restaurant Dive",
-      "source_url": "https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/",
-      "category": "Restaurant",
+      "headline": "Petrobras Puts $9 Million Into Waste Picker Projects",
+      "source": "ESG News",
+      "source_url": "https://esgnews.com/petrobras-waste-pickers-cooking-oil-projects/",
+      "category": "ESG",
       "categories": [
-        "Restaurant"
+        "ESG",
+        "Renewable Fuels"
       ],
-      "summary": "Restaurant365 survey shows 45% of operators experienced traffic growth in 2026, up from 28% at year start. Dine-in visits improved significantly as economic conditions and inflation pressures eased.",
-      "relevance_score": 2,
+      "summary": "Petrobras announced $9 million in funding for nine waste picker projects, with $4.8 million directed to five projects collecting used cooking oil and residual fats near its REPLAN, RPBC and REVAP refineries in Brazil. The investment supports waste picker cooperatives in S\u00e3o Paulo, Rio de Janeiro, and Bahia.",
+      "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
+      "first_seen_date": "2026-12-23"
     },
     {
-      "date": "2026-12-16",
-      "headline": "Sysco closes Restaurant Depot acquisition",
-      "source": "QSR Pro",
-      "source_url": "https://qsr.pro/archive/2026/12",
-      "category": "Restaurant",
+      "date": "2026-12-17",
+      "headline": "Palm Coast approves $160M wastewater treatment plant expansion",
+      "source": "Water & Wastewater Digest",
+      "source_url": "https://www.wwdmag.com/wastewater-treatment/news/55425898/palm-coast-approves-160m-wastewater-treatment-plant-expansion",
+      "category": "Infrastructure",
       "categories": [
-        "Restaurant",
-        "M&A"
+        "Infrastructure"
       ],
-      "summary": "Sysco completed its Restaurant Depot acquisition, putting its delivered business and a 172-store warehouse chain under one corporate parent. This consolidation affects food service supply chains and potentially grease trap service routing logistics for restaurant operators.",
-      "relevance_score": 2,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Organic Biogas Market to Reach USD 22.0 Billion by 2033 as Europe Reports \u20ac36 Billion in Planned Biomethane Investments",
-      "source": "OpenPR (DataM Intelligence)",
-      "source_url": "https://www.openpr.com/news/4717197/organic-biogas-market-to-reach-usd-22-0-billion-by-2033-as-europe",
-      "category": "Technology",
-      "categories": [
-        "Technology"
-      ],
-      "summary": "December 2026 report on global organic biogas market growth. Mobius Renewables completed an RNG project at JBS beef-processing facility in Hyrum, Utah, converting industrial wastewater biogas with FOG inhibitory compounds into pipeline-quality renewable natural gas. EnviTec Biogas completed December 2026 biomethane commissioning milestones in France and Belgium.",
-      "relevance_score": 5,
+      "summary": "Palm Coast, Florida approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, increasing permitted treatment capacity from 6.83 MGD to 10.83 MGD. Construction is scheduled for completion in January 2030, with total costs approximately $186 million after grant reimbursements.",
+      "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-22"
+      "first_seen_date": "2026-12-23"
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "Where Does It Go? The Hidden Journey of Used Cooking Oil and Why the Sink Is Never the Answer",
+      "source": "Smart Green Post",
+      "source_url": "https://www.smartgreenpost.com/2026/12/16/where-does-it-go-the-hidden-journey-of-used-cooking-oil-and-why-the-sink-is-never-the-answer/",
+      "category": "ESG",
+      "categories": [
+        "ESG",
+        "Renewable Fuels"
+      ],
+      "summary": "An educational guide explaining the proper collection, filtering, and recycling of used cooking oil as a special domestic waste stream, with details on how recovered oil enters a circular economy through transesterification to produce biodiesel.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-23"
     }
   ]
 }
