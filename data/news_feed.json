@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-24",
+    "headline": "Darling Ingredients: Feedstocks \u2013 The Foundation of Renewable Energy",
+    "source": "Darling Ingredients",
+    "source_url": "https://www.darlingii.com/media",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels",
+      "Public Co."
+    ],
+    "summary": "Darling Ingredients published educational content on how the company bio-upcycles waste animal fats and used cooking oil into feedstocks for renewable fuels and energy production.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-24"
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "The Problem with Crop-Based Jet Fuel",
+    "source": "Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Analysis of sustainable aviation fuel feedstocks including used cooking oil, examining that crop-based biofuels can produce more emissions than fossil jet fuel, while UCO-derived SAF offers better environmental profiles. Discusses US policy including SAF from corn and soy.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-24"
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Best Waste Collection Route Optimization Software \u2022 December 2026",
+    "source": "F6S",
+    "source_url": "https://www.f6s.com/software/category/waste-collection-route-optimization",
+    "category": "Technology",
+    "categories": [
+      "Technology"
+    ],
+    "summary": "F6S software catalog listing current waste collection route optimization platforms including ECON (featuring retrofit ultrasonic sensing, fill-level prediction, and route optimization estimated to cut costs by 20\u201350%), Dayjob (SaaS job scheduling and route optimization), Ecologistical (plastic waste collection logistics), Garbage Collector (automated scheduling and route planning), and others.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-24"
+  },
+  {
     "date": "2026-12-21",
     "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
     "source": "Zacks.com",
@@ -174,6 +232,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-23"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Petrobras to Turn Used Cooking Oil into Aviation Fuel and Diesel",
+    "source": "El Fondo",
+    "source_url": "https://www.el-fondo.com/en/news/petrobras-to-turn-used-cooking-oil-into-aviation-fuel-and-diesel",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Petrobras announced plans to process used cooking oil collected by cooperatives into co-processed diesel, biodiesel, and sustainable aviation fuel across nine refineries, with 27.2 million reais allocated to collection and supply chain development in Brazil starting H2 2027.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-24"
   },
   {
     "date": "2026-12-17",
@@ -11584,25 +11661,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-06-30"
-  },
-  {
-    "date": "2026-06-27",
-    "headline": "Commercial Grease Trap Market Expansion Trends & Future Forecast Outlook",
-    "source": "OpenPR",
-    "source_url": "https://www.openpr.com/news/4562515/commercial-grease-trap-market-analysis-by-application-type",
-    "category": "Technology",
-    "categories": [
-      "Technology"
-    ],
-    "summary": "Market analysis highlighting IoT-enabled smart monitoring systems, eco-friendly materials, and compact designs as defining trends in grease trap technology. The commercial grease trap market is poised for expansion driven by technological innovations and a shift towards sustainable wastewater management.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-06-29"
   },
   {
     "date": null,
