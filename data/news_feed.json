@@ -20,6 +20,25 @@
     "first_seen_date": "2026-12-24"
   },
   {
+    "date": "2026-12-24",
+    "headline": "City of Medicine Hat Reminds Residents to Avoid Pouring Fats Down Drains",
+    "source": "Medicine Hat News",
+    "source_url": "https://medicinehatnews.com/news/local-news/2026/12/24/city-reminds-residents-to-avoid-pouring-fats-down-the-drains",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "City public service announcement warning residents about FOG disposal, emphasizing that grease-fighting soaps and garburators do not minimize FOG effects but instead disperse them further, causing blockages and sewer infrastructure damage.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-25"
+  },
+  {
     "date": "2026-12-23",
     "headline": "The Problem with Crop-Based Jet Fuel",
     "source": "Technology Review",
@@ -37,6 +56,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-24"
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Waste Pro Spent $79M on 20 Acquisitions in 2026",
+    "source": "Waste Dive",
+    "source_url": "https://wastedive.com/news/waste-pro-spent-789m-on-ma-in-2026-including-hauling-and-landfill-asset/886722",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co."
+    ],
+    "summary": "Waste Pro expanded across Texas and Louisiana with 20 acquisitions in 2026, adding more than $51.4 million in annualized revenue. Deals included a C&D landfill, two hauling companies in Southeast Texas, and operations in multiple Southeast states plus 39 new municipal contracts.",
+    "relevance_score": 2,
+    "is_deal": true,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": 35.86,
+    "longitude": -86.66,
+    "zoom_hint": "wide",
+    "first_seen_date": "2026-12-25"
   },
   {
     "date": "2026-12-22",
@@ -58,6 +96,25 @@
     "first_seen_date": "2026-12-24"
   },
   {
+    "date": "2026-12-22",
+    "headline": "Removing CDL Barriers Without Compromising Safety",
+    "source": "STN Online",
+    "source_url": "https://stnonline.com/news/removing-cdl-barriers-without-compromising-safety",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops"
+    ],
+    "summary": "School transportation stakeholders are advocating for streamlined CDL requirements to improve driver recruitment and retention. The article discusses how federal entry-level driver training requirements may be unnecessarily restrictive for roles that differ from long-haul trucking.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-25"
+  },
+  {
     "date": "2026-12-21",
     "headline": "Clean Harbors Stock Rises 21.6% YTD: Should You Buy, Hold or Sell?",
     "source": "Zacks.com",
@@ -75,6 +132,45 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-22"
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "eCFR :: 40 CFR Part 403 (Dec. 21, 2026) -- General Pretreatment Regulations for Existing and New Sources of Pollution",
+    "source": "Electronic Code of Federal Regulations",
+    "source_url": "https://www.ecfr.gov/on/2026-12-21/title-40/chapter-I/subchapter-N/part-403",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Updated eCFR text reflecting current federal pretreatment standards under 40 CFR Part 403, the foundational framework for EPA oversight of FOG and industrial discharge pretreatment programs nationwide.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-25"
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "What Is Used Cooking Oil Recycling?",
+    "source": "Grease Giant Blog",
+    "source_url": "https://greasegiant.com/blog/posts/used-cooking-oil-recycling",
+    "category": "Public Co.",
+    "categories": [
+      "Public Co.",
+      "Renewable Fuels"
+    ],
+    "summary": "Industry analysis of used cooking oil recycling processes and compliance requirements across the DMV region, including grease trap cleaning, FOG management, and regulatory standards for restaurants and commercial kitchens.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-25"
   },
   {
     "date": "2026-12-19",
@@ -597,6 +693,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-17"
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Aging wastewater plant to get $160M upgrade, despite Shelley's call to 'pump the brakes'",
+    "source": "Observer Local News",
+    "source_url": "https://www.observerlocalnews.com/news/2026/dec/15/pump-the-brakes-palm-coast-council-divided-over-future-of-aging-wastewater-plant/?_fcb=1797756094",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure"
+    ],
+    "summary": "Palm Coast city council approved a $160 million upgrade to Wastewater Treatment Facility No. 1, which will increase permitted capacity from 6.83 to 10.83 MGD. Some council members questioned whether expanding a nearly 50-year-old facility made economic sense compared to replacement.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-25"
   },
   {
     "date": "2026-12-14",
