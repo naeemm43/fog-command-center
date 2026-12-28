@@ -1,59 +1,20 @@
 {
-  "timestamp": "2026-12-25T18:35:35Z",
-  "added_news_count": 6,
+  "timestamp": "2026-12-28T22:14:23Z",
+  "added_news_count": 5,
   "added_deals_count": 0,
-  "archived_count": 0,
-  "new_today_news": [
-    {
-      "date": "2026-12-24",
-      "headline": "City of Medicine Hat Reminds Residents to Avoid Pouring Fats Down Drains",
-      "source": "Medicine Hat News",
-      "source_url": "https://medicinehatnews.com/news/local-news/2026/12/24/city-reminds-residents-to-avoid-pouring-fats-down-the-drains",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "City public service announcement warning residents about FOG disposal, emphasizing that grease-fighting soaps and garburators do not minimize FOG effects but instead disperse them further, causing blockages and sewer infrastructure damage.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
-    }
-  ],
+  "archived_count": 6,
+  "new_today_news": [],
   "recent_news": [
     {
-      "date": "2026-12-23",
-      "headline": "Waste Pro Spent $79M on 20 Acquisitions in 2026",
-      "source": "Waste Dive",
-      "source_url": "https://wastedive.com/news/waste-pro-spent-789m-on-ma-in-2026-including-hauling-and-landfill-asset/886722",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Waste Pro expanded across Texas and Louisiana with 20 acquisitions in 2026, adding more than $51.4 million in annualized revenue. Deals included a C&D landfill, two hauling companies in Southeast Texas, and operations in multiple Southeast states plus 39 new municipal contracts.",
-      "relevance_score": 2,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": 35.86,
-      "longitude": -86.66,
-      "zoom_hint": "wide",
-      "first_seen_date": "2026-12-25"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Removing CDL Barriers Without Compromising Safety",
-      "source": "STN Online",
-      "source_url": "https://stnonline.com/news/removing-cdl-barriers-without-compromising-safety",
+      "date": "2026-12-21",
+      "headline": "The Process of Grease Trap Cleaning",
+      "source": "Fresco News",
+      "source_url": "https://fresconews.com/the-process-of-grease-trap-cleaning",
       "category": "Labor/Ops",
       "categories": [
         "Labor/Ops"
       ],
-      "summary": "School transportation stakeholders are advocating for streamlined CDL requirements to improve driver recruitment and retention. The article discusses how federal entry-level driver training requirements may be unnecessarily restrictive for roles that differ from long-haul trucking.",
+      "summary": "Educational article on grease trap cleaning procedures and their importance for commercial kitchens and regulatory compliance.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -61,18 +22,60 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     },
     {
       "date": "2026-12-21",
-      "headline": "eCFR :: 40 CFR Part 403 (Dec. 21, 2026) -- General Pretreatment Regulations for Existing and New Sources of Pollution",
-      "source": "Electronic Code of Federal Regulations",
-      "source_url": "https://www.ecfr.gov/on/2026-12-21/title-40/chapter-I/subchapter-N/part-403",
-      "category": "Regulatory",
+      "headline": "Infrastructure Committee 12.21.26 - Bangor CSO Compliance",
+      "source": "City of Bangor",
+      "source_url": "https://app.govly.com/public/signals/283032",
+      "category": "Infrastructure",
       "categories": [
+        "Infrastructure",
         "Regulatory"
       ],
-      "summary": "Updated eCFR text reflecting current federal pretreatment standards under 40 CFR Part 403, the foundational framework for EPA oversight of FOG and industrial discharge pretreatment programs nationwide.",
+      "summary": "Bangor's Water Quality Director described the city's capital-intensive work under an EPA/DEP consent decree to reduce combined sewer overflows, noting that the city has spent over $100 million on abatement, including over $50 million in the past decade.",
+      "relevance_score": 3,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-28"
+    }
+  ],
+  "backfill_news": [
+    {
+      "date": "2026-12-18",
+      "headline": "A US law gives US$325 million to expand the federal San Diego plant treating Tijuana's wastewater",
+      "source": "Smart Water Magazine",
+      "source_url": "https://smartwatermagazine.com/news/smart-water-magazine/a-us-law-gives-us325-million-to-expand-the-federal-san-diego-plant-treating-tijuanas-wastewater",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "A stopgap budget law signed December 12, 2026 provides $325 million to accelerate the South Bay plant expansion from 35 to 50 million gallons per day by end of 2027. The funding follows a previous fast-track expansion completed in 100 days in 2025.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-28"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Feedstocks: The foundation of renewable energy",
+      "source": "Darling Ingredients",
+      "source_url": "https://www.darlingii.com/media/blogs/feedstocks-the-foundation-of-renewable-energy",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels",
+        "Public Co."
+      ],
+      "summary": "Darling Ingredients transforms waste animal fats and used cooking oil (UCO) into ultra-clean, low-carbon feedstocks. Through Diamond Green Diesel, the company produces renewable diesel and sustainable aviation fuel (SAF). These fuels reduce greenhouse gas (GHG) emissions by up to 80%, compared to conventional fossil fuels.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -80,40 +83,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     },
     {
-      "date": "2026-12-21",
-      "headline": "What Is Used Cooking Oil Recycling?",
-      "source": "Grease Giant Blog",
-      "source_url": "https://greasegiant.com/blog/posts/used-cooking-oil-recycling",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co.",
-        "Renewable Fuels"
-      ],
-      "summary": "Industry analysis of used cooking oil recycling processes and compliance requirements across the DMV region, including grease trap cleaning, FOG management, and regulatory standards for restaurants and commercial kitchens.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
-    }
-  ],
-  "backfill_news": [
-    {
       "date": "2026-12-15",
-      "headline": "Aging wastewater plant to get $160M upgrade, despite Shelley's call to 'pump the brakes'",
-      "source": "Observer Local News",
-      "source_url": "https://www.observerlocalnews.com/news/2026/dec/15/pump-the-brakes-palm-coast-council-divided-over-future-of-aging-wastewater-plant/?_fcb=1797756094",
+      "headline": "Palm Coast Advances Major Wastewater Infrastructure Improvement with $160 Million Construction Approval",
+      "source": "Palm Coast Government",
+      "source_url": "https://www.palmcoast.gov/newsroom/home/details/major-wastewater-infrastructure-improvement",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "Palm Coast city council approved a $160 million upgrade to Wastewater Treatment Facility No. 1, which will increase permitted capacity from 6.83 to 10.83 MGD. Some council members questioned whether expanding a nearly 50-year-old facility made economic sense compared to replacement.",
+      "summary": "Palm Coast approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, raising permitted capacity from 6.83 to 10.83 million gallons per day\u2014a 60% increase. The project, scheduled for completion in January 2030, will modernize the approximately 50-year-old facility.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -121,59 +102,21 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-24",
-      "headline": "City of Medicine Hat Reminds Residents to Avoid Pouring Fats Down Drains",
-      "source": "Medicine Hat News",
-      "source_url": "https://medicinehatnews.com/news/local-news/2026/12/24/city-reminds-residents-to-avoid-pouring-fats-down-the-drains",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "City public service announcement warning residents about FOG disposal, emphasizing that grease-fighting soaps and garburators do not minimize FOG effects but instead disperse them further, causing blockages and sewer infrastructure damage.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
-    },
-    {
-      "date": "2026-12-23",
-      "headline": "Waste Pro Spent $79M on 20 Acquisitions in 2026",
-      "source": "Waste Dive",
-      "source_url": "https://wastedive.com/news/waste-pro-spent-789m-on-ma-in-2026-including-hauling-and-landfill-asset/886722",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co."
-      ],
-      "summary": "Waste Pro expanded across Texas and Louisiana with 20 acquisitions in 2026, adding more than $51.4 million in annualized revenue. Deals included a C&D landfill, two hauling companies in Southeast Texas, and operations in multiple Southeast states plus 39 new municipal contracts.",
-      "relevance_score": 2,
-      "is_deal": true,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": 35.86,
-      "longitude": -86.66,
-      "zoom_hint": "wide",
-      "first_seen_date": "2026-12-25"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Removing CDL Barriers Without Compromising Safety",
-      "source": "STN Online",
-      "source_url": "https://stnonline.com/news/removing-cdl-barriers-without-compromising-safety",
+      "date": "2026-12-21",
+      "headline": "The Process of Grease Trap Cleaning",
+      "source": "Fresco News",
+      "source_url": "https://fresconews.com/the-process-of-grease-trap-cleaning",
       "category": "Labor/Ops",
       "categories": [
         "Labor/Ops"
       ],
-      "summary": "School transportation stakeholders are advocating for streamlined CDL requirements to improve driver recruitment and retention. The article discusses how federal entry-level driver training requirements may be unnecessarily restrictive for roles that differ from long-haul trucking.",
+      "summary": "Educational article on grease trap cleaning procedures and their importance for commercial kitchens and regulatory compliance.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -181,18 +124,58 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     },
     {
       "date": "2026-12-21",
-      "headline": "eCFR :: 40 CFR Part 403 (Dec. 21, 2026) -- General Pretreatment Regulations for Existing and New Sources of Pollution",
-      "source": "Electronic Code of Federal Regulations",
-      "source_url": "https://www.ecfr.gov/on/2026-12-21/title-40/chapter-I/subchapter-N/part-403",
-      "category": "Regulatory",
+      "headline": "Infrastructure Committee 12.21.26 - Bangor CSO Compliance",
+      "source": "City of Bangor",
+      "source_url": "https://app.govly.com/public/signals/283032",
+      "category": "Infrastructure",
       "categories": [
+        "Infrastructure",
         "Regulatory"
       ],
-      "summary": "Updated eCFR text reflecting current federal pretreatment standards under 40 CFR Part 403, the foundational framework for EPA oversight of FOG and industrial discharge pretreatment programs nationwide.",
+      "summary": "Bangor's Water Quality Director described the city's capital-intensive work under an EPA/DEP consent decree to reduce combined sewer overflows, noting that the city has spent over $100 million on abatement, including over $50 million in the past decade.",
+      "relevance_score": 3,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-28"
+    },
+    {
+      "date": "2026-12-18",
+      "headline": "A US law gives US$325 million to expand the federal San Diego plant treating Tijuana's wastewater",
+      "source": "Smart Water Magazine",
+      "source_url": "https://smartwatermagazine.com/news/smart-water-magazine/a-us-law-gives-us325-million-to-expand-the-federal-san-diego-plant-treating-tijuanas-wastewater",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "A stopgap budget law signed December 12, 2026 provides $325 million to accelerate the South Bay plant expansion from 35 to 50 million gallons per day by end of 2027. The funding follows a previous fast-track expansion completed in 100 days in 2025.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-28"
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "Feedstocks: The foundation of renewable energy",
+      "source": "Darling Ingredients",
+      "source_url": "https://www.darlingii.com/media/blogs/feedstocks-the-foundation-of-renewable-energy",
+      "category": "Renewable Fuels",
+      "categories": [
+        "Renewable Fuels",
+        "Public Co."
+      ],
+      "summary": "Darling Ingredients transforms waste animal fats and used cooking oil (UCO) into ultra-clean, low-carbon feedstocks. Through Diamond Green Diesel, the company produces renewable diesel and sustainable aviation fuel (SAF). These fuels reduce greenhouse gas (GHG) emissions by up to 80%, compared to conventional fossil fuels.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -200,38 +183,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "What Is Used Cooking Oil Recycling?",
-      "source": "Grease Giant Blog",
-      "source_url": "https://greasegiant.com/blog/posts/used-cooking-oil-recycling",
-      "category": "Public Co.",
-      "categories": [
-        "Public Co.",
-        "Renewable Fuels"
-      ],
-      "summary": "Industry analysis of used cooking oil recycling processes and compliance requirements across the DMV region, including grease trap cleaning, FOG management, and regulatory standards for restaurants and commercial kitchens.",
-      "relevance_score": 4,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     },
     {
       "date": "2026-12-15",
-      "headline": "Aging wastewater plant to get $160M upgrade, despite Shelley's call to 'pump the brakes'",
-      "source": "Observer Local News",
-      "source_url": "https://www.observerlocalnews.com/news/2026/dec/15/pump-the-brakes-palm-coast-council-divided-over-future-of-aging-wastewater-plant/?_fcb=1797756094",
+      "headline": "Palm Coast Advances Major Wastewater Infrastructure Improvement with $160 Million Construction Approval",
+      "source": "Palm Coast Government",
+      "source_url": "https://www.palmcoast.gov/newsroom/home/details/major-wastewater-infrastructure-improvement",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure"
       ],
-      "summary": "Palm Coast city council approved a $160 million upgrade to Wastewater Treatment Facility No. 1, which will increase permitted capacity from 6.83 to 10.83 MGD. Some council members questioned whether expanding a nearly 50-year-old facility made economic sense compared to replacement.",
+      "summary": "Palm Coast approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, raising permitted capacity from 6.83 to 10.83 million gallons per day\u2014a 60% increase. The project, scheduled for completion in January 2030, will modernize the approximately 50-year-old facility.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -239,7 +202,7 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-25"
+      "first_seen_date": "2026-12-28"
     }
   ]
 }
