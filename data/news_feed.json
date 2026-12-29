@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-29",
+    "headline": "Restaurants and Bars That Closed in 2026",
+    "source": "WTTW",
+    "source_url": "https://www.wttw.com/playlist/2026/12/29/restaurants-and-bars-closed-2026",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Chicago's restaurant scene saw significant closures in 2026, including iconic institutions Kristoffer's Cafe (23 years), Wishbone (36 years), and high-profile concepts like Grant Achatz's Next restaurant ending in 2027. Multiple vegan restaurants also shuttered, reflecting broader industry challenges.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Every restaurant chain we lost in 2026",
+    "source": "Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/small-business/articles/every-restaurant-chain-lost-2026-151700776.html",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Roscoe's House of Chicken 'N Waffles ceased operations in December 2026 after declining throughout the year, closing all six Southern California locations. Industry closures reflect post-pandemic consolidation and profitability challenges.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Hazardous Materials: Harmonization With International Standards; Final Rule",
+    "source": "Federal Register / PHMSA",
+    "source_url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26340.html",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops",
+      "Regulatory"
+    ],
+    "summary": "PHMSA published final rule harmonizing U.S. hazardous materials regulations with international standards under 49 CFR Parts 107, 171-180. Delayed compliance date set for December 28, 2027, affecting classification, packaging, and handling requirements for hazardous waste transporters including liquid waste haulers.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "2026 Year in Review: Business openings and closings",
+    "source": "The Gazette",
+    "source_url": "https://gazette.com/2026/12/27/2026-business-openings-and-closings/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Colorado Springs restaurant market overview showing mixed activity with closures including Wendy's locations and Nacho Matrix (closed December 23), offset by Blue Star's reopening in the Ivywild neighborhood on December 1.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
     "date": "2026-12-24",
     "headline": "Darling Ingredients: Feedstocks \u2013 The Foundation of Renewable Energy",
     "source": "Darling Ingredients",
@@ -212,6 +289,44 @@
     "first_seen_date": "2026-12-28"
   },
   {
+    "date": "2026-12-21",
+    "headline": "Septic and Wastewater PE Activity Update",
+    "source": "Greymont Advisors",
+    "source_url": "https://greymontadvisors.com/insights/selling-a-septic-company/",
+    "category": "M&A",
+    "categories": [
+      "M&A"
+    ],
+    "summary": "Greymont's PE Firm Directory documented 20 septic and wastewater deals announced in the last two years (2024\u20132026), with recent activity including Full Guard Capital's acquisition of Smith's Sanitary Septic Service (July 2026) and Fusion Capital's acquisition of Full Circle Environmental Services for AQUALIS platform (October 2026).",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Albuquerque Restaurant Openings & Closings Tracker (2026)",
+    "source": "Today in ABQ",
+    "source_url": "https://todayinabq.com/openings-and-closings/",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "As of December 20, Albuquerque tracked 43 restaurant openings and 24 closings in 2026, with 24 additional locations permitted and in development. Westside led with 8 new openings. In-N-Out Burger broke ground in early December targeting late 2027.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
+  },
+  {
     "date": "2026-12-19",
     "headline": "Ecology and EPA issue penalties to Seattle and King County for sewer overflow violations",
     "source": "Lynnwood Times",
@@ -405,6 +520,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-28"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Seattle faces $45K penalty for 18 sewer overflows in 2025 tied to blockages, broken pipes",
+    "source": "KOMO News",
+    "source_url": "https://komonews.com/news/local/seattle-ordered-to-pay-45k-penalty-for-18-sewer-overflows-in-2025-lake-washington-sewer-spill-broken-sewer-pipes-seattle-public-utilties",
+    "category": "Regulatory",
+    "categories": [
+      "Regulatory"
+    ],
+    "summary": "Seattle and King County face federal and state penalties over sewer overflows tied to blockages from grease, broken pipes and other debris. Multiple environmental violations occurred in 2025 including overflows to Duwamish West Waterway, Lake Washington and Duwamish River.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
   },
   {
     "date": "2026-12-17",
@@ -637,6 +771,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-23"
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "National Restaurant Association: Navigating a Complex Restaurant Consumer Economy",
+    "source": "Restaurant News Resource",
+    "source_url": "https://www.restaurantnewsresource.com/national-restaurant-association-navigating-a-complex-restaurant-consumer-economy",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "NRA's fourth-quarter Consumer Insights survey reveals restaurant demand remains resilient but increasingly concentrated among higher-income households, with 35% of consumers spending less and 39% relying more on promotions.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-29"
   },
   {
     "date": "2026-12-15",
@@ -11738,25 +11891,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-07-10"
-  },
-  {
-    "date": "2026-07-02",
-    "headline": "GFL Environmental Announces Quarterly Dividend of US$0.0169 per Share",
-    "source": "GFL Environmental / SEC Filing (Form 6-K)",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/0001780232/000110465926080072/tm2619540d1_ex99-1.htm",
-    "category": "Public Co.",
-    "categories": [
-      "Public Co."
-    ],
-    "summary": "GFL Environmental declared a quarterly cash dividend of US$0.0169 per subordinate voting share and multiple voting share. The dividend will be paid on July 31, 2026, to shareholders of record as of July 13, 2026.",
-    "relevance_score": 2,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-07-07"
   },
   {
     "date": null,

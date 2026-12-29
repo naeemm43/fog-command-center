@@ -1,20 +1,19 @@
 {
-  "timestamp": "2026-12-28T22:14:23Z",
-  "added_news_count": 5,
+  "timestamp": "2026-12-29T19:49:20Z",
+  "added_news_count": 8,
   "added_deals_count": 0,
-  "archived_count": 6,
-  "new_today_news": [],
-  "recent_news": [
+  "archived_count": 1,
+  "new_today_news": [
     {
-      "date": "2026-12-21",
-      "headline": "The Process of Grease Trap Cleaning",
-      "source": "Fresco News",
-      "source_url": "https://fresconews.com/the-process-of-grease-trap-cleaning",
-      "category": "Labor/Ops",
+      "date": "2026-12-29",
+      "headline": "Restaurants and Bars That Closed in 2026",
+      "source": "WTTW",
+      "source_url": "https://www.wttw.com/playlist/2026/12/29/restaurants-and-bars-closed-2026",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Educational article on grease trap cleaning procedures and their importance for commercial kitchens and regulatory compliance.",
+      "summary": "Chicago's restaurant scene saw significant closures in 2026, including iconic institutions Kristoffer's Cafe (23 years), Wishbone (36 years), and high-profile concepts like Grant Achatz's Next restaurant ending in 2027. Multiple vegan restaurants also shuttered, reflecting broader industry challenges.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -22,40 +21,99 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     },
     {
-      "date": "2026-12-21",
-      "headline": "Infrastructure Committee 12.21.26 - Bangor CSO Compliance",
-      "source": "City of Bangor",
-      "source_url": "https://app.govly.com/public/signals/283032",
-      "category": "Infrastructure",
+      "date": "2026-12-29",
+      "headline": "Every restaurant chain we lost in 2026",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/small-business/articles/every-restaurant-chain-lost-2026-151700776.html",
+      "category": "Restaurant",
       "categories": [
-        "Infrastructure",
-        "Regulatory"
+        "Restaurant"
       ],
-      "summary": "Bangor's Water Quality Director described the city's capital-intensive work under an EPA/DEP consent decree to reduce combined sewer overflows, noting that the city has spent over $100 million on abatement, including over $50 million in the past decade.",
-      "relevance_score": 3,
+      "summary": "Roscoe's House of Chicken 'N Waffles ceased operations in December 2026 after declining throughout the year, closing all six Southern California locations. Industry closures reflect post-pandemic consolidation and profitability challenges.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Hazardous Materials: Harmonization With International Standards; Final Rule",
+      "source": "Federal Register / PHMSA",
+      "source_url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26340.html",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops",
+        "Regulatory"
+      ],
+      "summary": "PHMSA published final rule harmonizing U.S. hazardous materials regulations with international standards under 49 CFR Parts 107, 171-180. Delayed compliance date set for December 28, 2027, affecting classification, packaging, and handling requirements for hazardous waste transporters including liquid waste haulers.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
+    }
+  ],
+  "recent_news": [
+    {
+      "date": "2026-12-27",
+      "headline": "2026 Year in Review: Business openings and closings",
+      "source": "The Gazette",
+      "source_url": "https://gazette.com/2026/12/27/2026-business-openings-and-closings/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Colorado Springs restaurant market overview showing mixed activity with closures including Wendy's locations and Nacho Matrix (closed December 23), offset by Blue Star's reopening in the Ivywild neighborhood on December 1.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
     }
   ],
   "backfill_news": [
     {
-      "date": "2026-12-18",
-      "headline": "A US law gives US$325 million to expand the federal San Diego plant treating Tijuana's wastewater",
-      "source": "Smart Water Magazine",
-      "source_url": "https://smartwatermagazine.com/news/smart-water-magazine/a-us-law-gives-us325-million-to-expand-the-federal-san-diego-plant-treating-tijuanas-wastewater",
-      "category": "Infrastructure",
+      "date": "2026-12-21",
+      "headline": "Septic and Wastewater PE Activity Update",
+      "source": "Greymont Advisors",
+      "source_url": "https://greymontadvisors.com/insights/selling-a-septic-company/",
+      "category": "M&A",
       "categories": [
-        "Infrastructure"
+        "M&A"
       ],
-      "summary": "A stopgap budget law signed December 12, 2026 provides $325 million to accelerate the South Bay plant expansion from 35 to 50 million gallons per day by end of 2027. The funding follows a previous fast-track expansion completed in 100 days in 2025.",
+      "summary": "Greymont's PE Firm Directory documented 20 septic and wastewater deals announced in the last two years (2024\u20132026), with recent activity including Full Guard Capital's acquisition of Smith's Sanitary Septic Service (July 2026) and Fusion Capital's acquisition of Full Circle Environmental Services for AQUALIS platform (October 2026).",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Albuquerque Restaurant Openings & Closings Tracker (2026)",
+      "source": "Today in ABQ",
+      "source_url": "https://todayinabq.com/openings-and-closings/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "As of December 20, Albuquerque tracked 43 restaurant openings and 24 closings in 2026, with 24 additional locations permitted and in development. Westside led with 8 new openings. In-N-Out Burger broke ground in early December targeting late 2027.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -63,19 +121,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     },
     {
-      "date": "2026-12-17",
-      "headline": "Feedstocks: The foundation of renewable energy",
-      "source": "Darling Ingredients",
-      "source_url": "https://www.darlingii.com/media/blogs/feedstocks-the-foundation-of-renewable-energy",
-      "category": "Renewable Fuels",
+      "date": "2026-12-18",
+      "headline": "Seattle faces $45K penalty for 18 sewer overflows in 2025 tied to blockages, broken pipes",
+      "source": "KOMO News",
+      "source_url": "https://komonews.com/news/local/seattle-ordered-to-pay-45k-penalty-for-18-sewer-overflows-in-2025-lake-washington-sewer-spill-broken-sewer-pipes-seattle-public-utilties",
+      "category": "Regulatory",
       "categories": [
-        "Renewable Fuels",
-        "Public Co."
+        "Regulatory"
       ],
-      "summary": "Darling Ingredients transforms waste animal fats and used cooking oil (UCO) into ultra-clean, low-carbon feedstocks. Through Diamond Green Diesel, the company produces renewable diesel and sustainable aviation fuel (SAF). These fuels reduce greenhouse gas (GHG) emissions by up to 80%, compared to conventional fossil fuels.",
+      "summary": "Seattle and King County face federal and state penalties over sewer overflows tied to blockages from grease, broken pipes and other debris. Multiple environmental violations occurred in 2025 including overflows to Duwamish West Waterway, Lake Washington and Duwamish River.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -83,18 +140,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Palm Coast Advances Major Wastewater Infrastructure Improvement with $160 Million Construction Approval",
-      "source": "Palm Coast Government",
-      "source_url": "https://www.palmcoast.gov/newsroom/home/details/major-wastewater-infrastructure-improvement",
-      "category": "Infrastructure",
+      "date": "2026-12-16",
+      "headline": "National Restaurant Association: Navigating a Complex Restaurant Consumer Economy",
+      "source": "Restaurant News Resource",
+      "source_url": "https://www.restaurantnewsresource.com/national-restaurant-association-navigating-a-complex-restaurant-consumer-economy",
+      "category": "Restaurant",
       "categories": [
-        "Infrastructure"
+        "Restaurant"
       ],
-      "summary": "Palm Coast approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, raising permitted capacity from 6.83 to 10.83 million gallons per day\u2014a 60% increase. The project, scheduled for completion in January 2030, will modernize the approximately 50-year-old facility.",
+      "summary": "NRA's fourth-quarter Consumer Insights survey reveals restaurant demand remains resilient but increasingly concentrated among higher-income households, with 35% of consumers spending less and 39% relying more on promotions.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -102,21 +159,21 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-21",
-      "headline": "The Process of Grease Trap Cleaning",
-      "source": "Fresco News",
-      "source_url": "https://fresconews.com/the-process-of-grease-trap-cleaning",
-      "category": "Labor/Ops",
+      "date": "2026-12-29",
+      "headline": "Restaurants and Bars That Closed in 2026",
+      "source": "WTTW",
+      "source_url": "https://www.wttw.com/playlist/2026/12/29/restaurants-and-bars-closed-2026",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Educational article on grease trap cleaning procedures and their importance for commercial kitchens and regulatory compliance.",
+      "summary": "Chicago's restaurant scene saw significant closures in 2026, including iconic institutions Kristoffer's Cafe (23 years), Wishbone (36 years), and high-profile concepts like Grant Achatz's Next restaurant ending in 2027. Multiple vegan restaurants also shuttered, reflecting broader industry challenges.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -124,58 +181,114 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     },
     {
-      "date": "2026-12-21",
-      "headline": "Infrastructure Committee 12.21.26 - Bangor CSO Compliance",
-      "source": "City of Bangor",
-      "source_url": "https://app.govly.com/public/signals/283032",
-      "category": "Infrastructure",
+      "date": "2026-12-29",
+      "headline": "Every restaurant chain we lost in 2026",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/small-business/articles/every-restaurant-chain-lost-2026-151700776.html",
+      "category": "Restaurant",
       "categories": [
-        "Infrastructure",
-        "Regulatory"
+        "Restaurant"
       ],
-      "summary": "Bangor's Water Quality Director described the city's capital-intensive work under an EPA/DEP consent decree to reduce combined sewer overflows, noting that the city has spent over $100 million on abatement, including over $50 million in the past decade.",
-      "relevance_score": 3,
+      "summary": "Roscoe's House of Chicken 'N Waffles ceased operations in December 2026 after declining throughout the year, closing all six Southern California locations. Industry closures reflect post-pandemic consolidation and profitability challenges.",
+      "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
       "target_market_name": null,
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Hazardous Materials: Harmonization With International Standards; Final Rule",
+      "source": "Federal Register / PHMSA",
+      "source_url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26340.html",
+      "category": "Labor/Ops",
+      "categories": [
+        "Labor/Ops",
+        "Regulatory"
+      ],
+      "summary": "PHMSA published final rule harmonizing U.S. hazardous materials regulations with international standards under 49 CFR Parts 107, 171-180. Delayed compliance date set for December 28, 2027, affecting classification, packaging, and handling requirements for hazardous waste transporters including liquid waste haulers.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-27",
+      "headline": "2026 Year in Review: Business openings and closings",
+      "source": "The Gazette",
+      "source_url": "https://gazette.com/2026/12/27/2026-business-openings-and-closings/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Colorado Springs restaurant market overview showing mixed activity with closures including Wendy's locations and Nacho Matrix (closed December 23), offset by Blue Star's reopening in the Ivywild neighborhood on December 1.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Septic and Wastewater PE Activity Update",
+      "source": "Greymont Advisors",
+      "source_url": "https://greymontadvisors.com/insights/selling-a-septic-company/",
+      "category": "M&A",
+      "categories": [
+        "M&A"
+      ],
+      "summary": "Greymont's PE Firm Directory documented 20 septic and wastewater deals announced in the last two years (2024\u20132026), with recent activity including Full Guard Capital's acquisition of Smith's Sanitary Septic Service (July 2026) and Fusion Capital's acquisition of Full Circle Environmental Services for AQUALIS platform (October 2026).",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Albuquerque Restaurant Openings & Closings Tracker (2026)",
+      "source": "Today in ABQ",
+      "source_url": "https://todayinabq.com/openings-and-closings/",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "As of December 20, Albuquerque tracked 43 restaurant openings and 24 closings in 2026, with 24 additional locations permitted and in development. Westside led with 8 new openings. In-N-Out Burger broke ground in early December targeting late 2027.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-29"
     },
     {
       "date": "2026-12-18",
-      "headline": "A US law gives US$325 million to expand the federal San Diego plant treating Tijuana's wastewater",
-      "source": "Smart Water Magazine",
-      "source_url": "https://smartwatermagazine.com/news/smart-water-magazine/a-us-law-gives-us325-million-to-expand-the-federal-san-diego-plant-treating-tijuanas-wastewater",
-      "category": "Infrastructure",
+      "headline": "Seattle faces $45K penalty for 18 sewer overflows in 2025 tied to blockages, broken pipes",
+      "source": "KOMO News",
+      "source_url": "https://komonews.com/news/local/seattle-ordered-to-pay-45k-penalty-for-18-sewer-overflows-in-2025-lake-washington-sewer-spill-broken-sewer-pipes-seattle-public-utilties",
+      "category": "Regulatory",
       "categories": [
-        "Infrastructure"
+        "Regulatory"
       ],
-      "summary": "A stopgap budget law signed December 12, 2026 provides $325 million to accelerate the South Bay plant expansion from 35 to 50 million gallons per day by end of 2027. The funding follows a previous fast-track expansion completed in 100 days in 2025.",
-      "relevance_score": 2,
-      "is_deal": false,
-      "is_target_market": false,
-      "target_market_name": null,
-      "latitude": null,
-      "longitude": null,
-      "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "Feedstocks: The foundation of renewable energy",
-      "source": "Darling Ingredients",
-      "source_url": "https://www.darlingii.com/media/blogs/feedstocks-the-foundation-of-renewable-energy",
-      "category": "Renewable Fuels",
-      "categories": [
-        "Renewable Fuels",
-        "Public Co."
-      ],
-      "summary": "Darling Ingredients transforms waste animal fats and used cooking oil (UCO) into ultra-clean, low-carbon feedstocks. Through Diamond Green Diesel, the company produces renewable diesel and sustainable aviation fuel (SAF). These fuels reduce greenhouse gas (GHG) emissions by up to 80%, compared to conventional fossil fuels.",
+      "summary": "Seattle and King County face federal and state penalties over sewer overflows tied to blockages from grease, broken pipes and other debris. Multiple environmental violations occurred in 2025 including overflows to Duwamish West Waterway, Lake Washington and Duwamish River.",
       "relevance_score": 5,
       "is_deal": false,
       "is_target_market": false,
@@ -183,18 +296,18 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     },
     {
-      "date": "2026-12-15",
-      "headline": "Palm Coast Advances Major Wastewater Infrastructure Improvement with $160 Million Construction Approval",
-      "source": "Palm Coast Government",
-      "source_url": "https://www.palmcoast.gov/newsroom/home/details/major-wastewater-infrastructure-improvement",
-      "category": "Infrastructure",
+      "date": "2026-12-16",
+      "headline": "National Restaurant Association: Navigating a Complex Restaurant Consumer Economy",
+      "source": "Restaurant News Resource",
+      "source_url": "https://www.restaurantnewsresource.com/national-restaurant-association-navigating-a-complex-restaurant-consumer-economy",
+      "category": "Restaurant",
       "categories": [
-        "Infrastructure"
+        "Restaurant"
       ],
-      "summary": "Palm Coast approved a $160.3 million construction contract to expand Wastewater Treatment Facility No. 1, raising permitted capacity from 6.83 to 10.83 million gallons per day\u2014a 60% increase. The project, scheduled for completion in January 2030, will modernize the approximately 50-year-old facility.",
+      "summary": "NRA's fourth-quarter Consumer Insights survey reveals restaurant demand remains resilient but increasingly concentrated among higher-income households, with 35% of consumers spending less and 39% relying more on promotions.",
       "relevance_score": 2,
       "is_deal": false,
       "is_target_market": false,
@@ -202,7 +315,7 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-28"
+      "first_seen_date": "2026-12-29"
     }
   ]
 }
