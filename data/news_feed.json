@@ -308,6 +308,45 @@
     "first_seen_date": "2026-12-29"
   },
   {
+    "date": "2026-12-21",
+    "headline": "PHMSA eyes cargo tank rules, focused enforcement in 2027",
+    "source": "BulkTransporter",
+    "source_url": "https://www.bulktransporter.com/regulations/article/55426119/phmsa-eyes-cargo-tank-rules-focused-enforcement-in-2027",
+    "category": "Labor/Ops",
+    "categories": [
+      "Labor/Ops"
+    ],
+    "summary": "Federal hazmat chief Bill Quade outlined regulatory priorities including overhaul of DOT Form 5800.1 for incident reporting and consideration of formalizing cargo tank loading/unloading guidance into regulation. Focus areas include facility incident reporting gaps and regulatory modernization for bulk carriers.",
+    "relevance_score": 3,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-30"
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "City of Bangor Infrastructure Committee addresses capital-intensive work under EPA/DEP consent decree to reduce combined sewer overflows",
+    "source": "GovLy/City of Bangor",
+    "source_url": "https://app.govly.com/public/signals/283032",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "Regulatory"
+    ],
+    "summary": "Water Quality Director Amanda Smith reported that Bangor has spent over $100 million on CSO abatement work under EPA/DEP consent decree, including over $50 million in the past decade. The department replaced a $650,000 jet truck and expects to propose ordinance changes to clarify sewer-abatement policies.",
+    "relevance_score": 4,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2026-12-30"
+  },
+  {
     "date": "2026-12-20",
     "headline": "Albuquerque Restaurant Openings & Closings Tracker (2026)",
     "source": "Today in ABQ",
@@ -11852,45 +11891,6 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-07-13"
-  },
-  {
-    "date": "2026-07-03",
-    "headline": "Arkansas Grease Trap Regulations: FOG Compliance Guide",
-    "source": "Grease Trap Locator",
-    "source_url": "https://greasetraplocator.com/regulations/arkansas/",
-    "category": "Infrastructure",
-    "categories": [
-      "Infrastructure",
-      "Regulatory"
-    ],
-    "summary": "Updated guide on Arkansas FOG compliance requirements and Fort Smith's $255 million federal consent decree addressing chronic SSOs. Details grease interceptor sizing, service intervals, and pretreatment programs under EPA oversight.",
-    "relevance_score": 5,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-07-03"
-  },
-  {
-    "date": "2026-07-03",
-    "headline": "Crescent Constructors Awarded City of Lewisville Wastewater Treatment Plant Expansion",
-    "source": "PR Newswire",
-    "source_url": "https://www.prnewswire.com/news-releases/crescent-constructors-a-zachry-construction-affiliate-awarded-city-of-lewisville-wastewater-treatment-plant-expansion-302814545.html",
-    "category": "Infrastructure",
-    "categories": [
-      "Infrastructure"
-    ],
-    "summary": "Crescent Constructors won the contract for the Prairie Creek Wastewater Treatment Plant expansion in Lewisville, Texas, increasing capacity from 12 MGD to 16 MGD through aeration basin expansion and system upgrades. Final completion is scheduled for November 2028, with the facility remaining operational during phased construction.",
-    "relevance_score": 4,
-    "is_deal": false,
-    "is_target_market": false,
-    "target_market_name": null,
-    "latitude": null,
-    "longitude": null,
-    "zoom_hint": null,
-    "first_seen_date": "2026-07-10"
   },
   {
     "date": null,
