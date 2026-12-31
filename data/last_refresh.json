@@ -1,21 +1,96 @@
 {
-  "timestamp": "2026-12-30T23:35:20Z",
-  "added_news_count": 2,
+  "timestamp": "2026-12-31T19:43:30Z",
+  "added_news_count": 8,
   "added_deals_count": 0,
-  "archived_count": 2,
-  "new_today_news": [],
-  "recent_news": [],
-  "backfill_news": [
+  "archived_count": 0,
+  "new_today_news": [
     {
-      "date": "2026-12-21",
-      "headline": "PHMSA eyes cargo tank rules, focused enforcement in 2027",
-      "source": "BulkTransporter",
-      "source_url": "https://www.bulktransporter.com/regulations/article/55426119/phmsa-eyes-cargo-tank-rules-focused-enforcement-in-2027",
-      "category": "Labor/Ops",
+      "date": "2026-12-31",
+      "headline": "Restaurant bankruptcies surge 20% in 2026 as US dining industry faces financial crisis",
+      "source": "American Bazaar Online",
+      "source_url": "https://americanbazaaronline.com/2026/12/31/restaurant-bankruptcies-surge-20-in-2026-495773/",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Federal hazmat chief Bill Quade outlined regulatory priorities including overhaul of DOT Form 5800.1 for incident reporting and consideration of formalizing cargo tank loading/unloading guidance into regulation. Focus areas include facility incident reporting gaps and regulatory modernization for bulk carriers.",
+      "summary": "At least 790 US restaurants filed for bankruptcy as of mid-December 2026, a 20% increase from 656 filings in 2025 and the highest since tracking began in 2018. Rising operating costs, expensive loans and declining customer traffic squeezed businesses.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Prospecting: Restaurant Chains Report Significant U.S. Closures",
+      "source": "Inside Radio",
+      "source_url": "https://www.insideradio.com/free/prospecting-restaurant-chains-report-significant-u-s-closures/article_2caec361-e3ca-4e4a-b768-52cc3bf9ac3e.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Seven major US restaurant chains significantly reduced store footprints during 2026 amid rising operating costs and weaker consumer spending. Pizza Hut closed 431 locations, Baskin-Robbins closed 96 units, and On The Border closed all 60 company-operated locations.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "13 Houston restaurant closures that defined dining in 2026",
+      "source": "CultureMap Houston",
+      "source_url": "https://houston.culturemap.com/news/restaurants-bars/restaurant-closures-recap-houston-2026",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Houston saw notable restaurant closures in 2026 including Barbecue Inn (80 years old), Kulture, Barbacana, and others. The closures reflected broader industry struggles with operating costs and changing consumer habits.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Restaurant closures that surprised and saddened us in 2026",
+      "source": "Star Tribune",
+      "source_url": "https://www.startribune.com/restaurant-closures-that-surprised-and-saddened-us-in-2026/601903536",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "The Twin Cities saw over 180 new restaurants open in 2026, but also tracked more than 70 notable closures including Modern Times, Borough, and multiple regional establishments. Closures reflected challenging economic conditions across the restaurant sector.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Nearly One in Three Ohio Septic Systems Is Failing",
+      "source": "ABNewswire (Drain Bros Press Release)",
+      "source_url": "https://openpr.com/news/4726066/nearly-one-in-three-ohio-septic-systems-is-failing-drain-bros",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Regulatory"
+      ],
+      "summary": "Ohio EPA estimates 31% of household sewage treatment systems in Ohio are experiencing failure mostly due to poor maintenance or age; holiday season increases strain on rural septic systems.",
       "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
@@ -23,19 +98,40 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-30"
-    },
+      "first_seen_date": "2026-12-31"
+    }
+  ],
+  "recent_news": [
     {
-      "date": "2026-12-21",
-      "headline": "City of Bangor Infrastructure Committee addresses capital-intensive work under EPA/DEP consent decree to reduce combined sewer overflows",
-      "source": "GovLy/City of Bangor",
-      "source_url": "https://app.govly.com/public/signals/283032",
+      "date": "2026-12-29",
+      "headline": "Off-island septic hauling continues \u2014 for now",
+      "source": "Gulf Islands Driftwood",
+      "source_url": "https://gulfislandsdriftwood.com/off-island-septic-hauling-continues-for-now/",
       "category": "Infrastructure",
       "categories": [
-        "Infrastructure",
-        "Regulatory"
+        "Infrastructure"
       ],
-      "summary": "Water Quality Director Amanda Smith reported that Bangor has spent over $100 million on CSO abatement work under EPA/DEP consent decree, including over $50 million in the past decade. The department replaced a $650,000 jet truck and expects to propose ordinance changes to clarify sewer-abatement policies.",
+      "summary": "Salt Spring Island officials voted to maintain current off-island liquid waste hauling operations, spending approximately $800,000 annually to haul 200+ truckloads of septic waste to Hartland; staff exploring on-island alternatives.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "A FOG-Free Holiday: Take a Second Helping but Hold the Fats, Oils and Grease",
+      "source": "Coastside Buzz",
+      "source_url": "https://coastsidebuzz.com/a-fog-free-thanksgiving-take-a-second-helping-but-hold-the-fats-oils-and-grease",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "Renewable Fuels"
+      ],
+      "summary": "Public service guidance on proper disposal of fats, oils and grease (FOG) during holiday cooking. Emphasizes never pouring grease down drains and directs consumers to recycle used cooking oil through garbage companies or earth911.com.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -43,21 +139,119 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-30"
+      "first_seen_date": "2026-12-31"
+    }
+  ],
+  "backfill_news": [
+    {
+      "date": "2026-12-23",
+      "headline": "Congress grants Holyoke $50 million to combat combined sewer overflows",
+      "source": "Yahoo News / Local News",
+      "source_url": "https://www.yahoo.com/news/us/articles/congress-grants-holyoke-50-million-204900300.html",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Holyoke, MA received authorization for $50 million under the Water Resources Development Act of 2026 to address combined sewer overflows through modern water and wastewater infrastructure improvements.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
     }
   ],
   "new_deals": [],
   "new_news": [
     {
-      "date": "2026-12-21",
-      "headline": "PHMSA eyes cargo tank rules, focused enforcement in 2027",
-      "source": "BulkTransporter",
-      "source_url": "https://www.bulktransporter.com/regulations/article/55426119/phmsa-eyes-cargo-tank-rules-focused-enforcement-in-2027",
-      "category": "Labor/Ops",
+      "date": "2026-12-31",
+      "headline": "Restaurant bankruptcies surge 20% in 2026 as US dining industry faces financial crisis",
+      "source": "American Bazaar Online",
+      "source_url": "https://americanbazaaronline.com/2026/12/31/restaurant-bankruptcies-surge-20-in-2026-495773/",
+      "category": "Restaurant",
       "categories": [
-        "Labor/Ops"
+        "Restaurant"
       ],
-      "summary": "Federal hazmat chief Bill Quade outlined regulatory priorities including overhaul of DOT Form 5800.1 for incident reporting and consideration of formalizing cargo tank loading/unloading guidance into regulation. Focus areas include facility incident reporting gaps and regulatory modernization for bulk carriers.",
+      "summary": "At least 790 US restaurants filed for bankruptcy as of mid-December 2026, a 20% increase from 656 filings in 2025 and the highest since tracking began in 2018. Rising operating costs, expensive loans and declining customer traffic squeezed businesses.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "Prospecting: Restaurant Chains Report Significant U.S. Closures",
+      "source": "Inside Radio",
+      "source_url": "https://www.insideradio.com/free/prospecting-restaurant-chains-report-significant-u-s-closures/article_2caec361-e3ca-4e4a-b768-52cc3bf9ac3e.html",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Seven major US restaurant chains significantly reduced store footprints during 2026 amid rising operating costs and weaker consumer spending. Pizza Hut closed 431 locations, Baskin-Robbins closed 96 units, and On The Border closed all 60 company-operated locations.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "headline": "13 Houston restaurant closures that defined dining in 2026",
+      "source": "CultureMap Houston",
+      "source_url": "https://houston.culturemap.com/news/restaurants-bars/restaurant-closures-recap-houston-2026",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "Houston saw notable restaurant closures in 2026 including Barbecue Inn (80 years old), Kulture, Barbacana, and others. The closures reflected broader industry struggles with operating costs and changing consumer habits.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Restaurant closures that surprised and saddened us in 2026",
+      "source": "Star Tribune",
+      "source_url": "https://www.startribune.com/restaurant-closures-that-surprised-and-saddened-us-in-2026/601903536",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant"
+      ],
+      "summary": "The Twin Cities saw over 180 new restaurants open in 2026, but also tracked more than 70 notable closures including Modern Times, Borough, and multiple regional establishments. Closures reflected challenging economic conditions across the restaurant sector.",
+      "relevance_score": 2,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "Nearly One in Three Ohio Septic Systems Is Failing",
+      "source": "ABNewswire (Drain Bros Press Release)",
+      "source_url": "https://openpr.com/news/4726066/nearly-one-in-three-ohio-septic-systems-is-failing-drain-bros",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Regulatory"
+      ],
+      "summary": "Ohio EPA estimates 31% of household sewage treatment systems in Ohio are experiencing failure mostly due to poor maintenance or age; holiday season increases strain on rural septic systems.",
       "relevance_score": 3,
       "is_deal": false,
       "is_target_market": false,
@@ -65,19 +259,38 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-30"
+      "first_seen_date": "2026-12-31"
     },
     {
-      "date": "2026-12-21",
-      "headline": "City of Bangor Infrastructure Committee addresses capital-intensive work under EPA/DEP consent decree to reduce combined sewer overflows",
-      "source": "GovLy/City of Bangor",
-      "source_url": "https://app.govly.com/public/signals/283032",
+      "date": "2026-12-29",
+      "headline": "Off-island septic hauling continues \u2014 for now",
+      "source": "Gulf Islands Driftwood",
+      "source_url": "https://gulfislandsdriftwood.com/off-island-septic-hauling-continues-for-now/",
       "category": "Infrastructure",
       "categories": [
-        "Infrastructure",
-        "Regulatory"
+        "Infrastructure"
       ],
-      "summary": "Water Quality Director Amanda Smith reported that Bangor has spent over $100 million on CSO abatement work under EPA/DEP consent decree, including over $50 million in the past decade. The department replaced a $650,000 jet truck and expects to propose ordinance changes to clarify sewer-abatement policies.",
+      "summary": "Salt Spring Island officials voted to maintain current off-island liquid waste hauling operations, spending approximately $800,000 annually to haul 200+ truckloads of septic waste to Hartland; staff exploring on-island alternatives.",
+      "relevance_score": 5,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-25",
+      "headline": "A FOG-Free Holiday: Take a Second Helping but Hold the Fats, Oils and Grease",
+      "source": "Coastside Buzz",
+      "source_url": "https://coastsidebuzz.com/a-fog-free-thanksgiving-take-a-second-helping-but-hold-the-fats-oils-and-grease",
+      "category": "Restaurant",
+      "categories": [
+        "Restaurant",
+        "Renewable Fuels"
+      ],
+      "summary": "Public service guidance on proper disposal of fats, oils and grease (FOG) during holiday cooking. Emphasizes never pouring grease down drains and directs consumers to recycle used cooking oil through garbage companies or earth911.com.",
       "relevance_score": 4,
       "is_deal": false,
       "is_target_market": false,
@@ -85,7 +298,26 @@
       "latitude": null,
       "longitude": null,
       "zoom_hint": null,
-      "first_seen_date": "2026-12-30"
+      "first_seen_date": "2026-12-31"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Congress grants Holyoke $50 million to combat combined sewer overflows",
+      "source": "Yahoo News / Local News",
+      "source_url": "https://www.yahoo.com/news/us/articles/congress-grants-holyoke-50-million-204900300.html",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "summary": "Holyoke, MA received authorization for $50 million under the Water Resources Development Act of 2026 to address combined sewer overflows through modern water and wastewater infrastructure improvements.",
+      "relevance_score": 4,
+      "is_deal": false,
+      "is_target_market": false,
+      "target_market_name": null,
+      "latitude": null,
+      "longitude": null,
+      "zoom_hint": null,
+      "first_seen_date": "2026-12-31"
     }
   ]
 }
