@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "headline": "Restaurant chains: what to watch across the industry in 2027",
+    "source": "ECIKS",
+    "source_url": "https://eciks.org/30445-restaurant-chain-industry-watch",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Restaurant expenses rose 36% from 2019 to 2026, with average hourly earnings for restaurant employees increasing 41% and wholesale food prices rising 35%. Industry profitability remains under pressure heading into 2027.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
+  },
+  {
     "date": "2026-12-31",
     "headline": "Restaurant bankruptcies surge 20% in 2026 as US dining industry faces financial crisis",
     "source": "American Bazaar Online",
@@ -94,6 +113,44 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Why U.S. restaurant bankruptcy filings rose in 2026",
+    "source": "CNBC",
+    "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Restaurant bankruptcies hit record highs in 2026, with experts predicting the wave will continue through at least the first half of 2027. Industry challenges include high interest rates, stricter lending standards, and elevated operating costs.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Which restaurant chains are closing locations in 2027? Papa Johns, Jack in the Box and others",
+    "source": "Nacionale",
+    "source_url": "https://www.nacionale.com/en/articles/which-restaurant-chains-are-closing-locations-2027-list",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Papa Johns plans to close approximately 300 underperforming restaurants by the end of 2027, with Jack in the Box closing about 100 more. Multiple major chains are consolidating locations amid elevated operating costs and profitability pressure.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
   },
   {
     "date": "2026-12-29",
@@ -249,6 +306,25 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-25"
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "12 Restaurant Chains Opening the Most Locations in 2027",
+    "source": "FinanceBuzz",
+    "source_url": "https://financebuzz.com/news/restaurant-chains-opening-most-locations",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "Chipotle plans 385 new locations in 2027, Dutch Bros targets 250 openings, and multiple chains including Jersey Mike's, Dunkin', and Taco Bell plan significant expansion. Growth concentrates in faster-developing Sun Belt markets.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
   },
   {
     "date": "2026-12-23",
@@ -732,6 +808,44 @@
     "longitude": null,
     "zoom_hint": null,
     "first_seen_date": "2026-12-29"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Moeve begins producing SAF from used cooking oil at its San Roque Energy Park in Spain",
+    "source": "Biodiesel Magazine",
+    "source_url": "https://biodieselmagazine.com/articles/the-missing-link-in-renewable-fuel-growth",
+    "category": "Renewable Fuels",
+    "categories": [
+      "Renewable Fuels"
+    ],
+    "summary": "Moeve reached a milestone demonstrating viability of producing SAF from used cooking oil (UCO) at its San Roque Energy Park. The article discusses UCO as a critical feedstock where collection infrastructure remains a key bottleneck for renewable fuel producers despite growing demand.",
+    "relevance_score": 5,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "National Restaurant Association lists 2027 trends",
+    "source": "The Daily Scout",
+    "source_url": "https://thedailyscout.com/s/XbV45hfRhQ0",
+    "category": "Restaurant",
+    "categories": [
+      "Restaurant"
+    ],
+    "summary": "The National Restaurant Association's 2027 culinary forecast highlights reimagined comfort foods, smaller desserts, and bespoke beverages as top menu trends. The forecast links menu trends to restaurant profitability opportunities.",
+    "relevance_score": 2,
+    "is_deal": false,
+    "is_target_market": false,
+    "target_market_name": null,
+    "latitude": null,
+    "longitude": null,
+    "zoom_hint": null,
+    "first_seen_date": "2027-01-01"
   },
   {
     "date": "2026-12-17",
